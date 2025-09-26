@@ -1,0 +1,127 @@
+{
+    "Searchhostagent": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "version": {
+                "description": "String!"
+            },
+            "status": {
+                "description": "String!"
+            },
+            "lastUpdated": {
+                "description": "String!"
+            }
+        }
+    },
+    "Updateconfigurationbyquery": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "query": {
+                "description": "String!"
+            },
+            "status": {
+                "description": "String!"
+            },
+            "lastUpdated": {
+                "description": "String!"
+            }
+        }
+    },
+    "Updateconfigurationbyhost": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "hostId": {
+                "description": "ID!"
+            },
+            "configuration": {
+                "description": "String!"
+            },
+            "status": {
+                "description": "String!"
+            },
+            "lastUpdated": {
+                "description": "String!"
+            }
+        }
+    },
+    "Getagentlogs": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "logs": {
+                "description": "[String!]!"
+            },
+            "status": {
+                "description": "String!"
+            },
+            "lastUpdated": {
+                "description": "String!"
+            }
+        }
+    },
+    "Getagentsupportinformation": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "supportInfo": {
+                "description": "String!"
+            },
+            "status": {
+                "description": "String!"
+            },
+            "lastUpdated": {
+                "description": "String!"
+            }
+        }
+    },
+    "Updateagent": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "configuration": {
+                "description": "String!"
+            },
+            "status": {
+                "description": "String!"
+            },
+            "lastUpdated": {
+                "description": "String!"
+            }
+        }
+    },
+    "Getagentsnapshot": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "snapshot": {
+                "description": "String!"
+            },
+            "status": {
+                "description": "String!"
+            },
+            "lastUpdated": {
+                "description": "String!"
+            }
+        }
+    }
+}

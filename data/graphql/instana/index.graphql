@@ -1,0 +1,30 @@
+schema @sdl(
+  files: [
+    "applications.graphql",
+    "applications/applications.graphql",
+    "applications/atom.graphql",
+    "applications/endpoints.graphql",
+    "applications/entity.graphql",
+    "applications/filter.graphql",
+    "applications/op-applications.graphql",
+    "applications/services.graphql",
+    "atom.graphql",
+    "atom_1.graphql",
+    "endpoints.graphql",
+    "entity.graphql",
+    "filter.graphql",
+    "infrastructure.graphql",
+    "infrastructure/atom.graphql",
+    "infrastructure/infrastructure.graphql",
+    "infrastructure/op-infrastructure.graphql",
+    "main.graphql",
+    "op-applications.graphql",
+    "op-infrastructure.graphql",
+    "schema.graphql",
+    "services.graphql",
+  ],
+  visibility: { expose: true, types: "Query", fields: "getCallGroup" }
+) {
+  query: Query
+  mutation: Mutation
+}

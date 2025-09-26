@@ -1,0 +1,7 @@
+type concert_ApiKey {
+  apikey: String
+}
+
+type Mutation {
+  concertGenerateApiKey: concert_ApiKey
+}

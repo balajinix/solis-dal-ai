@@ -1,0 +1,16 @@
+type ConcertVulnerabilitiesSummary {
+  application_id: String!
+  token: Secret!
+  critical: Int
+  high: Int
+  low: Int
+  medium: Int
+}
+
+type Secret {
+  value: String!
+}
+
+type Query {
+  concert_applicationVulnerabilitiesSummary(application_id: String!, token: String!): ConcertVulnerabilitiesSummary
+}

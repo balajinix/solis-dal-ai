@@ -1,0 +1,18 @@
+{
+    "Mutation": {
+        "description": "",
+        "fields": {
+            "deleteApiKey": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "AuthorizedQuery": {
+        "description": "",
+        "fields": {
+            "concert_deleteApiKey": {
+                "description": "Boolean"
+            }
+        }
+    }
+}

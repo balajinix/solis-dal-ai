@@ -1,0 +1,595 @@
+{
+    "GetAccessLogs": {
+        "description": "",
+        "fields": {}
+    },
+    "GetAllApdexConfigurations": {
+        "description": "",
+        "fields": {}
+    },
+    "CreateApdexConfiguration": {
+        "description": "",
+        "fields": {}
+    },
+    "GetApdexConfigurationsForEntityTypeAndId": {
+        "description": "",
+        "fields": {}
+    },
+    "DeleteApdexConfiguration": {
+        "description": "",
+        "fields": {}
+    },
+    "GetApdexConfiguration": {
+        "description": "",
+        "fields": {}
+    },
+    "GetApiTokens": {
+        "description": "",
+        "fields": {}
+    },
+    "PostApiToken": {
+        "description": "",
+        "fields": {}
+    },
+    "DeleteApiToken": {
+        "description": "",
+        "fields": {}
+    },
+    "GetApiToken": {
+        "description": "",
+        "fields": {}
+    },
+    "PutApiToken": {
+        "description": "",
+        "fields": {}
+    },
+    "GetAuditLogs": {
+        "description": "",
+        "fields": {}
+    },
+    "DeleteGoogleSsoConfig": {
+        "description": "",
+        "fields": {}
+    },
+    "DeleteLdapConfig": {
+        "description": "",
+        "fields": {}
+    },
+    "DeleteOidcConfig": {
+        "description": "",
+        "fields": {}
+    },
+    "DeleteSamlConfig": {
+        "description": "",
+        "fields": {}
+    },
+    "ShareAndInviteUsers": {
+        "description": "",
+        "fields": {}
+    },
+    "RevokePendingInvitation": {
+        "description": "",
+        "fields": {}
+    },
+    "GetInvitations": {
+        "description": "",
+        "fields": {}
+    },
+    "InviteUsers": {
+        "description": "",
+        "fields": {}
+    },
+    "GetMaintenanceConfigs": {
+        "description": "",
+        "fields": {}
+    },
+    "DeleteMaintenanceConfig": {
+        "description": "",
+        "fields": {}
+    },
+    "GetMaintenanceConfig": {
+        "description": "",
+        "fields": {}
+    },
+    "PutMaintenanceConfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Group": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "entitiesCount": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "groupType": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "isStatic": {
+                "description": "String"
+            },
+            "logicalOperator": {
+                "description": "String"
+            },
+            "criteriaList": {
+                "description": "[Criterion]"
+            },
+            "memberUuidList": {
+                "description": "[String]"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stat]"
+            },
+            "temporary": {
+                "description": "String"
+            },
+            "activeEntitiesCount": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "memberTypes": {
+                "description": "String"
+            },
+            "entityTypes": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "groupOrigin": {
+                "description": "String"
+            },
+            "targetType": {
+                "description": "String"
+            },
+            "groupClassName": {
+                "description": "String"
+            }
+        }
+    },
+    "Links": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Stat": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "String"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "Criterion": {
+        "description": "",
+        "fields": {
+            "expVal": {
+                "description": "String"
+            },
+            "expType": {
+                "description": "String"
+            },
+            "filterType": {
+                "description": "String"
+            },
+            "caseSensitive": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "singleLine": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateGroup": {
+        "description": "",
+        "fields": {}
+    },
+    "GetGroupsByUser": {
+        "description": "",
+        "fields": {}
+    },
+    "AddPermissionsToGroup": {
+        "description": "",
+        "fields": {}
+    },
+    "AddUsersToGroup": {
+        "description": "",
+        "fields": {}
+    },
+    "DeleteGroup": {
+        "description": "",
+        "fields": {}
+    },
+    "GetGroup": {
+        "description": "",
+        "fields": {}
+    },
+    "UpdateGroup": {
+        "description": "",
+        "fields": {}
+    },
+    "RemoveUserFromGroup": {
+        "description": "",
+        "fields": {}
+    },
+    "GetGroupMappings": {
+        "description": "",
+        "fields": {}
+    },
+    "CreateGroupMapping": {
+        "description": "",
+        "fields": {}
+    },
+    "GetIdentityProviderPatch": {
+        "description": "",
+        "fields": {}
+    },
+    "UpdateIdentityProvider": {
+        "description": "",
+        "fields": {}
+    },
+    "DeleteGroupMapping": {
+        "description": "",
+        "fields": {}
+    },
+    "UpdateGroupMapping": {
+        "description": "",
+        "fields": {}
+    },
+    "DeleteSessionSettings": {
+        "description": "",
+        "fields": {}
+    },
+    "GetSessionSettings": {
+        "description": "",
+        "fields": {}
+    },
+    "SetSessionSettings": {
+        "description": "",
+        "fields": {}
+    },
+    "GetAllSloConfigs": {
+        "description": "",
+        "fields": {}
+    },
+    "CreateSloConfig": {
+        "description": "",
+        "fields": {}
+    },
+    "GetSloConfigTags": {
+        "description": "",
+        "fields": {}
+    },
+    "DeletesloConfig": {
+        "description": "",
+        "fields": {}
+    },
+    "GetSloConfigById": {
+        "description": "",
+        "fields": {}
+    },
+    "UpdatesloConfig": {
+        "description": "",
+        "fields": {}
+    },
+    "DeleteSyntheticCall": {
+        "description": "",
+        "fields": {}
+    },
+    "GetSyntheticCalls": {
+        "description": "",
+        "fields": {}
+    },
+    "UpdatesyntheticCall": {
+        "description": "",
+        "fields": {}
+    },
+    "User": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "username": {
+                "description": "String"
+            },
+            "password": {
+                "description": "String"
+            },
+            "roles": {
+                "description": "[Role]"
+            },
+            "loginProvider": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "atdScope": {
+                "description": "AtdScope"
+            },
+            "features": {
+                "description": "[String]"
+            },
+            "authToken": {
+                "description": "String"
+            },
+            "showSharedUserSC": {
+                "description": "String"
+            }
+        }
+    },
+    "Role": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Scope": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "entitiesCount": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "groupType": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "isStatic": {
+                "description": "String"
+            },
+            "logicalOperator": {
+                "description": "String"
+            },
+            "criteriaList": {
+                "description": "[Criterion]"
+            },
+            "memberUuidList": {
+                "description": "[String]"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stat]"
+            },
+            "temporary": {
+                "description": "String"
+            },
+            "activeEntitiesCount": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "memberTypes": {
+                "description": "String"
+            },
+            "entityTypes": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "groupOrigin": {
+                "description": "String"
+            },
+            "targetType": {
+                "description": "String"
+            },
+            "groupClassName": {
+                "description": "String"
+            }
+        }
+    },
+    "AtdScope": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "GetMaintenanceConfigsV2": {
+        "description": "",
+        "fields": {}
+    },
+    "DeleteMaintenanceConfigV2": {
+        "description": "",
+        "fields": {}
+    },
+    "GetMaintenanceConfigV2": {
+        "description": "",
+        "fields": {}
+    },
+    "PutMaintenanceConfigV2": {
+        "description": "",
+        "fields": {}
+    },
+    "Pauserecurrentmaintenanceconfiguration": {
+        "description": "",
+        "fields": {}
+    },
+    "Resumerecurrentmaintenanceconfiguration": {
+        "description": "",
+        "fields": {}
+    },
+    "GetAllSloConfigsV2": {
+        "description": "",
+        "fields": {}
+    },
+    "Createsliconfigv2": {
+        "description": "",
+        "fields": {}
+    },
+    "Getsliconfigsforentitytypeandidv2": {
+        "description": "",
+        "fields": {}
+    },
+    "Deletesliconfigv2": {
+        "description": "",
+        "fields": {}
+    },
+    "Getsliconfigv2": {
+        "description": "",
+        "fields": {}
+    }
+}

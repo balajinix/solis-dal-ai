@@ -1,0 +1,60 @@
+{
+    "GetSavingsInvestmentsByUUIDsQuery": {
+        "description": "",
+        "fields": {
+            "csp": {
+                "description": "String!"
+            },
+            "account": {
+                "description": "String!"
+            },
+            "resourceGroup": {
+                "description": "String!"
+            },
+            "region": {
+                "description": "String!"
+            },
+            "entity": {
+                "description": "String!"
+            },
+            "actionChainId": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "actionType": {
+                "description": "String"
+            },
+            "savingsInvestmentsTotal": {
+                "description": "SavingsInvestmentsTotal!"
+            },
+            "savingsInvestmentsSnapshotSavings": {
+                "description": "String"
+            },
+            "savingsInvestmentsSnapshotInvestments": {
+                "description": "String"
+            },
+            "savingsInvestmentsSnapshotDate": {
+                "description": "String"
+            },
+            "savingsInvestmentsSnapshotCurrency": {
+                "description": "String"
+            },
+            "tag": {
+                "description": "String"
+            }
+        }
+    },
+    "SavingsInvestmentsTotal": {
+        "description": "",
+        "fields": {
+            "savings": {
+                "description": "String"
+            },
+            "investments": {
+                "description": "String"
+            }
+        }
+    }
+}

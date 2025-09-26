@@ -1,0 +1,362 @@
+{
+    "GetSettingPolicies": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String!"
+            },
+            "scopes": {
+                "description": "[Scope]"
+            },
+            "settingsManagers": {
+                "description": "[SettingsManager]"
+            },
+            "schedule": {
+                "description": "String"
+            },
+            "disabled": {
+                "description": "String"
+            },
+            "note": {
+                "description": "String"
+            },
+            "readOnly": {
+                "description": "String"
+            },
+            "default": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateSettingPolicyByUUID": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String!"
+            },
+            "scopes": {
+                "description": "[Scope]"
+            },
+            "settingsManagers": {
+                "description": "[SettingsManager]"
+            },
+            "schedule": {
+                "description": "String"
+            },
+            "disabled": {
+                "description": "String"
+            },
+            "note": {
+                "description": "String"
+            },
+            "readOnly": {
+                "description": "String"
+            },
+            "default": {
+                "description": "String"
+            }
+        }
+    },
+    "GetSettingPolicyByUUID": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String!"
+            },
+            "scopes": {
+                "description": "[Scope]"
+            },
+            "settingsManagers": {
+                "description": "[SettingsManager]"
+            },
+            "schedule": {
+                "description": "String"
+            },
+            "disabled": {
+                "description": "String"
+            },
+            "note": {
+                "description": "String"
+            },
+            "readOnly": {
+                "description": "String"
+            },
+            "default": {
+                "description": "String"
+            }
+        }
+    },
+    "EditSettingPolicyByUUID": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String!"
+            },
+            "scopes": {
+                "description": "[Scope]"
+            },
+            "settingsManagers": {
+                "description": "[SettingsManager]"
+            },
+            "schedule": {
+                "description": "String"
+            },
+            "disabled": {
+                "description": "String"
+            },
+            "note": {
+                "description": "String"
+            },
+            "readOnly": {
+                "description": "String"
+            },
+            "default": {
+                "description": "String"
+            }
+        }
+    },
+    "Links": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Scope": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "entitiesCount": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "groupType": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "isStatic": {
+                "description": "String"
+            },
+            "logicalOperator": {
+                "description": "String"
+            },
+            "criteriaList": {
+                "description": "String"
+            },
+            "memberUuidList": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "String"
+            },
+            "temporary": {
+                "description": "String"
+            },
+            "activeEntitiesCount": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "memberTypes": {
+                "description": "String"
+            },
+            "entityTypes": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "groupOrigin": {
+                "description": "String"
+            },
+            "targetType": {
+                "description": "String"
+            },
+            "groupClassName": {
+                "description": "String"
+            }
+        }
+    },
+    "SettingsManager": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "category": {
+                "description": "String"
+            },
+            "settings": {
+                "description": "String"
+            }
+        }
+    },
+    "GetSettingPolicy": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String!"
+            },
+            "scopes": {
+                "description": "[Scope]"
+            },
+            "settingsManagers": {
+                "description": "[SettingsManager]"
+            },
+            "schedule": {
+                "description": "String"
+            },
+            "disabled": {
+                "description": "String"
+            },
+            "note": {
+                "description": "String"
+            },
+            "readOnly": {
+                "description": "String"
+            },
+            "default": {
+                "description": "String"
+            }
+        }
+    },
+    "DeleteSettingPolicyByUUID": {
+        "description": "",
+        "fields": {
+            "message": {
+                "description": "String"
+            }
+        }
+    }
+}

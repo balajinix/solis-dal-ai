@@ -1,0 +1,11 @@
+schema @sdl(
+  files: [
+    "markets-actions.graphql",
+    "markets-actions_1.graphql",
+    "turbo.graphql",
+  ],
+  visibility: { expose: true, types: "Query", fields: "getCallGroup" }
+) {
+  query: Query
+  mutation: Mutation
+}

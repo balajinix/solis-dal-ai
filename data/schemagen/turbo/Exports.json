@@ -1,0 +1,25 @@
+{
+    "Exportdiagdata": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "export_id": {
+                "description": "ID!"
+            },
+            "status": {
+                "description": "String!"
+            },
+            "error_message": {
+                "description": "String"
+            },
+            "created_at": {
+                "description": "String"
+            },
+            "updated_at": {
+                "description": "String"
+            }
+        }
+    }
+}

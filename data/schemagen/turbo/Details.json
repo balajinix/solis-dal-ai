@@ -1,0 +1,90 @@
+{
+    "GetActionDetailsByUuids": {
+        "description": "",
+        "fields": {
+            "uuid": {
+                "description": "ID!"
+            },
+            "title": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            },
+            "createdBy": {
+                "description": "User"
+            },
+            "tags": {
+                "description": "[Tag!]!"
+            },
+            "files": {
+                "description": "[File!]!"
+            },
+            "comments": {
+                "description": "[Comment!]!"
+            }
+        }
+    },
+    "User": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "email": {
+                "description": "String!"
+            }
+        }
+    },
+    "Tag": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            }
+        }
+    },
+    "File": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "url": {
+                "description": "String!"
+            }
+        }
+    },
+    "Comment": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "text": {
+                "description": "String!"
+            },
+            "createdBy": {
+                "description": "User!"
+            },
+            "createdAt": {
+                "description": "String!"
+            }
+        }
+    }
+}

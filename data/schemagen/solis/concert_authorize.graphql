@@ -1,0 +1,15 @@
+type concert_TokenDetails {
+  password: String
+  username: String
+  display_name: String
+  expiry: Int
+  instance_id: String
+  is_authenticated: Boolean!
+  quickstart: Boolean!
+  roles: [String!]!
+  token: String
+}
+
+type Query {
+  concert_authorize: concert_TokenDetails
+}

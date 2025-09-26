@@ -1,0 +1,68 @@
+{
+    "GetRolesResponse": {
+        "description": "",
+        "fields": {
+            "roles": {
+                "description": "[Role]"
+            },
+            "next": {
+                "description": "Link"
+            },
+            "previous": {
+                "description": "Link"
+            }
+        }
+    },
+    "Role": {
+        "description": "",
+        "fields": {
+            "uuid": {
+                "description": "ID!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "links": {
+                "description": "[Link]"
+            }
+        }
+    },
+    "Link": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    }
+}

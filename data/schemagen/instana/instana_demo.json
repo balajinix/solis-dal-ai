@@ -1,0 +1,168 @@
+{
+    "AdjustedTimeframe": {
+        "description": "",
+        "fields": {
+            "to": {
+                "description": "Int!"
+            },
+            "windowSize": {
+                "description": "Int!"
+            }
+        }
+    },
+    "Service": {
+        "description": "",
+        "fields": {
+            "entityType": {
+                "description": "String!"
+            },
+            "id": {
+                "description": "String!"
+            },
+            "label": {
+                "description": "String!"
+            },
+            "snapshotIds": {
+                "description": "[String!]!"
+            },
+            "technologies": {
+                "description": "[String!]!"
+            },
+            "types": {
+                "description": "[String!]!"
+            }
+        }
+    },
+    "ServiceMetrics": {
+        "description": "",
+        "fields": {
+            "metrics": {
+                "description": "[JSON!]!"
+            },
+            "items": {
+                "description": "[Service!]!"
+            },
+            "page": {
+                "description": "Int!"
+            },
+            "pageSize": {
+                "description": "Int!"
+            },
+            "totalHits": {
+                "description": "Int!"
+            }
+        }
+    },
+    "ServiceTopology": {
+        "description": "",
+        "fields": {
+            "connections": {
+                "description": "[Connection!]!"
+            },
+            "services": {
+                "description": "[Service!]!"
+            }
+        }
+    },
+    "Connection": {
+        "description": "",
+        "fields": {
+            "calls": {
+                "description": "Int!"
+            },
+            "errorRate": {
+                "description": "Float!"
+            },
+            "from": {
+                "description": "String!"
+            },
+            "latency": {
+                "description": "Float!"
+            },
+            "to": {
+                "description": "String!"
+            }
+        }
+    },
+    "EntityHealthInfo": {
+        "description": "",
+        "fields": {
+            "maxSeverity": {
+                "description": "Int!"
+            },
+            "openIssues": {
+                "description": "[OpenIssue!]!"
+            },
+            "plugin": {
+                "description": "String!"
+            },
+            "problem": {
+                "description": "Problem!"
+            },
+            "rca": {
+                "description": "JSON!"
+            },
+            "state": {
+                "description": "String!"
+            },
+            "type": {
+                "description": "String!"
+            }
+        }
+    },
+    "OpenIssue": {
+        "description": "",
+        "fields": {
+            "end": {
+                "description": "Int!"
+            },
+            "endpointServiceId": {
+                "description": "String!"
+            },
+            "entityId": {
+                "description": "String!"
+            },
+            "entityType": {
+                "description": "String!"
+            },
+            "id": {
+                "description": "String!"
+            },
+            "metadata": {
+                "description": "JSON!"
+            },
+            "metricAccessId": {
+                "description": "String!"
+            },
+            "start": {
+                "description": "Int!"
+            }
+        }
+    },
+    "Entity": {
+        "description": "",
+        "fields": {
+            "entityHealthInfo": {
+                "description": "EntityHealthInfo!"
+            },
+            "label": {
+                "description": "String!"
+            },
+            "metrics": {
+                "description": "JSON!"
+            },
+            "plugin": {
+                "description": "String!"
+            },
+            "snapshotId": {
+                "description": "String!"
+            },
+            "tags": {
+                "description": "JSON!"
+            },
+            "time": {
+                "description": "Int!"
+            }
+        }
+    }
+}

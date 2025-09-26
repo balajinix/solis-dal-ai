@@ -1,0 +1,13 @@
+{
+    "concert_SuccessResponse": {
+        "description": "",
+        "fields": {
+            "message": {
+                "description": "String"
+            },
+            "message_code": {
+                "description": "String"
+            }
+        }
+    }
+}

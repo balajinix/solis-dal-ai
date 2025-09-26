@@ -1,0 +1,40 @@
+{
+    "ConcertCvesPublicAccessPoints": {
+        "description": "",
+        "fields": {
+            "token": {
+                "description": "Secret"
+            },
+            "cves": {
+                "description": "[ConcertCve]"
+            },
+            "highestRisk": {
+                "description": "String"
+            },
+            "mostImpact": {
+                "description": "String"
+            }
+        }
+    },
+    "ConcertCve": {
+        "description": "",
+        "fields": {
+            "cve": {
+                "description": "String"
+            },
+            "impactedPublicAccessPoints": {
+                "description": "Int"
+            },
+            "priority": {
+                "description": "String"
+            },
+            "riskScore": {
+                "description": "Int"
+            }
+        }
+    },
+    "Secret": {
+        "description": "",
+        "fields": {}
+    }
+}

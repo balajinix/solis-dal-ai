@@ -1,0 +1,200 @@
+{
+    "IndexLicenses": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "licenseOwner": {
+                "description": "String"
+            },
+            "email": {
+                "description": "String"
+            },
+            "customerId": {
+                "description": "String"
+            },
+            "expirationDate": {
+                "description": "String"
+            },
+            "features": {
+                "description": "String"
+            },
+            "numLicensedEntities": {
+                "description": "String"
+            },
+            "numInUseEntities": {
+                "description": "String"
+            },
+            "edition": {
+                "description": "String"
+            },
+            "filename": {
+                "description": "String"
+            },
+            "countedEntity": {
+                "description": "String"
+            },
+            "licenseSchemaVersion": {
+                "description": "String"
+            },
+            "engagementType": {
+                "description": "String"
+            },
+            "companyName": {
+                "description": "String"
+            },
+            "parentCompanyName": {
+                "description": "String"
+            },
+            "territory": {
+                "description": "String"
+            },
+            "iscId": {
+                "description": "String"
+            },
+            "iscPovId": {
+                "description": "String"
+            },
+            "maxReportEditorsCount": {
+                "description": "String"
+            },
+            "expirationDateTime": {
+                "description": "String"
+            },
+            "errorReasons": {
+                "description": "String"
+            },
+            "isValid": {
+                "description": "String"
+            },
+            "isExpired": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateLicensesFromMultipartFiles": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "licenseOwner": {
+                "description": "String"
+            },
+            "email": {
+                "description": "String"
+            },
+            "customerId": {
+                "description": "String"
+            },
+            "expirationDate": {
+                "description": "String"
+            },
+            "features": {
+                "description": "String"
+            },
+            "numLicensedEntities": {
+                "description": "String"
+            },
+            "numInUseEntities": {
+                "description": "String"
+            },
+            "edition": {
+                "description": "String"
+            },
+            "filename": {
+                "description": "String"
+            },
+            "countedEntity": {
+                "description": "String"
+            },
+            "licenseSchemaVersion": {
+                "description": "String"
+            },
+            "engagementType": {
+                "description": "String"
+            },
+            "companyName": {
+                "description": "String"
+            },
+            "parentCompanyName": {
+                "description": "String"
+            },
+            "territory": {
+                "description": "String"
+            },
+            "iscId": {
+                "description": "String"
+            },
+            "iscPovId": {
+                "description": "String"
+            },
+            "maxReportEditorsCount": {
+                "description": "String"
+            },
+            "expirationDateTime": {
+                "description": "String"
+            },
+            "errorReasons": {
+                "description": "String"
+            },
+            "isValid": {
+                "description": "String"
+            },
+            "isExpired": {
+                "description": "String"
+            }
+        }
+    },
+    "Link": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String!"
+            },
+            "href": {
+                "description": "String!"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    }
+}

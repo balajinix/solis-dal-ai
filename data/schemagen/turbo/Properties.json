@@ -1,0 +1,19 @@
+{
+    "GetAllProbeProperties": {
+        "description": "",
+        "fields": {
+            "probeId": {
+                "description": "String!"
+            },
+            "targetId": {
+                "description": "String!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "value": {
+                "description": "String!"
+            }
+        }
+    }
+}

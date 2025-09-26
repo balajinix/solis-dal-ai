@@ -1,0 +1,20 @@
+query  {
+  getInfraTopology(includeData: true) {
+    nodes {
+      id
+      label
+      plugin
+      entityId {
+        host
+        pluginId
+        steadyId
+      }
+      data
+    }
+    edges {
+      source
+      destination
+      relation
+    }
+  }
+}

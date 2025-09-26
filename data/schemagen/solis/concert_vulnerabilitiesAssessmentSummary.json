@@ -1,0 +1,31 @@
+{
+    "ConcertVulnerabilitiesAssessmentSummary": {
+        "description": "",
+        "fields": {
+            "token": {
+                "description": "Secret"
+            },
+            "closed": {
+                "description": "Int"
+            },
+            "exceptionApproved": {
+                "description": "Int"
+            },
+            "exceptionRequested": {
+                "description": "Int"
+            },
+            "falsePositive": {
+                "description": "Int"
+            },
+            "fixInProgress": {
+                "description": "Int"
+            },
+            "inProgress": {
+                "description": "Int"
+            },
+            "unAssessed": {
+                "description": "Int"
+            }
+        }
+    }
+}

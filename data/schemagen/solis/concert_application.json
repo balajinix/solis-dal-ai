@@ -1,0 +1,343 @@
+{
+    "concert_Application": {
+        "description": "",
+        "fields": {
+            "application_id": {
+                "description": "String!"
+            },
+            "remove_associations": {
+                "description": "Boolean"
+            },
+            "token": {
+                "description": "Secret"
+            },
+            "associations": {
+                "description": "concert_ApplicationAssociationsInfo"
+            },
+            "auth_user_role": {
+                "description": "String"
+            },
+            "business_id": {
+                "description": "String"
+            },
+            "business_name": {
+                "description": "String"
+            },
+            "business_units": {
+                "description": "[String!]!"
+            },
+            "created_on": {
+                "description": "Int"
+            },
+            "criticality": {
+                "description": "Int!"
+            },
+            "data_impact_risk": {
+                "description": "Int"
+            },
+            "description": {
+                "description": "String"
+            },
+            "id": {
+                "description": "String!"
+            },
+            "last_modified_by": {
+                "description": "String"
+            },
+            "last_updated_by": {
+                "description": "String"
+            },
+            "last_updated_on": {
+                "description": "Int"
+            },
+            "latest": {
+                "description": "Boolean!"
+            },
+            "name": {
+                "description": "String"
+            },
+            "properties": {
+                "description": "concert_ApplicationReleaseProperties!"
+            },
+            "resilience_status": {
+                "description": "String"
+            },
+            "revenue_per_hour": {
+                "description": "Float"
+            },
+            "sample": {
+                "description": "Boolean!"
+            },
+            "status": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "[concert_TagsPrototype!]!"
+            },
+            "version": {
+                "description": "String"
+            },
+            "type": {
+                "description": "concert_ArtifactType!"
+            },
+            "uri": {
+                "description": "String"
+            },
+            "url": {
+                "description": "String"
+            },
+            "file_name": {
+                "description": "String"
+            },
+            "bom_ref": {
+                "description": "String"
+            },
+            "cyclonedx_link": {
+                "description": "String"
+            },
+            "digest": {
+                "description": "String"
+            },
+            "image_tag": {
+                "description": "String"
+            },
+            "purl": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "build_artifacts": {
+                "description": "[concert_BuildArtifact!]!"
+            },
+            "environments": {
+                "description": "[concert_AppEnvironment!]!"
+            },
+            "releases": {
+                "description": "[concert_Release!]!"
+            },
+            "source_repos": {
+                "description": "[concert_SourceRepo!]!"
+            }
+        }
+    },
+    "concert_ApplicationAssociationsInfo": {
+        "description": "",
+        "fields": {
+            "build_artifacts": {
+                "description": "[concert_BuildArtifact!]!"
+            },
+            "environments": {
+                "description": "[concert_AppEnvironment!]!"
+            },
+            "releases": {
+                "description": "[concert_Release!]!"
+            },
+            "source_repos": {
+                "description": "[concert_SourceRepo!]!"
+            }
+        }
+    },
+    "concert_BuildArtifact": {
+        "description": "",
+        "fields": {
+            "associations": {
+                "description": "concert_BuildArtifactAssociations"
+            },
+            "bom_ref": {
+                "description": "String"
+            },
+            "cyclonedx_link": {
+                "description": "String"
+            },
+            "data_impact_risk": {
+                "description": "Int"
+            },
+            "digest": {
+                "description": "String"
+            },
+            "file_name": {
+                "description": "String"
+            },
+            "id": {
+                "description": "String!"
+            },
+            "image_tag": {
+                "description": "String"
+            },
+            "last_updated_by": {
+                "description": "String"
+            },
+            "last_updated_on": {
+                "description": "Int"
+            },
+            "name": {
+                "description": "String"
+            },
+            "purl": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "[concert_TagsPrototype!]!"
+            },
+            "type": {
+                "description": "concert_ArtifactType!"
+            },
+            "uri": {
+                "description": "String"
+            },
+            "url": {
+                "description": "String"
+            },
+            "version": {
+                "description": "String"
+            },
+            "access_points": {
+                "description": "[concert_AssociationID!]!"
+            },
+            "applications": {
+                "description": "[concert_Release!]!"
+            },
+            "environments": {
+                "description": "[concert_AssociationID!]!"
+            },
+            "source_repos": {
+                "description": "[concert_AssociationID!]!"
+            }
+        }
+    },
+    "concert_BuildArtifactAssociations": {
+        "description": "",
+        "fields": {
+            "access_points": {
+                "description": "[concert_AssociationID!]!"
+            },
+            "applications": {
+                "description": "[concert_Release!]!"
+            },
+            "environments": {
+                "description": "[concert_AssociationID!]!"
+            },
+            "source_repos": {
+                "description": "[concert_AssociationID!]!"
+            }
+        }
+    },
+    "concert_AppEnvironment": {
+        "description": "",
+        "fields": {
+            "auth_user_role": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "id": {
+                "description": "String!"
+            },
+            "last_updated_by": {
+                "description": "String!"
+            },
+            "last_updated_on": {
+                "description": "Int"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "platform_k8": {
+                "description": "String"
+            },
+            "purpose": {
+                "description": "String"
+            },
+            "region": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "[concert_TagsPrototype!]!"
+            },
+            "type": {
+                "description": "String"
+            }
+        }
+    },
+    "concert_Release": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "String!"
+            },
+            "version": {
+                "description": "String"
+            }
+        }
+    },
+    "concert_SourceRepo": {
+        "description": "",
+        "fields": {
+            "associations": {
+                "description": "concert_RepositoryAssociations"
+            },
+            "branch": {
+                "description": "String"
+            },
+            "commit_sha": {
+                "description": "String"
+            },
+            "cyclonedx_link": {
+                "description": "String"
+            },
+            "id": {
+                "description": "String!"
+            },
+            "last_updated_by": {
+                "description": "String!"
+            },
+            "last_updated_on": {
+                "description": "Int!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "repo_url": {
+                "description": "String!"
+            },
+            "tags": {
+                "description": "[concert_TagsPrototype!]!"
+            }
+        }
+    },
+    "concert_RepositoryAssociations": {
+        "description": "",
+        "fields": {
+            "build_artifacts": {
+                "description": "[concert_AssociationID!]!"
+            }
+        }
+    },
+    "concert_TagsPrototype": {
+        "description": "",
+        "fields": {
+            "color": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String!"
+            }
+        }
+    },
+    "concert_ArtifactType": {
+        "description": "",
+        "fields": {}
+    },
+    "Secret": {
+        "description": "",
+        "fields": {}
+    }
+}

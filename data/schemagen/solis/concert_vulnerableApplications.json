@@ -1,0 +1,47 @@
+{
+    "Secret": {
+        "description": "",
+        "fields": {
+            "description": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "fields": {
+                "description": "JSON"
+            }
+        }
+    },
+    "concert_VulnerableApplications": {
+        "description": "",
+        "fields": {
+            "application_id": {
+                "description": "String"
+            },
+            "cost": {
+                "description": "String"
+            },
+            "cves": {
+                "description": "Int"
+            },
+            "impacted_public_api": {
+                "description": "Int"
+            },
+            "risk_score": {
+                "description": "Float"
+            }
+        }
+    },
+    "concert_VulnerableApplicationsCollection": {
+        "description": "",
+        "fields": {
+            "token": {
+                "description": "Secret"
+            },
+            "vulnerable_applications": {
+                "description": "[concert_VulnerableApplications]"
+            }
+        }
+    }
+}

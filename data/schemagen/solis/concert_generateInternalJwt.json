@@ -1,0 +1,39 @@
+{
+    "concert_TokenDetails": {
+        "description": "",
+        "fields": {
+            "username": {
+                "description": "String"
+            },
+            "display_name": {
+                "description": "String"
+            },
+            "expiry": {
+                "description": "Int"
+            },
+            "instance_id": {
+                "description": "String"
+            },
+            "is_authenticated": {
+                "description": "Boolean!"
+            },
+            "quickstart": {
+                "description": "Boolean!"
+            },
+            "roles": {
+                "description": "[String!]!"
+            },
+            "token": {
+                "description": "String"
+            }
+        }
+    },
+    "Mutation": {
+        "description": "",
+        "fields": {
+            "concert_generateInternalJwt": {
+                "description": "concert_TokenDetails"
+            }
+        }
+    }
+}

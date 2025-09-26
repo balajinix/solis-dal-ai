@@ -1,0 +1,1 @@
+{"timestamp": ["int"], "timestamp_readable": ["str"], "application_id": ["str"], "application_label": ["str"], "calls_per_second": ["float"], "calls_sum": ["float"], "erroneousCalls_per_second": ["float"], "latency_mean": ["float"], "latency_max": ["float"]}

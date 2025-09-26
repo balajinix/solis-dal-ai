@@ -1,0 +1,79 @@
+{
+    "HealthCategory": {
+        "description": "",
+        "fields": {
+            "healthCategory": {
+                "description": "String!"
+            },
+            "categoryDisplayName": {
+                "description": "String!"
+            },
+            "categoryHealthState": {
+                "description": "String!"
+            },
+            "responseItems": {
+                "description": "[Subcategory!]!"
+            }
+        }
+    },
+    "Subcategory": {
+        "description": "",
+        "fields": {
+            "subcategory": {
+                "description": "String!"
+            },
+            "healthState": {
+                "description": "String!"
+            },
+            "numberOfItems": {
+                "description": "String!"
+            },
+            "recommendations": {
+                "description": "String!"
+            }
+        }
+    },
+    "TargetHealth": {
+        "description": "",
+        "fields": {
+            "errorText": {
+                "description": "String"
+            },
+            "healthCategory": {
+                "description": "String!"
+            },
+            "healthClassDiscriminator": {
+                "description": "String!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "targetName": {
+                "description": "String!"
+            },
+            "rollupState": {
+                "description": "String!"
+            },
+            "timeOfFirstFailure": {
+                "description": "String"
+            },
+            "targetErrorDetails": {
+                "description": "TargetErrorDetails"
+            },
+            "targetStatusSubcategory": {
+                "description": "String"
+            },
+            "healthState": {
+                "description": "String"
+            }
+        }
+    },
+    "TargetErrorDetails": {
+        "description": "",
+        "fields": {
+            "targetErrorDetailsClass": {
+                "description": "String"
+            }
+        }
+    }
+}

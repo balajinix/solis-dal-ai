@@ -1,0 +1,286 @@
+{
+    "ConcertVulnerabilityCollection": {
+        "description": "",
+        "fields": {
+            "filter": {
+                "description": "String"
+            },
+            "pageNumber": {
+                "description": "Int"
+            },
+            "pageSize": {
+                "description": "Int"
+            },
+            "search": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "showAssociations": {
+                "description": "String"
+            },
+            "sortBy": {
+                "description": "String"
+            },
+            "sortDirection": {
+                "description": "concert_SortDirection"
+            },
+            "cves": {
+                "description": "[ConcertVulnerability]"
+            }
+        }
+    },
+    "ConcertVulnerability": {
+        "description": "",
+        "fields": {
+            "accessPointCount": {
+                "description": "Int"
+            },
+            "aliases": {
+                "description": "[String]"
+            },
+            "applicationCount": {
+                "description": "Int"
+            },
+            "associations": {
+                "description": "ConcertVulnerabilityAssociations"
+            },
+            "comment": {
+                "description": "String"
+            },
+            "componentId": {
+                "description": "String"
+            },
+            "componentType": {
+                "description": "concert_ComponentType"
+            },
+            "customScore": {
+                "description": "Float"
+            },
+            "cve": {
+                "description": "String"
+            },
+            "cvss": {
+                "description": "Float"
+            },
+            "deprioritizedFindings": {
+                "description": "Int"
+            },
+            "description": {
+                "description": "String"
+            },
+            "exceptionsRequested": {
+                "description": "Int"
+            },
+            "exceptionsRequestedCount": {
+                "description": "String"
+            },
+            "findings": {
+                "description": "[ConcertVulnerabilityAssociationComponent]"
+            },
+            "hasExceptionsRequested": {
+                "description": "Boolean"
+            },
+            "hasOpenTickets": {
+                "description": "Boolean"
+            },
+            "hasUnassessedFindings": {
+                "description": "Boolean"
+            },
+            "highestFindingPriority": {
+                "description": "String"
+            },
+            "highestFindingRiskScore": {
+                "description": "Int"
+            },
+            "openTickets": {
+                "description": "Int"
+            },
+            "osvResponseMessage": {
+                "description": "String"
+            },
+            "packageName": {
+                "description": "String"
+            },
+            "packageType": {
+                "description": "String"
+            },
+            "packageVersion": {
+                "description": "String"
+            },
+            "priority1Findings": {
+                "description": "Int"
+            },
+            "priority2Findings": {
+                "description": "Int"
+            },
+            "priority3Findings": {
+                "description": "Int"
+            },
+            "relatedCves": {
+                "description": "[String]"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "state": {
+                "description": "concert_AssessmentState"
+            },
+            "totalFindings": {
+                "description": "Int"
+            },
+            "unassessedFindings": {
+                "description": "Int"
+            },
+            "vector": {
+                "description": "String"
+            },
+            "vulnerabilityFindingsId": {
+                "description": "String"
+            },
+            "wxDetails": {
+                "description": "String"
+            },
+            "wxRecommendation": {
+                "description": "String"
+            }
+        }
+    },
+    "ConcertVulnerabilityAssociations": {
+        "description": "",
+        "fields": {
+            "buildArtifacts": {
+                "description": "[ConcertAssociatedBuildArtifacts]"
+            }
+        }
+    },
+    "ConcertAssociatedBuildArtifacts": {
+        "description": "",
+        "fields": {
+            "digest": {
+                "description": "String"
+            },
+            "id": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "tag": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            }
+        }
+    },
+    "concert_ComponentType": {
+        "description": "",
+        "fields": {}
+    },
+    "concert_SortDirection": {
+        "description": "",
+        "fields": {}
+    },
+    "concert_AssessmentState": {
+        "description": "",
+        "fields": {}
+    },
+    "concert_SourceEntityType": {
+        "description": "",
+        "fields": {}
+    },
+    "concert_AssessmentCustomDetails": {
+        "description": "",
+        "fields": {
+            "comments": {
+                "description": "String"
+            },
+            "complexity": {
+                "description": "String"
+            },
+            "effort": {
+                "description": "String"
+            },
+            "guidance": {
+                "description": "String"
+            }
+        }
+    },
+    "concert_IssueLink": {
+        "description": "",
+        "fields": {
+            "assignees": {
+                "description": "[String!]!"
+            },
+            "hasIssueUpdated": {
+                "description": "Boolean"
+            },
+            "issueId": {
+                "description": "String!"
+            },
+            "labels": {
+                "description": "[String!]!"
+            },
+            "system": {
+                "description": "String!"
+            },
+            "systemStatus": {
+                "description": "String!"
+            },
+            "url": {
+                "description": "String!"
+            }
+        }
+    },
+    "concert_HistoryDetails": {
+        "description": "",
+        "fields": {
+            "comment": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "timestamp": {
+                "description": "Int"
+            },
+            "updatedBy": {
+                "description": "String"
+            }
+        }
+    },
+    "concert_Issue": {
+        "description": "",
+        "fields": {
+            "comment": {
+                "description": "String"
+            },
+            "fixedOn": {
+                "description": "Int"
+            },
+            "id": {
+                "description": "String"
+            },
+            "idType": {
+                "description": "String"
+            },
+            "issueLink": {
+                "description": "concert_IssueLink"
+            },
+            "lastUpdatedBy": {
+                "description": "String"
+            },
+            "lastUpdatedOn": {
+                "description": "Int"
+            },
+            "openedOn": {
+                "description": "Int"
+            },
+            "status": {
+                "description": "String"
+            }
+        }
+    }
+}

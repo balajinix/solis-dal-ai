@@ -1,0 +1,18 @@
+{
+    "Use Instana Probe to get Instana entities and convert them into Turbo entities.": "",
+    "Get Instana Applications": "./data/results/instana_turbo_poc/applications.json",
+    "Get snapshot details": "./data/results/instana_turbo_poc/snapshots.json",
+    "Get snapshot metrics for each supported plugin": "./data/results/instana_turbo_poc/snapshot_metrics.json",
+    "Get SLI": "./data/results/instana_turbo_poc/sli.json",
+    "Get Services for each Instana Application (Prerequisite: Applications)": "./data/results/instana_turbo_poc/services.json",
+    "Get Endpoints for each Instana Application (Prerequisite: Applications)": "./data/results/instana_turbo_poc/endpoints.json",
+    "Get Process Calls for each Instana Application (Prerequisite: Applications and Snapshots)": "./data/results/instana_turbo_poc/process_calls.json",
+    "Tell me which active vulnerabilities related to container images my applications run time may have?": "",
+    "Show all active CVEs": "",
+    "Show all applications and calls affected by a particular CVE": "",
+    "Show all vulnerabilities for a specific entity/container": "",
+    "Show all vulnerabilities for a specific application.": "",
+    "Show all entities/containers affected by CVEs (All Detections)": "",
+    "Show all entities/containers affected by a particular CVE": "",
+    "Get me the list of recommended actions for five of my applications and show me all the services and number of endpoints within a given app and the severity and description of recommended actions for the time period 2025-03-18, 2025-03-25": ""
+}

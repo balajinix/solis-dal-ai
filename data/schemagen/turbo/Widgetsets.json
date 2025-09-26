@@ -1,0 +1,179 @@
+{
+    "GetWidgetsetList": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "startPeriod": {
+                "description": "String"
+            },
+            "endPeriod": {
+                "description": "String"
+            },
+            "widgets": {
+                "description": "[Widget!]!"
+            }
+        }
+    },
+    "Link": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String!"
+            },
+            "href": {
+                "description": "String!"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Widget": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "startPeriod": {
+                "description": "String"
+            },
+            "endPeriod": {
+                "description": "String"
+            },
+            "row": {
+                "description": "String"
+            },
+            "column": {
+                "description": "String"
+            },
+            "sizeRows": {
+                "description": "String"
+            },
+            "sizeColumns": {
+                "description": "String"
+            },
+            "widgetsetId": {
+                "description": "String"
+            },
+            "widgetElements": {
+                "description": "String"
+            },
+            "widgetSource": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateWidgetset": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "startPeriod": {
+                "description": "String"
+            },
+            "endPeriod": {
+                "description": "String"
+            },
+            "widgets": {
+                "description": "[Widget!]!"
+            }
+        }
+    },
+    "UpdateWidgetset": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "startPeriod": {
+                "description": "String"
+            },
+            "endPeriod": {
+                "description": "String"
+            },
+            "widgets": {
+                "description": "[Widget!]!"
+            }
+        }
+    },
+    "DeleteWidgetset": {
+        "description": "",
+        "fields": {
+            "uuid": {
+                "description": "String!"
+            }
+        }
+    }
+}

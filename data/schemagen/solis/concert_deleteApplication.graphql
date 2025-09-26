@@ -1,0 +1,11 @@
+type ConcertDeleteApplication {
+  application_id: String!
+  delete_all_versions: Boolean
+  is_cascade_delete: Boolean
+  remove_associations: Boolean
+  token: Secret
+}
+
+type Mutation {
+  concertDeleteApplication(input: ConcertDeleteApplication!): Boolean
+}

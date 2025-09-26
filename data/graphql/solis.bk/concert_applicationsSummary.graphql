@@ -1,0 +1,12 @@
+type ConcertAppComponentCount {
+  application_id: String!
+  token: Secret!
+  environments: Int!
+  images: Int!
+  libraries: Int!
+  source_repos: Int!
+}
+
+type Query {
+  concert_applicationsSummary(application_id: String!, token: String!): ConcertAppComponentCount
+}

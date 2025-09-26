@@ -1,0 +1,8 @@
+2025-06-20 22:22:34,414 - DEBUG - mcp.server.lowlevel.server - __init__ - Line:147 - Initializing server 'Kubecost Cloud Cost Server'
+2025-06-20 22:22:34,414 - DEBUG - mcp.server.lowlevel.server - decorator - Line:386 - Registering handler for ListToolsRequest
+2025-06-20 22:22:34,414 - DEBUG - mcp.server.lowlevel.server - decorator - Line:408 - Registering handler for CallToolRequest
+2025-06-20 22:22:34,414 - DEBUG - mcp.server.lowlevel.server - decorator - Line:254 - Registering handler for ListResourcesRequest
+2025-06-20 22:22:34,414 - DEBUG - mcp.server.lowlevel.server - decorator - Line:288 - Registering handler for ReadResourceRequest
+2025-06-20 22:22:34,414 - DEBUG - mcp.server.lowlevel.server - decorator - Line:224 - Registering handler for PromptListRequest
+2025-06-20 22:22:34,414 - DEBUG - mcp.server.lowlevel.server - decorator - Line:241 - Registering handler for GetPromptRequest
+2025-06-20 22:22:34,414 - DEBUG - mcp.server.lowlevel.server - decorator - Line:269 - Registering handler for ListResourceTemplatesRequest

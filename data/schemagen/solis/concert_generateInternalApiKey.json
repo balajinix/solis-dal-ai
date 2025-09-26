@@ -1,0 +1,17 @@
+{
+    "concert_ApiKey": {
+        "description": "",
+        "fields": {
+            "username": {
+                "description": "String!"
+            },
+            "apikey": {
+                "description": "String"
+            }
+        }
+    },
+    "Mutation": {
+        "description": "",
+        "fields": {}
+    }
+}

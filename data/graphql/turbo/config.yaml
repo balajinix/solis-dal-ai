@@ -1,0 +1,8 @@
+configurationset:
+  - configuration:
+      name: turbonomics
+      hostname: sales1.demo.turbonomic.com
+      client_id: STEPZEN_TURBONOMICS_CLIENT_ID
+      client_secret: STEPZEN_TURBONOMICS_CLIENT_SECRET
+      role: OBSERVER
+

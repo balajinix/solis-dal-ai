@@ -1,0 +1,615 @@
+{
+    "GetTemplate": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "price": {
+                "description": "String"
+            },
+            "model": {
+                "description": "String"
+            },
+            "cpuModel": {
+                "description": "String"
+            },
+            "vendor": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "image": {
+                "description": "String"
+            },
+            "imageTag": {
+                "description": "String"
+            },
+            "cmdWithArgs": {
+                "description": "String"
+            },
+            "dbEngine": {
+                "description": "String"
+            },
+            "dbEdition": {
+                "description": "String"
+            },
+            "computeResources": {
+                "description": "[ComputeResources]"
+            },
+            "storageResources": {
+                "description": "[StorageResources]"
+            },
+            "networkResources": {
+                "description": "[NetworkResources]"
+            },
+            "infrastructureResources": {
+                "description": "[InfrastructureResources]"
+            },
+            "deploymentProfile": {
+                "description": "String"
+            },
+            "discovered": {
+                "description": "String"
+            },
+            "family": {
+                "description": "String"
+            },
+            "enableMatch": {
+                "description": "String"
+            }
+        }
+    },
+    "Links": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "ComputeResources": {
+        "description": "",
+        "fields": {
+            "stats": {
+                "description": "String"
+            },
+            "provider": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "relatedResources": {
+                "description": "String"
+            },
+            "linkedResources": {
+                "description": "String"
+            }
+        }
+    },
+    "StorageResources": {
+        "description": "",
+        "fields": {
+            "stats": {
+                "description": "String"
+            },
+            "provider": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "relatedResources": {
+                "description": "String"
+            },
+            "linkedResources": {
+                "description": "String"
+            }
+        }
+    },
+    "NetworkResources": {
+        "description": "",
+        "fields": {
+            "stats": {
+                "description": "String"
+            },
+            "provider": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "relatedResources": {
+                "description": "String"
+            },
+            "linkedResources": {
+                "description": "String"
+            }
+        }
+    },
+    "InfrastructureResources": {
+        "description": "",
+        "fields": {
+            "stats": {
+                "description": "String"
+            },
+            "provider": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "relatedResources": {
+                "description": "String"
+            },
+            "linkedResources": {
+                "description": "String"
+            }
+        }
+    },
+    "GetTemplates": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "price": {
+                "description": "String"
+            },
+            "model": {
+                "description": "String"
+            },
+            "cpuModel": {
+                "description": "String"
+            },
+            "vendor": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "image": {
+                "description": "String"
+            },
+            "imageTag": {
+                "description": "String"
+            },
+            "cmdWithArgs": {
+                "description": "String"
+            },
+            "dbEngine": {
+                "description": "String"
+            },
+            "dbEdition": {
+                "description": "String"
+            },
+            "computeResources": {
+                "description": "[ComputeResources]"
+            },
+            "storageResources": {
+                "description": "[StorageResources]"
+            },
+            "networkResources": {
+                "description": "[NetworkResources]"
+            },
+            "infrastructureResources": {
+                "description": "[InfrastructureResources]"
+            },
+            "deploymentProfile": {
+                "description": "String"
+            },
+            "discovered": {
+                "description": "String"
+            },
+            "family": {
+                "description": "String"
+            },
+            "enableMatch": {
+                "description": "String"
+            }
+        }
+    },
+    "AddTemplate": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "price": {
+                "description": "String"
+            },
+            "model": {
+                "description": "String"
+            },
+            "cpuModel": {
+                "description": "String"
+            },
+            "vendor": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "image": {
+                "description": "String"
+            },
+            "imageTag": {
+                "description": "String"
+            },
+            "cmdWithArgs": {
+                "description": "String"
+            },
+            "dbEngine": {
+                "description": "String"
+            },
+            "dbEdition": {
+                "description": "String"
+            },
+            "computeResources": {
+                "description": "ComputeResources"
+            },
+            "storageResources": {
+                "description": "StorageResources"
+            },
+            "networkResources": {
+                "description": "NetworkResources"
+            },
+            "infrastructureResources": {
+                "description": "InfrastructureResources"
+            },
+            "deploymentProfile": {
+                "description": "String"
+            },
+            "discovered": {
+                "description": "String"
+            },
+            "family": {
+                "description": "String"
+            },
+            "enableMatch": {
+                "description": "String"
+            }
+        }
+    },
+    "EditTemplate": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "price": {
+                "description": "String"
+            },
+            "model": {
+                "description": "String"
+            },
+            "cpuModel": {
+                "description": "String"
+            },
+            "vendor": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "image": {
+                "description": "String"
+            },
+            "imageTag": {
+                "description": "String"
+            },
+            "cmdWithArgs": {
+                "description": "String"
+            },
+            "dbEngine": {
+                "description": "String"
+            },
+            "dbEdition": {
+                "description": "String"
+            },
+            "computeResources": {
+                "description": "ComputeResources"
+            },
+            "storageResources": {
+                "description": "StorageResources"
+            },
+            "networkResources": {
+                "description": "NetworkResources"
+            },
+            "infrastructureResources": {
+                "description": "InfrastructureResources"
+            },
+            "deploymentProfile": {
+                "description": "String"
+            },
+            "discovered": {
+                "description": "String"
+            },
+            "family": {
+                "description": "String"
+            },
+            "enableMatch": {
+                "description": "String"
+            }
+        }
+    },
+    "DeleteTemplateByUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            }
+        }
+    },
+    "GetTemplateEntities": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "priceIndex": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "unplacementDetails": {
+                "description": "String"
+            },
+            "placedOn": {
+                "description": "String"
+            },
+            "notPlacedOn": {
+                "description": "String"
+            },
+            "unplacedExplanation": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severityBreakdown": {
+                "description": "String"
+            },
+            "remoteId": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "providers": {
+                "description": "[Provider]"
+            },
+            "consumers": {
+                "description": "[Consumer]"
+            },
+            "template": {
+                "description": "Template"
+            },
+            "numRelatedVMs": {
+                "description": "String"
+            },
+            "connectedEntities": {
+                "description": "[ConnectedEntity]"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "String"
+            },
+            "onDemandRateBefore": {
+                "description": "String"
+            },
+            "onDemandRateAfter": {
+                "description": "String"
+            }
+        }
+    },
+    "Provider": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Consumer": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Template": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "ConnectedEntity": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "GetTemplatePrices": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "price": {
+                "description": "String"
+            }
+        }
+    },
+    "GetTemplatePrice": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "price": {
+                "description": "String"
+            }
+        }
+    }
+}

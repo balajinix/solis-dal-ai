@@ -1,0 +1,17 @@
+type Secret {
+  description: String
+  type: String
+  fields: JSON
+}
+
+type concert_VulnerabilitiesSummary {
+  token: Secret
+  critical: Int
+  high: Int
+  low: Int
+  medium: Int
+}
+
+type Query {
+  concert_vulnerabilitiesSummary: concert_VulnerabilitiesSummary
+}

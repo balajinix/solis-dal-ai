@@ -1,0 +1,43 @@
+{
+    "ClientService": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "String!"
+            },
+            "supportedServices": {
+                "description": "String!"
+            },
+            "secret": {
+                "description": "String!"
+            },
+            "name": {
+                "description": "String!"
+            }
+        }
+    },
+    "CreateClientService": {
+        "description": "",
+        "fields": {
+            "clientService": {
+                "description": "ClientService!"
+            }
+        }
+    },
+    "DeleteClientService": {
+        "description": "",
+        "fields": {
+            "deletedId": {
+                "description": "String"
+            }
+        }
+    },
+    "GetClientService": {
+        "description": "",
+        "fields": {
+            "clientService": {
+                "description": "ClientService"
+            }
+        }
+    }
+}

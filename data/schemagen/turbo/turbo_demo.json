@@ -1,0 +1,300 @@
+{
+    "Link": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Uuid": {
+        "description": "",
+        "fields": {
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "EnvironmentType": {
+        "description": "",
+        "fields": {
+            "environmentType": {
+                "description": "String"
+            }
+        }
+    },
+    "RealtimeMarketReference": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link]"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Statistic": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link]"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[StatisticDetail]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "StatisticDetail": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link]"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "capacity": {
+                "description": "Capacity"
+            },
+            "reserved": {
+                "description": "Reserved"
+            },
+            "relatedEntityType": {
+                "description": "String"
+            },
+            "filters": {
+                "description": "[Filter]"
+            },
+            "relatedEntity": {
+                "description": "RealtimeMarketReference"
+            },
+            "numRelatedEntities": {
+                "description": "Int"
+            },
+            "units": {
+                "description": "String"
+            },
+            "values": {
+                "description": "Values"
+            },
+            "value": {
+                "description": "Float"
+            },
+            "commoditySource": {
+                "description": "CommoditySource"
+            },
+            "histUtilizations": {
+                "description": "[HistUtilization]"
+            }
+        }
+    },
+    "Capacity": {
+        "description": "",
+        "fields": {
+            "max": {
+                "description": "Float"
+            },
+            "min": {
+                "description": "Float"
+            },
+            "avg": {
+                "description": "Float"
+            },
+            "total": {
+                "description": "Float"
+            },
+            "totalMax": {
+                "description": "Float"
+            },
+            "totalMin": {
+                "description": "Float"
+            }
+        }
+    },
+    "Reserved": {
+        "description": "",
+        "fields": {
+            "max": {
+                "description": "Float"
+            },
+            "min": {
+                "description": "Float"
+            },
+            "avg": {
+                "description": "Float"
+            },
+            "total": {
+                "description": "Float"
+            },
+            "totalMax": {
+                "description": "Float"
+            },
+            "totalMin": {
+                "description": "Float"
+            }
+        }
+    },
+    "Values": {
+        "description": "",
+        "fields": {
+            "max": {
+                "description": "Float"
+            },
+            "min": {
+                "description": "Float"
+            },
+            "avg": {
+                "description": "Float"
+            },
+            "total": {
+                "description": "Float"
+            },
+            "totalMax": {
+                "description": "Float"
+            },
+            "totalMin": {
+                "description": "Float"
+            }
+        }
+    },
+    "CommoditySource": {
+        "description": "",
+        "fields": {
+            "capacityCommoditySource": {
+                "description": "String"
+            },
+            "usedCommoditySource": {
+                "description": "String"
+            },
+            "capacitySourceIndex": {
+                "description": "Int"
+            },
+            "usedSourceIndex": {
+                "description": "Int"
+            }
+        }
+    },
+    "HistUtilization": {
+        "description": "",
+        "fields": {
+            "type": {
+                "description": "String"
+            },
+            "usage": {
+                "description": "Float"
+            },
+            "capacity": {
+                "description": "Float"
+            },
+            "resizeMaxScalingObservationPeriod": {
+                "description": "Int"
+            },
+            "resizeScalingAggressiveness": {
+                "description": "Float"
+            }
+        }
+    },
+    "StatsResponse": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link]"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "EnvironmentType"
+            },
+            "realtimeMarketReference": {
+                "description": "RealtimeMarketReference"
+            },
+            "stats": {
+                "description": "[Statistic]"
+            }
+        }
+    },
+    "GetStatsQuery": {
+        "description": "",
+        "fields": {
+            "stats": {
+                "description": "[StatsResponse]"
+            }
+        }
+    },
+    "GetStatsByUuidsQuery": {
+        "description": "",
+        "fields": {
+            "stats": {
+                "description": "[StatsResponse]"
+            }
+        }
+    }
+}

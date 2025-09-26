@@ -1,0 +1,55 @@
+```graphql
+"""
+Get available action modes
+
+Fetches a list of available action modes.
+"""
+type GetAvailActionModesQuery {
+  """
+  A list of available action modes.
+
+  Each action mode includes an ID, name, and description.
+  """
+  actionModes: [ActionMode!]!
+}
+
+"""
+Action mode
+
+Represents an available action mode with an ID, name, and description.
+"""
+type ActionMode {
+  """
+  The unique identifier for the action mode.
+  """
+  id: ID!
+
+  """
+  The name of the action mode.
+  """
+  name: String!
+
+  """
+  The description of the action mode.
+  """
+  description: String
+}
+```
+
+```graphql
+type Query {
+  """
+  Fetches a list of available action modes.
+
+  This query corresponds to the REST endpoint 'Getavailactionmodes'.
+  It retrieves all available action modes including their ID, name, and description.
+  """
+  availableActionModes: [ActionMode!]! @rest(
+    method: "GET",
+    url: "/api/Getavailactionmodes",
+    configuration: "default_config"
+  )
+}
+```
+
+This 'type Query' block includes a single field `availableActionModes` which corresponds to the 'Getavailactionmodes' REST endpoint. The field returns a list of `ActionMode` types, each containing an ID, name, and description. The `@rest` directive is used to map this GraphQL query to the specified REST endpoint, including the HTTP method, URL, and configuration. The inline documentation provides a clear explanation of the field's purpose.

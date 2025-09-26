@@ -1,0 +1,185 @@
+type concert_Application {
+  id: String!
+  name: String!
+  description: String
+  business_id: String
+  business_name: String
+  business_units: [String!]!
+  created_on: Int
+  criticality: Int!
+  data_impact_risk: Int!
+  auth_user_role: String
+  last_modified_by: String
+  last_updated_by: String
+  last_updated_on: Int
+  latest: Boolean!
+  properties: concert_ApplicationReleaseProperties!
+  resilience_status: String
+  revenue_per_hour: Float
+  sample: Boolean!
+  status: String
+  tags: [concert_TagsPrototype!]!
+  version: String
+
+  associations: concert_ApplicationAssociationsInfo
+  environments: [concert_AppEnvironment!]!
+  releases: [concert_Release!]!
+  source_repos: [concert_SourceRepo!]!
+}
+
+type concert_ApplicationAssociationsInfo {
+  build_artifacts: [concert_BuildArtifact!]!
+  environments: [concert_AssociationID!]!
+  applications: [concert_Release!]!
+  source_repos: [concert_AssociationID!]!
+
+  build_artifacts: {
+    associations: concert_BuildArtifactAssociations
+    bom_ref: String
+    cyclonedx_link: String
+    data_impact_risk: Int
+    digest: String
+    file_name: String
+    id: String!
+    image_tag: String
+    last_updated_by: String
+    last_updated_on: Int
+    name: String!
+    purl: String
+    scope: String
+    tags: [concert_TagsPrototype!]!
+    type: concert_ArtifactType!
+    uri: String
+    url: String
+    version: String
+  }
+
+  environments: {
+    auth_user_role: String
+    description: String
+    id: String!
+    last_updated_by: String!
+    last_updated_on: Int
+    name: String!
+    platform_k8: String
+    purpose: String
+    region: String
+    tags: [concert_TagsPrototype!]
+    type: String
+  }
+
+  applications: {
+    id: String!
+    version: String
+  }
+
+  source_repos: {
+    associations: concert_RepositoryAssociations
+    branch: String
+    commit_sha: String
+    cyclonedx_link: String
+    id: String!
+    last_updated_by: String!
+    last_updated_on: Int!
+    name: String!
+    repo_url: String
+    tags: [concert_TagsPrototype!]
+  }
+}
+
+type concert_ApplicationReleaseProperties {
+  revenue: Float
+}
+
+type concert_AppEnvironment {
+  auth_user_role: String
+  description: String
+  id: String!
+  last_updated_by: String!
+  last_updated_on: Int
+  name: String!
+  platform_k8: String
+  purpose: String
+  region: String
+  tags: [concert_TagsPrototype!]
+  type: String
+}
+
+type concert_Release {
+  id: String!
+  version: String
+}
+
+type concert_SourceRepo {
+  associations: concert_RepositoryAssociations
+  branch: String
+  commit_sha: String
+  cyclonedx_link: String
+  id: String!
+  last_updated_by: String!
+  last_updated_on: Int!
+  name: String!
+  repo_url: String
+  tags: [concert_TagsPrototype!]
+}
+
+type concert_RepositoryAssociations {
+  build_artifacts: [concert_AssociationID!]!
+}
+
+type concert_BuildArtifact {
+  associations: concert_BuildArtifactAssociations
+  bom_ref: String
+  cyclonedx_link: String
+  data_impact_risk: Int
+  digest: String
+  file_name: String
+  id: String!
+  image_tag: String
+  last_updated_by: String
+  last_updated_on: Int
+  name: String!
+  purl: String
+  scope: String
+  tags: [concert_TagsPrototype!]
+  type: concert_ArtifactType!
+  uri: String
+  url: String
+  version: String
+}
+
+type concert_BuildArtifactAssociations {
+  access_points: [concert_AssociationID!]!
+  applications: [concert_Release!]!
+  environments: [concert_AssociationID!]!
+  source_repos: [concert_AssociationID!]!
+}
+
+type concert_TagsPrototype {
+  color: String!
+  description: String
+  name: String!
+}
+
+type concert_ArtifactType {
+  // Define the possible values here
+}
+
+type concert_SortDirection {
+  // Define the possible values here
+}
+
+type concert_ApplicationCollection {
+  filter: String
+  page_number: Int
+  page_size: Int
+  search: String
+  sort_by: String
+  sort_direction: concert_SortDirection
+  token: Secret
+  applications: [concert_Application!]!
+}
+
+type Query {
+  concert_applications: concert_ApplicationCollection
+}

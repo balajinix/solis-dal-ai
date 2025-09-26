@@ -1,0 +1,31 @@
+{
+    "concert_SuccessResponse": {
+        "description": "",
+        "fields": {
+            "code": {
+                "description": "String"
+            },
+            "domain": {
+                "description": "String"
+            },
+            "grant_id": {
+                "description": "String"
+            },
+            "instance_id": {
+                "description": "String!"
+            },
+            "scope_collection_type": {
+                "description": "String"
+            },
+            "scope_id": {
+                "description": "String"
+            },
+            "message": {
+                "description": "String"
+            },
+            "message_code": {
+                "description": "String"
+            }
+        }
+    }
+}

@@ -1,0 +1,95 @@
+type Query {
+  concertExposures(
+    filter: String
+    pageNumber: Int
+    pageSize: Int
+    search: String
+    sortBy: concert_SortDirection
+    sortDirection: concert_SortDirection
+    token: Secret
+    exposures: [concert_Exposures]
+  ): concert_ExposuresCollection
+}
+
+type concert_ExposuresCollection {
+  filter: String
+  pageNumber: Int
+  pageSize: Int
+  search: String
+  sortBy: concert_SortDirection
+  sortDirection: concert_SortDirection
+  token: Secret
+  exposures: [concert_Exposures]
+}
+
+type concert_Exposures {
+  additionalData: String
+  assessmentId: String
+  assessmentStatus: String
+  associations: concert_ExposureAssociationsDetails
+  count: Int
+  createdOn: Int
+  cweId: String
+  description: String
+  exposureObjectAttr1: String
+  exposureObjectAttr2: String
+  exposureObjectAttr3: String
+  exposureObjectId: String
+  exposurePath: String
+  exposureType: String
+  id: String
+  isArchived: Boolean
+  issues: [concert_Issue]
+  lastUpdatedBy: String
+  lastUpdatedOn: Int
+  otherInfo: String
+  priority: String
+  ruleId: String
+  ruleName: String
+  scanType: String
+  score: Float
+  severity: String
+  solution: String
+  status: String
+  toolNames: [String]
+  toolVersion: String
+  wascId: String
+}
+
+type concert_ExposureAssociationsDetails {
+  accessPoints: [String]
+  applications: [String]
+  environments: [String]
+  sourceRepos: [String]
+}
+
+type concert_Issue {
+  comment: String
+  fixedOn: Int
+  id: String
+  idType: String
+  issueLink: concert_IssueLink
+  lastUpdatedBy: String
+  lastUpdatedOn: Int
+  openedOn: Int
+  status: String
+}
+
+type concert_IssueLink {
+  assignees: [String!]!
+  hasIssueUpdated: Boolean
+  issueId: String!
+  labels: [String!]!
+  system: String!
+  systemStatus: String!
+  url: String!
+}
+
+type concert_SortDirection {
+  ASC: String
+  DESC: String
+}
+
+type Secret {
+  value: String
+}

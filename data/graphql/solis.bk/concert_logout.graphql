@@ -1,0 +1,8 @@
+type concert_SuccessResponse {
+  message: String
+  message_code: String
+}
+
+type Query {
+  concertLogout: concert_SuccessResponse
+}

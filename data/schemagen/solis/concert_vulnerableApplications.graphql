@@ -1,0 +1,22 @@
+type Secret {
+  description: String
+  type: String
+  fields: JSON
+}
+
+type concert_VulnerableApplications {
+  application_id: String
+  cost: String
+  cves: Int
+  impacted_public_api: Int
+  risk_score: Float
+}
+
+type concert_VulnerableApplicationsCollection {
+  token: Secret
+  vulnerable_applications: [concert_VulnerableApplications]
+}
+
+type Query {
+  concert_vulnerableApplications: concert_VulnerableApplicationsCollection
+}

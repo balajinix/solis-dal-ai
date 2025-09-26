@@ -1,0 +1,7 @@
+type concert_ApiKeyDate {
+  created_on: Int
+}
+
+type Query {
+  concertApiKey: concert_ApiKeyDate
+}

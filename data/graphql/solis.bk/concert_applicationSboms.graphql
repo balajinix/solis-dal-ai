@@ -1,0 +1,45 @@
+type ConcertApplicationSbomsCollection {
+  application_id: String!
+  page_number: Int
+  page_size: Int
+  release_version: String
+  search: String
+  sort_by: String
+  sort_direction: concert_SortDirection
+  token: Secret
+  sboms: [concert_ConcertDefSbom!]!
+}
+
+type concert_ConcertDefSbom {
+  el_link: String
+  el_path: String
+  file_name: String
+  id: String
+  last_updated_by: String
+  last_updated_on: Int
+  tags: [String!]!
+  timestamp: Int
+  type: String
+}
+
+type concert_SortDirection {
+  asc: Boolean
+  desc: Boolean
+}
+
+type Secret {
+  value: String
+}
+
+type Query {
+  concert_applicationSboms(
+    application_id: String!
+    page_number: Int
+    page_size: Int
+    release_version: String
+    search: String
+    sort_by: String
+    sort_direction: concert_SortDirection
+    token: Secret!
+  ): ConcertApplicationSbomsCollection
+}

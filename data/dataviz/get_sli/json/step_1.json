@@ -1,0 +1,2000 @@
+[
+  {
+    "id": "75ay9gvZSzWrtzDBXDzjAg",
+    "sliName": "in-service-users-auto4",
+    "initialEvaluationTimestamp": 1696437000000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MAX",
+      "threshold": 4.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "fa11441cb636961bfcb54dd54a4373555b3e8ac9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696436992669
+  },
+  {
+    "id": "wb9pGPteTf6oYkY4tVEDyw",
+    "sliName": "in-service-mssql-auto10",
+    "initialEvaluationTimestamp": 1716494520000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P50",
+      "threshold": 22.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494477991
+  },
+  {
+    "id": "AUzYfrXQQnKGyrH_sFaUiw",
+    "sliName": "in-service-mssql-auto12",
+    "initialEvaluationTimestamp": 1716494640000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 55.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494596122
+  },
+  {
+    "id": "wG4dNkHkSd6W7V9ANCeSEg",
+    "sliName": "hatice-db-mysql8-vc10-app-EC_SUM3",
+    "initialEvaluationTimestamp": 1687184700000,
+    "metricConfiguration": {
+      "metricName": "erroneousCalls",
+      "metricAggregation": "SUM",
+      "threshold": 3.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Ssa1JlOsRjCUjJr9r2HJ3w",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1687184645231
+  },
+  {
+    "id": "Fe6naDlbQqKd_t3qUCvVRQ",
+    "sliName": "in-ba-auto6",
+    "initialEvaluationTimestamp": 1698261360000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 20.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698261300908
+  },
+  {
+    "id": "06n0XVwVQO6DCVN7m013Tw",
+    "sliName": "Service SLI",
+    "initialEvaluationTimestamp": 1681388520000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P95",
+      "threshold": 500.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "p9oEJjkYT_SDF1cb6-6oXw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1681388480909
+  },
+  {
+    "id": "PPlKXcVyQJCk7faqdEq5MA",
+    "sliName": "Copy of hatice-bea_wls_deployment_internal_Post/bea_Endpoint",
+    "initialEvaluationTimestamp": 1704832920000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 30.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": "5e787549e988fa4ce8187bb21b23b9116e91e394",
+      "endpointId": "fPewOk9Y9G40hytw_GU9_fH-qPU",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1704832886173
+  },
+  {
+    "id": "cqI94srjT9Sw7ko6Dnywiw",
+    "sliName": "in-service-user-auto3",
+    "initialEvaluationTimestamp": 1696436820000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MIN",
+      "threshold": 3.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "12dea96fec20593566ab75692c9949596833adc9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696436800422
+  },
+  {
+    "id": "vI3PEKdsQ820gcOnhvOi4w",
+    "sliName": "in-service-on-vm-auto5",
+    "initialEvaluationTimestamp": 1696442100000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P98",
+      "threshold": 5.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": "31c2a159a5dcde336524b8346031f04f72e16836",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696442075395
+  },
+  {
+    "id": "R9PfZVdOSWaHNsHntLr70A",
+    "sliName": "in-service-users-auto7",
+    "initialEvaluationTimestamp": 1698264540000,
+    "metricConfiguration": {
+      "metricName": "erroneousCalls",
+      "metricAggregation": "SUM",
+      "threshold": 14.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "fa11441cb636961bfcb54dd54a4373555b3e8ac9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698264494131
+  },
+  {
+    "id": "KZYIgk9IQ6W3fPdyqw8E2A",
+    "sliName": "Copy of in-service-mssql-auto17",
+    "initialEvaluationTimestamp": 1716505560000,
+    "metricConfiguration": {
+      "metricName": "errors",
+      "metricAggregation": "MEAN",
+      "threshold": 0.13
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716505523657
+  },
+  {
+    "id": "nqz6NHm_TYSIylvbnJRzDg",
+    "sliName": "in-service-user-auto8",
+    "initialEvaluationTimestamp": 1698272460000,
+    "metricConfiguration": {
+      "metricName": "errors",
+      "metricAggregation": "MEAN",
+      "threshold": 0.17
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "12dea96fec20593566ab75692c9949596833adc9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698272454428
+  },
+  {
+    "id": "doD_bhd2RAOnGtvz3g-NNg",
+    "sliName": "in-bt-cart-add-auto7",
+    "initialEvaluationTimestamp": 1698264000000,
+    "metricConfiguration": {
+      "metricName": "erroneousCalls",
+      "metricAggregation": "SUM",
+      "threshold": 40.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "8bfb4e1aa590eab8f08f837b97acf5803a5737ed",
+      "endpointId": "ahFiSck_yQ39wTiNFtouf7CCkXA",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698263968596
+  },
+  {
+    "id": "M85d2c2cT6STnDLOtrLKwA",
+    "sliName": "Hatice-practice2-SLI",
+    "initialEvaluationTimestamp": 1684869660000,
+    "metricConfiguration": null,
+    "sliEntity": {
+      "sliType": "availability",
+      "applicationId": "ziFXJvJKTNaS02gXoiMgHA",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL",
+      "goodEventFilters": null,
+      "badEventFilters": null,
+      "includeInternal": true,
+      "includeSynthetic": false,
+      "goodEventFilterExpression": {
+        "type": "TAG_FILTER",
+        "name": "service.name",
+        "stringValue": "*",
+        "numberValue": null,
+        "booleanValue": null,
+        "floatValue": null,
+        "key": null,
+        "value": "*",
+        "operator": "EQUALS",
+        "entity": "DESTINATION"
+      },
+      "badEventFilterExpression": {
+        "type": "TAG_FILTER",
+        "name": "call.erroneous",
+        "stringValue": null,
+        "numberValue": null,
+        "booleanValue": true,
+        "floatValue": null,
+        "key": null,
+        "value": true,
+        "operator": "EQUALS",
+        "entity": "NOT_APPLICABLE"
+      }
+    },
+    "lastUpdated": 1684869644870
+  },
+  {
+    "id": "eC-PFMvOSjGcxnVAFX_Stw",
+    "sliName": "Dmitry SLI",
+    "initialEvaluationTimestamp": 1695048120000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 200.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "x_5oVZ0eTfyPDyFR3BhpDA",
+      "serviceId": "196528d699f8c82931c7dc230d9d13cdba4fa372",
+      "endpointId": null,
+      "boundaryScope": "INBOUND"
+    },
+    "lastUpdated": 1695048105914
+  },
+  {
+    "id": "5sAona9IQOOTARnaCHMW-g",
+    "sliName": "hatice-db-mysql8-vc10-app-simple_all_services_insert_Random_L90P99",
+    "initialEvaluationTimestamp": 1692633600000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 99.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Ssa1JlOsRjCUjJr9r2HJ3w",
+      "serviceId": null,
+      "endpointId": "XT5yWah0fI4Vf7g9PDJoTdbIgzU",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1692633565897
+  },
+  {
+    "id": "3ShnQJKuSKKGAoA3VVTxhQ",
+    "sliName": "in-service-on-vm-auto2",
+    "initialEvaluationTimestamp": 1696442040000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MEAN",
+      "threshold": 2.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": "31c2a159a5dcde336524b8346031f04f72e16836",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696442012902
+  },
+  {
+    "id": "527oB-ZQQgahXBGFgpwxZA",
+    "sliName": "in-bt-cart-add-auto4",
+    "initialEvaluationTimestamp": 1696437420000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MAX",
+      "threshold": 14.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "8bfb4e1aa590eab8f08f837b97acf5803a5737ed",
+      "endpointId": "ahFiSck_yQ39wTiNFtouf7CCkXA",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696437370262
+  },
+  {
+    "id": "wrzJm4d5T2yBuJsT08CEjA",
+    "sliName": "in-service-mssql-auto6",
+    "initialEvaluationTimestamp": 1716494280000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MEAN",
+      "threshold": 25.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494273220
+  },
+  {
+    "id": "e051nUFsRoeXDVj8jFsO2g",
+    "sliName": "in-bt-auto6",
+    "initialEvaluationTimestamp": 1698261120000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 100.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": "nUAlpdZz0n7W6d7wwB3EzYvFFgQ",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698261066557
+  },
+  {
+    "id": "N1yYESIZQFa3k7rsIWsNCg",
+    "sliName": "in-ba-auto4",
+    "initialEvaluationTimestamp": 1696429980000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MIN",
+      "threshold": 94.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696429948582
+  },
+  {
+    "id": "m9MZFbtLTPOQG-eIQ4LkZw",
+    "sliName": "in-service-mssql-auto15",
+    "initialEvaluationTimestamp": 1716505440000,
+    "metricConfiguration": {
+      "metricName": "erroneousCalls",
+      "metricAggregation": "SUM",
+      "threshold": 3.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716505409265
+  },
+  {
+    "id": "7s_3AtGYR-uv96Ft_jGPMg",
+    "sliName": "BA SLI-1",
+    "initialEvaluationTimestamp": 1695047760000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P99",
+      "threshold": 1000.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "ewC4K99rS5audsF88XJI3g",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1695047731584
+  },
+  {
+    "id": "BKxQdTu6S0icIIihDqeb-A",
+    "sliName": "in-bt-cart-add-auto5",
+    "initialEvaluationTimestamp": 1696437420000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P95",
+      "threshold": 15.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "8bfb4e1aa590eab8f08f837b97acf5803a5737ed",
+      "endpointId": "ahFiSck_yQ39wTiNFtouf7CCkXA",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696437397055
+  },
+  {
+    "id": "_njTDuaNT3SbxYd5tPrTcQ",
+    "sliName": "in-service-users-auto1",
+    "initialEvaluationTimestamp": 1696436940000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MEAN",
+      "threshold": 2.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "fa11441cb636961bfcb54dd54a4373555b3e8ac9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696436914820
+  },
+  {
+    "id": "V9JkDn1UQuenwY8SHlLHpQ",
+    "sliName": "in-service-user-auto7",
+    "initialEvaluationTimestamp": 1698272460000,
+    "metricConfiguration": {
+      "metricName": "erroneousCalls",
+      "metricAggregation": "SUM",
+      "threshold": 15.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "12dea96fec20593566ab75692c9949596833adc9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698272420701
+  },
+  {
+    "id": "StppWkZ0RM6M-8P5M1DuTA",
+    "sliName": "in-bt-cart-add-auto8",
+    "initialEvaluationTimestamp": 1698264480000,
+    "metricConfiguration": {
+      "metricName": "errors",
+      "metricAggregation": "MEAN",
+      "threshold": 0.15
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "8bfb4e1aa590eab8f08f837b97acf5803a5737ed",
+      "endpointId": "ahFiSck_yQ39wTiNFtouf7CCkXA",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698264422754
+  },
+  {
+    "id": "MDuxbjqbQWm5Dcm6DJ415A",
+    "sliName": "Endpoints",
+    "initialEvaluationTimestamp": 1685699520000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 500.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "ufh-LGcASxG_fTPzVyHjUw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1685699500232
+  },
+  {
+    "id": "EgwsL4pmRcCjwDZod6hLGQ",
+    "sliName": " in-service-mssql-auto7",
+    "initialEvaluationTimestamp": 1716494340000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MIN",
+      "threshold": 1.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494298910
+  },
+  {
+    "id": "E_AdF-UdSyqboLJ0RAFhAg",
+    "sliName": "demo",
+    "initialEvaluationTimestamp": 1689680400000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 150.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "uJWIsR0eTEeSovmvFMAX4g",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1689680363904
+  },
+  {
+    "id": "nL4_oGQ2TP2fK2foekGzYw",
+    "sliName": "in-service-mssql-auto16",
+    "initialEvaluationTimestamp": 1716505500000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 100.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716505475468
+  },
+  {
+    "id": "zxKrpsltSfuPOpTxl9WjhQ",
+    "sliName": "Hatice-practice-SLI",
+    "initialEvaluationTimestamp": 1684866600000,
+    "metricConfiguration": {
+      "metricName": "errors",
+      "metricAggregation": "MEAN",
+      "threshold": 0.8
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "tQQweIRKRPynLOm3Hfvnpg",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1684866559880
+  },
+  {
+    "id": "t_M8vSYGRFiZby_NB9gXqg",
+    "sliName": "hatice-bea_wls_deployment_internal_AllEndpoints_2",
+    "initialEvaluationTimestamp": 1686886860000,
+    "metricConfiguration": {
+      "metricName": "erroneousCalls",
+      "metricAggregation": "SUM",
+      "threshold": 5.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": "734be24854fa54529d51eacaee0cacdbbe30ce62",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1686886826251
+  },
+  {
+    "id": "hgOAXh6BS2SN0QD2sVjsiQ",
+    "sliName": "in-service-mssql-auto5",
+    "initialEvaluationTimestamp": 1716494220000,
+    "metricConfiguration": {
+      "metricName": "errors",
+      "metricAggregation": "MEAN",
+      "threshold": 0.12
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494206609
+  },
+  {
+    "id": "FPr7i5TrRPiVm_LJ4CfznA",
+    "sliName": "in-ba-auto3",
+    "initialEvaluationTimestamp": 1696429920000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MAX",
+      "threshold": 93.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696429917404
+  },
+  {
+    "id": "aDVVmrg2RHCjbZow_rTf6w",
+    "sliName": "BA SLI-2",
+    "initialEvaluationTimestamp": 1695048000000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P99",
+      "threshold": 800.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "ewC4K99rS5audsF88XJI3g",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1695047956318
+  },
+  {
+    "id": "Wg8a2eVvT4aKn1WJNnMCyA",
+    "sliName": "Gautam_Test_0502",
+    "initialEvaluationTimestamp": 1714674300000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 100.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "x_5oVZ0eTfyPDyFR3BhpDA",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "INBOUND"
+    },
+    "lastUpdated": 1714674284465
+  },
+  {
+    "id": "vqsHOOKuRbW-iXMhobmgyw",
+    "sliName": "in-service-mssql-auto2",
+    "initialEvaluationTimestamp": 1716494160000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 99.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494114240
+  },
+  {
+    "id": "1hYUTR0uT4qNqfTlTxad5w",
+    "sliName": "hatice-SLI-For_robot-Phil-Ory_App_All_Calls-Timebase_Service_and_Endpoint",
+    "initialEvaluationTimestamp": 1688039640000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P99",
+      "threshold": 1500.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XQFi3Ma2RTCg15kRsu0jxw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1688039601579
+  },
+  {
+    "id": "9E8qfcZxT9CUXSHnxHfEzA",
+    "sliName": "in-ba-auto2",
+    "initialEvaluationTimestamp": 1696429920000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P95",
+      "threshold": 91.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696429864350
+  },
+  {
+    "id": "Eal7qVjvTCiaQmTEJUL6TQ",
+    "sliName": "in-service-on-vm-auto1",
+    "initialEvaluationTimestamp": 1696441980000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 1.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": "31c2a159a5dcde336524b8346031f04f72e16836",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696441965579
+  },
+  {
+    "id": "BwlUlG9bTSuu1l7EN84i4w",
+    "sliName": "in-bt-cart-add-auto6",
+    "initialEvaluationTimestamp": 1698263520000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 30.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "8bfb4e1aa590eab8f08f837b97acf5803a5737ed",
+      "endpointId": "ahFiSck_yQ39wTiNFtouf7CCkXA",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698263470946
+  },
+  {
+    "id": "YCdQ7LSoTZqDJ_AnN-v_dQ",
+    "sliName": "in-service-mssql-auto14",
+    "initialEvaluationTimestamp": 1716494700000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P99",
+      "threshold": 100.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494650872
+  },
+  {
+    "id": "ASoexJ7RTDORbHtJ9_-_IA",
+    "sliName": "in-ba-auto7",
+    "initialEvaluationTimestamp": 1698261360000,
+    "metricConfiguration": {
+      "metricName": "erroneousCalls",
+      "metricAggregation": "SUM",
+      "threshold": 15.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698261320644
+  },
+  {
+    "id": "ZhA5VYKHTKevOWAcdz5T_A",
+    "sliName": "in-service-users-auto3",
+    "initialEvaluationTimestamp": 1696437000000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MIN",
+      "threshold": 3.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "fa11441cb636961bfcb54dd54a4373555b3e8ac9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696436945881
+  },
+  {
+    "id": "HbJxKq3JTHSlmB6Z11B5dw",
+    "sliName": "in-ba-bo-test-1",
+    "initialEvaluationTimestamp": 1698327060000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 50.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698327039985
+  },
+  {
+    "id": "4p6H1f4MRPKW-R-KYHFmpQ",
+    "sliName": "hatice-bea_wls_deployment_internal_AllEndpoints",
+    "initialEvaluationTimestamp": 1686075000000,
+    "metricConfiguration": {
+      "metricName": "errors",
+      "metricAggregation": "MEAN",
+      "threshold": 0.02
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": "734be24854fa54529d51eacaee0cacdbbe30ce62",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1686074998437
+  },
+  {
+    "id": "vGLi_ujBTSars_hzEsq42A",
+    "sliName": "in-service-on-vm-auto3",
+    "initialEvaluationTimestamp": 1696442040000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MIN",
+      "threshold": 3.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": "31c2a159a5dcde336524b8346031f04f72e16836",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696442032522
+  },
+  {
+    "id": "VBCTTHvAQiisf_d7FksGjg",
+    "sliName": "in-ba-auto9",
+    "initialEvaluationTimestamp": 1698262260000,
+    "metricConfiguration": null,
+    "sliEntity": {
+      "sliType": "availability",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL",
+      "goodEventFilters": null,
+      "badEventFilters": null,
+      "includeInternal": false,
+      "includeSynthetic": false,
+      "goodEventFilterExpression": {
+        "type": "TAG_FILTER",
+        "name": "call.type",
+        "stringValue": "HTTP",
+        "numberValue": null,
+        "booleanValue": null,
+        "floatValue": null,
+        "key": null,
+        "value": "HTTP",
+        "operator": "EQUALS",
+        "entity": "NOT_APPLICABLE"
+      },
+      "badEventFilterExpression": {
+        "type": "TAG_FILTER",
+        "name": "service.name",
+        "stringValue": "cart",
+        "numberValue": null,
+        "booleanValue": null,
+        "floatValue": null,
+        "key": null,
+        "value": "cart",
+        "operator": "EQUALS",
+        "entity": "DESTINATION"
+      }
+    },
+    "lastUpdated": 1698262222978
+  },
+  {
+    "id": "wcuKSwN9ScKwWi4A5No03w",
+    "sliName": "in-bt-auto2",
+    "initialEvaluationTimestamp": 1696430100000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MEAN",
+      "threshold": 2.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": "nUAlpdZz0n7W6d7wwB3EzYvFFgQ",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696430057295
+  },
+  {
+    "id": "j0AOfHkCQ-Wag8tUgeGGxA",
+    "sliName": "in-service-user-auto5",
+    "initialEvaluationTimestamp": 1696436880000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P99",
+      "threshold": 5.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "12dea96fec20593566ab75692c9949596833adc9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696436869344
+  },
+  {
+    "id": "c6fycEw-RpmDC1UXkyqCUw",
+    "sliName": "hatice-cdb1-AllEndpoints",
+    "initialEvaluationTimestamp": 1686933600000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 66.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": "31c2a159a5dcde336524b8346031f04f72e16836",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1686933580054
+  },
+  {
+    "id": "va4Kb3IzRmyO8jxqg7-a3w",
+    "sliName": "latency",
+    "initialEvaluationTimestamp": 1687975260000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P95",
+      "threshold": 100.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "tQQweIRKRPynLOm3Hfvnpg",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "INBOUND"
+    },
+    "lastUpdated": 1687975251923
+  },
+  {
+    "id": "Fms1j5j9T5iKY2Yzxnfpyg",
+    "sliName": "in-service-mssql-auto9",
+    "initialEvaluationTimestamp": 1716494460000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MAX",
+      "threshold": 20.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494458120
+  },
+  {
+    "id": "BosM_DbtQoicIIk900LZVA",
+    "sliName": "Avi-55-sli",
+    "initialEvaluationTimestamp": 1687850400000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 55.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XQFi3Ma2RTCg15kRsu0jxw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1687850352001
+  },
+  {
+    "id": "-Up9TchbSeClgES9f6acuw",
+    "sliName": "in-ba-auto8",
+    "initialEvaluationTimestamp": 1698261360000,
+    "metricConfiguration": {
+      "metricName": "errors",
+      "metricAggregation": "MEAN",
+      "threshold": 0.2
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698261339317
+  },
+  {
+    "id": "EGWJzXigRheSBQ82DV5cow",
+    "sliName": "hatice-db-mysql8-vc10-app-L90P99",
+    "initialEvaluationTimestamp": 1687184580000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 99.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Ssa1JlOsRjCUjJr9r2HJ3w",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1687184569418
+  },
+  {
+    "id": "g1X23M9vQWa2veaWTCtsoA",
+    "sliName": "hatice-bea_wls_deployment_internal_Post/bea_Endpoint",
+    "initialEvaluationTimestamp": 1686075180000,
+    "metricConfiguration": {
+      "metricName": "errors",
+      "metricAggregation": "MEAN",
+      "threshold": 0.02
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": "734be24854fa54529d51eacaee0cacdbbe30ce62",
+      "endpointId": "xUweMgAq-QjAnQZ_ZwPxKH2vn9g",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1686075154462
+  },
+  {
+    "id": "ap-NKfXrQzCoKA3ug-zxOw",
+    "sliName": "Pooja-PT-easyTravel-Business.UserCollection",
+    "initialEvaluationTimestamp": 1689697140000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MAX",
+      "threshold": 100.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "x_5oVZ0eTfyPDyFR3BhpDA",
+      "serviceId": "a78856bcd227e52ed9d2494c2ca82f375a37d3ea",
+      "endpointId": "yVlNhVfKmhIl8-biMrHPEuq5x_I",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1689697086731
+  },
+  {
+    "id": "pb59QUP5T0eMUGyvp6wMsw",
+    "sliName": "in-service-mssql-auto1",
+    "initialEvaluationTimestamp": 1716494100000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 50.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494053333
+  },
+  {
+    "id": "uPvDl45yTjWtVH9RkkRzIQ",
+    "sliName": "in-bt-cart-add-auto1",
+    "initialEvaluationTimestamp": 1696437240000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 10.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "8bfb4e1aa590eab8f08f837b97acf5803a5737ed",
+      "endpointId": "ahFiSck_yQ39wTiNFtouf7CCkXA",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696437229282
+  },
+  {
+    "id": "qYzGYl5ZS3WAMYqeHNHKyw",
+    "sliName": "Service SLI",
+    "initialEvaluationTimestamp": 1683639840000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P98",
+      "threshold": 500.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "x_5oVZ0eTfyPDyFR3BhpDA",
+      "serviceId": "a78856bcd227e52ed9d2494c2ca82f375a37d3ea",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1683639789659
+  },
+  {
+    "id": "3y6WtPFOSCq2Ddm-8TAFNg",
+    "sliName": " in-service-mssql-auto13",
+    "initialEvaluationTimestamp": 1716494640000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P98",
+      "threshold": 55.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494620578
+  },
+  {
+    "id": "qEdajDUPSlalMaUgUCcs1g",
+    "sliName": "in-ba-auto5",
+    "initialEvaluationTimestamp": 1696429980000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P95",
+      "threshold": 95.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696429970374
+  },
+  {
+    "id": "refL4P1RQC2QA7Uu_GpWhg",
+    "sliName": "Service SLI",
+    "initialEvaluationTimestamp": 1681388040000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 500.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "qDAVLdCATPWzBJsBiPXK_w",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1681388021623
+  },
+  {
+    "id": "S5GbA5KFTPml4T8umhYfWQ",
+    "sliName": "in-bt-auto4",
+    "initialEvaluationTimestamp": 1696430160000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MAX",
+      "threshold": 4.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": "nUAlpdZz0n7W6d7wwB3EzYvFFgQ",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696430121789
+  },
+  {
+    "id": "_lbd3TEoSaSgAn4Vc1Dadg",
+    "sliName": "RobotShop Error",
+    "initialEvaluationTimestamp": 1663255080000,
+    "metricConfiguration": {
+      "metricName": "errors",
+      "metricAggregation": "MEAN",
+      "threshold": 0.99
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "ufh-LGcASxG_fTPzVyHjUw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1663255022831
+  },
+  {
+    "id": "sWhdeoFuQ_-rZV4Yd8-nNg",
+    "sliName": "in-service-user-auto2",
+    "initialEvaluationTimestamp": 1696436760000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MEAN",
+      "threshold": 2.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "12dea96fec20593566ab75692c9949596833adc9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696436759757
+  },
+  {
+    "id": "eAOjNUo1Tf6xJNd3Qj0Ueg",
+    "sliName": "Payment/Latency",
+    "initialEvaluationTimestamp": 1648133460000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 300.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "ziFXJvJKTNaS02gXoiMgHA",
+      "serviceId": "e86256b2787ee7ff0c33d0d4c6159cd922227b79",
+      "endpointId": "TVNRYn4HO9xIJSNQy-IvDQZhfp4",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1648133412405
+  },
+  {
+    "id": "6kNZOuyYSRG5RFKsNRSdMA",
+    "sliName": "orys Sevice SLI",
+    "initialEvaluationTimestamp": 1684953060000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 41.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XQFi3Ma2RTCg15kRsu0jxw",
+      "serviceId": "12dea96fec20593566ab75692c9949596833adc9",
+      "endpointId": "nUAlpdZz0n7W6d7wwB3EzYvFFgQ",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1684953036297
+  },
+  {
+    "id": "RUCwNKbGQCixwje5HzuStQ",
+    "sliName": "endpoint",
+    "initialEvaluationTimestamp": 1691436780000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 10.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": "5e787549e988fa4ce8187bb21b23b9116e91e394",
+      "endpointId": "fPewOk9Y9G40hytw_GU9_fH-qPU",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1691436745673
+  },
+  {
+    "id": "XqznCJwHRyO0d6fiponliw",
+    "sliName": "StressWeb-Application_ErrorCall=true",
+    "initialEvaluationTimestamp": 1689013260000,
+    "metricConfiguration": null,
+    "sliEntity": {
+      "sliType": "availability",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL",
+      "goodEventFilters": null,
+      "badEventFilters": null,
+      "includeInternal": true,
+      "includeSynthetic": false,
+      "goodEventFilterExpression": {
+        "type": "TAG_FILTER",
+        "name": "call.erroneous",
+        "stringValue": null,
+        "numberValue": null,
+        "booleanValue": true,
+        "floatValue": null,
+        "key": null,
+        "value": true,
+        "operator": "EQUALS",
+        "entity": "NOT_APPLICABLE"
+      },
+      "badEventFilterExpression": {
+        "type": "TAG_FILTER",
+        "name": "call.erroneous",
+        "stringValue": null,
+        "numberValue": null,
+        "booleanValue": true,
+        "floatValue": null,
+        "key": null,
+        "value": true,
+        "operator": "EQUALS",
+        "entity": "NOT_APPLICABLE"
+      }
+    },
+    "lastUpdated": 1689013228712
+  },
+  {
+    "id": "Yd7qVaIwSiSMBH3YLipLpA",
+    "sliName": "in-ba-auto1",
+    "initialEvaluationTimestamp": 1696429860000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MEAN",
+      "threshold": 92.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696429819797
+  },
+  {
+    "id": "MpTubdmOQyGtCeg5_QXJXQ",
+    "sliName": "in-bt-auto5",
+    "initialEvaluationTimestamp": 1696430220000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P95",
+      "threshold": 15.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": "nUAlpdZz0n7W6d7wwB3EzYvFFgQ",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696430181464
+  },
+  {
+    "id": "emwOisqnTDSM2CT61gN6Mw",
+    "sliName": "in-service-user-auto6",
+    "initialEvaluationTimestamp": 1698272400000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 30.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "12dea96fec20593566ab75692c9949596833adc9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698272383833
+  },
+  {
+    "id": "2IYUSCRaTrafVssVYtpaSw",
+    "sliName": "in-bt-auto1",
+    "initialEvaluationTimestamp": 1696426140000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P75",
+      "threshold": 10.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": "nUAlpdZz0n7W6d7wwB3EzYvFFgQ",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696426093801
+  },
+  {
+    "id": "_25oysZvR1OED9i5e25Aew",
+    "sliName": "hatice-bea_wls_deployment_internal_AllEndpoints",
+    "initialEvaluationTimestamp": 1689008760000,
+    "metricConfiguration": {
+      "metricName": "errors",
+      "metricAggregation": "MEAN",
+      "threshold": 0.5
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": "734be24854fa54529d51eacaee0cacdbbe30ce62",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1689008735201
+  },
+  {
+    "id": "nRqRFKeMQBagz4lg-3XgdQ",
+    "sliName": "in-service-mssql-auto11",
+    "initialEvaluationTimestamp": 1716494580000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P75",
+      "threshold": 55.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494578458
+  },
+  {
+    "id": "LbYV_Fh2TtGdrm0oQfi7lQ",
+    "sliName": "hatice-db-mysql8-vc10-app-L90P99",
+    "initialEvaluationTimestamp": 1689009300000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 10.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Ssa1JlOsRjCUjJr9r2HJ3w",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1689009281512
+  },
+  {
+    "id": "mBMLH3sLSA-J1hkfzXYpkQ",
+    "sliName": "in-service-users-auto8",
+    "initialEvaluationTimestamp": 1698264540000,
+    "metricConfiguration": {
+      "metricName": "errors",
+      "metricAggregation": "MEAN",
+      "threshold": 0.21
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "fa11441cb636961bfcb54dd54a4373555b3e8ac9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698264515228
+  },
+  {
+    "id": "VBKcTfUvQTC4jYxUauibZQ",
+    "sliName": "in-bt-cart-add-auto3",
+    "initialEvaluationTimestamp": 1696437360000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MIN",
+      "threshold": 13.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "8bfb4e1aa590eab8f08f837b97acf5803a5737ed",
+      "endpointId": "ahFiSck_yQ39wTiNFtouf7CCkXA",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696437338370
+  },
+  {
+    "id": "pQTTIuqpTryVu42d4_YXyQ",
+    "sliName": "in-service-on-vm-auto4",
+    "initialEvaluationTimestamp": 1696442100000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MAX",
+      "threshold": 4.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": "31c2a159a5dcde336524b8346031f04f72e16836",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696442056243
+  },
+  {
+    "id": "t4y8_x3b_",
+    "sliName": "RobotShop Latency",
+    "initialEvaluationTimestamp": 1645041780000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 100.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "ufh-LGcASxG_fTPzVyHjUw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1645041778609
+  },
+  {
+    "id": "05U-ayhCQQ2JLXeT3qjY2Q",
+    "sliName": "Test 2 hatice-bea_wls_deployment_internal_Post/bea_Endpoint",
+    "initialEvaluationTimestamp": 1704832980000,
+    "metricConfiguration": {
+      "metricName": "errors",
+      "metricAggregation": "MEAN",
+      "threshold": 0.02
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": "5e787549e988fa4ce8187bb21b23b9116e91e394",
+      "endpointId": "fPewOk9Y9G40hytw_GU9_fH-qPU",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1704832934678
+  },
+  {
+    "id": "Rg2AKWvRRKa7Yp3OPeC_rQ",
+    "sliName": "Service SLI",
+    "initialEvaluationTimestamp": 1683638640000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P95",
+      "threshold": 500.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "x_5oVZ0eTfyPDyFR3BhpDA",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1683638627348
+  },
+  {
+    "id": "efXGjFq6Scy6uY2TzAHErg",
+    "sliName": "Service SLI",
+    "initialEvaluationTimestamp": 1678471080000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P99",
+      "threshold": 2000.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "rzypzTGMSMKpB0eDGjtfTQ",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1678471054578
+  },
+  {
+    "id": "BoI4_VuOSTqSkYpCLiAm-w",
+    "sliName": "in-ba-bo-test-2",
+    "initialEvaluationTimestamp": 1698328080000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 60.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698328021646
+  },
+  {
+    "id": "HyG8JuZgRmif5Sz2CetUeQ",
+    "sliName": "hatice-stress-web-Event-based",
+    "initialEvaluationTimestamp": 1686933720000,
+    "metricConfiguration": null,
+    "sliEntity": {
+      "sliType": "availability",
+      "applicationId": "XBLTXcN5TnGOAl4VNFy3lQ",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL",
+      "goodEventFilters": null,
+      "badEventFilters": null,
+      "includeInternal": true,
+      "includeSynthetic": false,
+      "goodEventFilterExpression": {
+        "type": "TAG_FILTER",
+        "name": "call.erroneous",
+        "stringValue": null,
+        "numberValue": null,
+        "booleanValue": true,
+        "floatValue": null,
+        "key": null,
+        "value": true,
+        "operator": "EQUALS",
+        "entity": "NOT_APPLICABLE"
+      },
+      "badEventFilterExpression": {
+        "type": "TAG_FILTER",
+        "name": "service.name",
+        "stringValue": "AdminServer",
+        "numberValue": null,
+        "booleanValue": null,
+        "floatValue": null,
+        "key": null,
+        "value": "AdminServer",
+        "operator": "EQUALS",
+        "entity": "DESTINATION"
+      }
+    },
+    "lastUpdated": 1686933677892
+  },
+  {
+    "id": "5rQF2SiITve181yqudN5Pw",
+    "sliName": "in-service-mssql-auto8",
+    "initialEvaluationTimestamp": 1716494400000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P25",
+      "threshold": 25.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494359606
+  },
+  {
+    "id": "XCBuGeNZSxSWF3ue7Eg5uw",
+    "sliName": "Test SLI",
+    "initialEvaluationTimestamp": 1681502880000,
+    "metricConfiguration": null,
+    "sliEntity": {
+      "sliType": "availability",
+      "applicationId": "rzypzTGMSMKpB0eDGjtfTQ",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL",
+      "goodEventFilters": null,
+      "badEventFilters": null,
+      "includeInternal": true,
+      "includeSynthetic": true,
+      "goodEventFilterExpression": {
+        "type": "TAG_FILTER",
+        "name": "call.erroneous",
+        "stringValue": null,
+        "numberValue": null,
+        "booleanValue": true,
+        "floatValue": null,
+        "key": null,
+        "value": true,
+        "operator": "EQUALS",
+        "entity": "NOT_APPLICABLE"
+      },
+      "badEventFilterExpression": {
+        "type": "TAG_FILTER",
+        "name": "call.erroneous",
+        "stringValue": null,
+        "numberValue": null,
+        "booleanValue": true,
+        "floatValue": null,
+        "key": null,
+        "value": true,
+        "operator": "EQUALS",
+        "entity": "NOT_APPLICABLE"
+      }
+    },
+    "lastUpdated": 1681502840678
+  },
+  {
+    "id": "vIVHjBdyS96R4-vqKoFyOw",
+    "sliName": "in-service-mssql-auto4",
+    "initialEvaluationTimestamp": 1716494220000,
+    "metricConfiguration": {
+      "metricName": "erroneousCalls",
+      "metricAggregation": "SUM",
+      "threshold": 20.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494178476
+  },
+  {
+    "id": "xNBzWRfXQ2up8-W_4NK4Nw",
+    "sliName": "in-service-users-auto5",
+    "initialEvaluationTimestamp": 1696437060000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P95",
+      "threshold": 5.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "fa11441cb636961bfcb54dd54a4373555b3e8ac9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696437028603
+  },
+  {
+    "id": "ahWDDyj_SP-qRnBrk9LdxQ",
+    "sliName": "in-bt-cart-add-auto2",
+    "initialEvaluationTimestamp": 1696437300000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MEAN",
+      "threshold": 12.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "8bfb4e1aa590eab8f08f837b97acf5803a5737ed",
+      "endpointId": "ahFiSck_yQ39wTiNFtouf7CCkXA",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696437293390
+  },
+  {
+    "id": "PxF5GGwpQSqdYr0p_CDCgQ",
+    "sliName": "in-bt-auto8",
+    "initialEvaluationTimestamp": 1698264240000,
+    "metricConfiguration": {
+      "metricName": "erroneousCalls",
+      "metricAggregation": "SUM",
+      "threshold": 12.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": "nUAlpdZz0n7W6d7wwB3EzYvFFgQ",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698264211389
+  },
+  {
+    "id": "WURUoZCIQEa5pK3u1NaK-g",
+    "sliName": "in-service-users-auto2",
+    "initialEvaluationTimestamp": 1696426860000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 20.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "fa11441cb636961bfcb54dd54a4373555b3e8ac9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696426832544
+  },
+  {
+    "id": "z_W8qRKkTiiUNaQQw_So-Q",
+    "sliName": "in-bt-auto10",
+    "initialEvaluationTimestamp": 1698266280000,
+    "metricConfiguration": null,
+    "sliEntity": {
+      "sliType": "availability",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": null,
+      "boundaryScope": "ALL",
+      "goodEventFilters": null,
+      "badEventFilters": null,
+      "includeInternal": false,
+      "includeSynthetic": false,
+      "goodEventFilterExpression": {
+        "type": "TAG_FILTER",
+        "name": "service.name",
+        "stringValue": "payment",
+        "numberValue": null,
+        "booleanValue": null,
+        "floatValue": null,
+        "key": null,
+        "value": "payment",
+        "operator": "EQUALS",
+        "entity": "DESTINATION"
+      },
+      "badEventFilterExpression": {
+        "type": "TAG_FILTER",
+        "name": "service.name",
+        "stringValue": "shipping",
+        "numberValue": null,
+        "booleanValue": null,
+        "floatValue": null,
+        "key": null,
+        "value": "shipping",
+        "operator": "EQUALS",
+        "entity": "DESTINATION"
+      }
+    },
+    "lastUpdated": 1698266225802
+  },
+  {
+    "id": "MOy2U6NBTQWaeyH5zqJ5nQ",
+    "sliName": "in-bt-auto3",
+    "initialEvaluationTimestamp": 1696430100000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MIN",
+      "threshold": 3.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": "nUAlpdZz0n7W6d7wwB3EzYvFFgQ",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696430084198
+  },
+  {
+    "id": "Z2F23XXAQ2Wjz_vZQhWIHw",
+    "sliName": " in-service-mssql-auto3",
+    "initialEvaluationTimestamp": 1716494160000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 10.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "Z9IQv3gWS8etHq1T1Kd6rg",
+      "serviceId": "99160f760feacc46e8b41cb73a5e11d664f9efb5",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1716494147438
+  },
+  {
+    "id": "UKxandkaSlqYSCV1pWFjXA",
+    "sliName": "in-bt-auto7",
+    "initialEvaluationTimestamp": 1698264000000,
+    "metricConfiguration": {
+      "metricName": "errors",
+      "metricAggregation": "MEAN",
+      "threshold": 0.45
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": null,
+      "endpointId": "nUAlpdZz0n7W6d7wwB3EzYvFFgQ",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698263993297
+  },
+  {
+    "id": "acUnVK4LQfu8e8q0YhC0_A",
+    "sliName": "orys Sevice SLI",
+    "initialEvaluationTimestamp": 1684952880000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 4.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "XQFi3Ma2RTCg15kRsu0jxw",
+      "serviceId": "12dea96fec20593566ab75692c9949596833adc9",
+      "endpointId": "nUAlpdZz0n7W6d7wwB3EzYvFFgQ",
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1684952835449
+  },
+  {
+    "id": "C5dS1eX_RWOCDMKjyBj7Ug",
+    "sliName": "in-service-user-auto1",
+    "initialEvaluationTimestamp": 1696426800000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "P90",
+      "threshold": 15.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "12dea96fec20593566ab75692c9949596833adc9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696426768722
+  },
+  {
+    "id": "DEBWA9sxTmSAIWMASXRXHA",
+    "sliName": "in-service-user-auto4",
+    "initialEvaluationTimestamp": 1696436880000,
+    "metricConfiguration": {
+      "metricName": "latency",
+      "metricAggregation": "MAX",
+      "threshold": 4.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "12dea96fec20593566ab75692c9949596833adc9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1696436839470
+  },
+  {
+    "id": "K3VDkfRlR8qs2OPE5y6GtQ",
+    "sliName": "in-service-users-auto6",
+    "initialEvaluationTimestamp": 1698264480000,
+    "metricConfiguration": {
+      "metricName": "calls",
+      "metricAggregation": "SUM",
+      "threshold": 13.0
+    },
+    "sliEntity": {
+      "sliType": "application",
+      "applicationId": "DBTPdeHbTfSKaeNvfjbmqw",
+      "serviceId": "fa11441cb636961bfcb54dd54a4373555b3e8ac9",
+      "endpointId": null,
+      "boundaryScope": "ALL"
+    },
+    "lastUpdated": 1698264468309
+  }
+]

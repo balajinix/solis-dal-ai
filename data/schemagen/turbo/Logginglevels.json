@@ -1,0 +1,14 @@
+{
+    "GetLoggingLevels": {
+        "description": "",
+        "fields": {
+            "componentLoggingLevel": {
+                "description": "String!"
+            }
+        }
+    },
+    "Mutation": {
+        "description": "",
+        "fields": {}
+    }
+}

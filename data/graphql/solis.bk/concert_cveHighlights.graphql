@@ -1,0 +1,26 @@
+type ConcertVulnerabilitiesCveHighlightSummary {
+  token: Secret
+  attentionRequired: Boolean
+  cves: ConcertCvesInfo
+}
+
+type ConcertCvesInfo {
+  impactingPublicAccessPoints: Int
+  priority1: Int
+  totalFindings: Int
+  totalImpactedApplications: Int
+  totalImpactedEnvironments: Int
+  totalImpactedPublicAccessPoints: Int
+  totalUnique: Int
+  withExceptionsRequested: Int
+  withOpenTickets: Int
+  withUnassessedFindings: Int
+}
+
+type Secret {
+  // Default JSON type
+}
+
+type Query {
+  concertVulnerabilitiesCveHighlights: ConcertVulnerabilitiesCveHighlightSummary
+}

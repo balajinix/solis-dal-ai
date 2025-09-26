@@ -1,0 +1,220 @@
+{
+    "ListTimespanSchedules": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Link!"
+            },
+            "uuid": {
+                "description": "ID!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "timeZone": {
+                "description": "String!"
+            },
+            "timeSpans": {
+                "description": "TimeSpanGroup!"
+            }
+        }
+    },
+    "AddTimespanSchedule": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Link!"
+            },
+            "uuid": {
+                "description": "ID!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "timeZone": {
+                "description": "String!"
+            },
+            "timeSpans": {
+                "description": "TimeSpanGroup!"
+            }
+        }
+    },
+    "SearchTimespanSchedules": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Link!"
+            },
+            "uuid": {
+                "description": "ID!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "timeZone": {
+                "description": "String!"
+            },
+            "timeSpans": {
+                "description": "TimeSpanGroup!"
+            }
+        }
+    },
+    "GetTimespanSchedule": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Link!"
+            },
+            "uuid": {
+                "description": "ID!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "timeZone": {
+                "description": "String!"
+            },
+            "timeSpans": {
+                "description": "TimeSpanGroup!"
+            }
+        }
+    },
+    "EditTimespanSchedule": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Link!"
+            },
+            "uuid": {
+                "description": "ID!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "timeZone": {
+                "description": "String!"
+            },
+            "timeSpans": {
+                "description": "TimeSpanGroup!"
+            }
+        }
+    },
+    "DeleteTimespanSchedule": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Link!"
+            },
+            "uuid": {
+                "description": "ID!"
+            }
+        }
+    },
+    "FetchTimespanEntities": {
+        "description": "",
+        "fields": {
+            "entityUuids": {
+                "description": "[String!]!"
+            }
+        }
+    },
+    "UpdateTimespanScheduleAttachment": {
+        "description": "",
+        "fields": {
+            "error": {
+                "description": "String"
+            },
+            "entityUUID": {
+                "description": "ID"
+            }
+        }
+    },
+    "AttachTimespanSchedule": {
+        "description": "",
+        "fields": {
+            "error": {
+                "description": "String"
+            },
+            "entityUUID": {
+                "description": "ID"
+            }
+        }
+    },
+    "DetachTimespanSchedule": {
+        "description": "",
+        "fields": {
+            "error": {
+                "description": "String"
+            },
+            "entityUUID": {
+                "description": "ID"
+            }
+        }
+    },
+    "Link": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String!"
+            },
+            "href": {
+                "description": "String!"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "TimeSpanGroup": {
+        "description": "",
+        "fields": {}
+    }
+}

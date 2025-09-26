@@ -1,0 +1,500 @@
+{
+    "GetParkingPoliciesConnection": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "totalCount": {
+                "description": "Int!"
+            },
+            "pageInfo": {
+                "description": "PageInfo!"
+            },
+            "edges": {
+                "description": "[GetParkingPoliciesEdge!]!"
+            }
+        }
+    },
+    "GetParkingPoliciesEdge": {
+        "description": "",
+        "fields": {
+            "node": {
+                "description": "GetParkingPolicy!"
+            }
+        }
+    },
+    "GetParkingPolicy": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String!"
+            },
+            "impacts": {
+                "description": "String!"
+            },
+            "level": {
+                "description": "String!"
+            },
+            "scopes": {
+                "description": "[Scope!]!"
+            },
+            "criteriaList": {
+                "description": "[Criterion!]!"
+            },
+            "priority": {
+                "description": "String"
+            }
+        }
+    },
+    "Scope": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String!"
+            }
+        }
+    },
+    "Criterion": {
+        "description": "",
+        "fields": {
+            "expVal": {
+                "description": "String!"
+            },
+            "expType": {
+                "description": "String!"
+            },
+            "filterType": {
+                "description": "String!"
+            },
+            "caseSensitive": {
+                "description": "Boolean!"
+            },
+            "entityType": {
+                "description": "String!"
+            },
+            "singleLine": {
+                "description": "Boolean!"
+            }
+        }
+    },
+    "AddPolicyInput": {
+        "description": "",
+        "fields": {
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "impacts": {
+                "description": "String"
+            },
+            "level": {
+                "description": "String"
+            },
+            "scopes": {
+                "description": "[ScopeInput!]!"
+            },
+            "criteriaList": {
+                "description": "[CriterionInput!]!"
+            },
+            "priority": {
+                "description": "String"
+            }
+        }
+    },
+    "ScopeInput": {
+        "description": "",
+        "fields": {
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "CriterionInput": {
+        "description": "",
+        "fields": {
+            "expVal": {
+                "description": "String!"
+            },
+            "expType": {
+                "description": "String!"
+            },
+            "filterType": {
+                "description": "String!"
+            },
+            "caseSensitive": {
+                "description": "Boolean!"
+            },
+            "entityType": {
+                "description": "String!"
+            },
+            "singleLine": {
+                "description": "Boolean!"
+            }
+        }
+    },
+    "UpdatePolicyInput": {
+        "description": "",
+        "fields": {
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "impacts": {
+                "description": "String"
+            },
+            "level": {
+                "description": "String"
+            },
+            "scopes": {
+                "description": "[ScopeInput!]"
+            },
+            "criteriaList": {
+                "description": "[CriterionInput!]"
+            },
+            "priority": {
+                "description": "String"
+            }
+        }
+    },
+    "DeletePolicyByUUIDInput": {
+        "description": "",
+        "fields": {
+            "uuid": {
+                "description": "String!"
+            }
+        }
+    },
+    "GetPoliciesConnection": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "totalCount": {
+                "description": "Int!"
+            },
+            "pageInfo": {
+                "description": "PageInfo!"
+            },
+            "edges": {
+                "description": "[GetPolicyEdge!]!"
+            }
+        }
+    },
+    "GetPolicyEdge": {
+        "description": "",
+        "fields": {
+            "node": {
+                "description": "GetPolicy!"
+            }
+        }
+    },
+    "GetPolicy": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "enabled": {
+                "description": "Boolean"
+            },
+            "capacity": {
+                "description": "String"
+            },
+            "commodityType": {
+                "description": "String"
+            },
+            "mergeType": {
+                "description": "String"
+            },
+            "consumerGroup": {
+                "description": "String"
+            },
+            "providerGroup": {
+                "description": "String"
+            },
+            "mergeGroups": {
+                "description": "[MergeGroup!]!"
+            },
+            "providerEntityType": {
+                "description": "String"
+            }
+        }
+    },
+    "MergeGroup": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "GetParkingPoliciesStatsConnection": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "totalCount": {
+                "description": "Int!"
+            },
+            "pageInfo": {
+                "description": "PageInfo!"
+            },
+            "edges": {
+                "description": "[GetParkingPoliciesStatsEdge!]!"
+            }
+        }
+    },
+    "GetParkingPoliciesStatsEdge": {
+        "description": "",
+        "fields": {
+            "node": {
+                "description": "GetParkingPoliciesStats!"
+            }
+        }
+    },
+    "GetParkingPoliciesStats": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String!"
+            },
+            "statistics": {
+                "description": "[Statistics!]!"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "Statistics": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "capacity": {
+                "description": "String"
+            },
+            "reserved": {
+                "description": "String"
+            },
+            "relatedEntityType": {
+                "description": "String"
+            },
+            "filters": {
+                "description": "String"
+            },
+            "relatedEntity": {
+                "description": "String"
+            },
+            "numRelatedEntities": {
+                "description": "String"
+            },
+            "units": {
+                "description": "String"
+            },
+            "values": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "commoditySource": {
+                "description": "String"
+            },
+            "histUtilizations": {
+                "description": "String"
+            }
+        }
+    },
+    "GetParkingPolicyByUUIDConnection": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "totalCount": {
+                "description": "Int!"
+            },
+            "pageInfo": {
+                "description": "PageInfo!"
+            },
+            "edges": {
+                "description": "[GetParkingPolicyByUUIDEdge!]!"
+            }
+        }
+    },
+    "GetParkingPolicyByUUIDEdge": {
+        "description": "",
+        "fields": {
+            "node": {
+                "description": "GetParkingPolicyByUUID!"
+            }
+        }
+    },
+    "GetParkingPolicyByUUID": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "impacts": {
+                "description": "String"
+            },
+            "level": {
+                "description": "String"
+            },
+            "scopes": {
+                "description": "[Scope!]!"
+            },
+            "criteriaList": {
+                "description": "[Criterion!]!"
+            },
+            "priority": {
+                "description": "String"
+            }
+        }
+    },
+    "UpdatePolicyConnection": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "totalCount": {
+                "description": "Int!"
+            },
+            "pageInfo": {
+                "description": "PageInfo!"
+            },
+            "edges": {
+                "description": "[UpdatePolicyEdge!]!"
+            }
+        }
+    },
+    "UpdatePolicyEdge": {
+        "description": "",
+        "fields": {
+            "node": {
+                "description": "UpdatePolicy!"
+            }
+        }
+    },
+    "UpdatePolicy": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "impacts": {
+                "description": "String"
+            },
+            "level": {
+                "description": "String"
+            },
+            "scopes": {
+                "description": "[Scope!]!"
+            },
+            "criteriaList": {
+                "description": "[Criterion!]!"
+            },
+            "priority": {
+                "description": "String"
+            }
+        }
+    }
+}

@@ -1,0 +1,68 @@
+{
+    "instanaTopologyResponse": {
+        "description": "",
+        "fields": {
+            "includeData": {
+                "description": "Boolean"
+            },
+            "edges": {
+                "description": "[instanaQueryTopologyEdgesItems]"
+            },
+            "nodes": {
+                "description": "[instanaQueryTopologyNodesItems]"
+            }
+        }
+    },
+    "instanaQueryTopologyEdgesItems": {
+        "description": "",
+        "fields": {
+            "destination": {
+                "description": "String!"
+            },
+            "relation": {
+                "description": "instanaQueryTopologyEdgesItemsRelation"
+            },
+            "source": {
+                "description": "String!"
+            }
+        }
+    },
+    "instanaQueryTopologyEdgesItemsRelation": {
+        "description": "",
+        "fields": {}
+    },
+    "instanaQueryTopologyNodesItems": {
+        "description": "",
+        "fields": {
+            "data": {
+                "description": "JSON!"
+            },
+            "entityId": {
+                "description": "instanaQueryTopologyNodesItemsEntityId!"
+            },
+            "id": {
+                "description": "String!"
+            },
+            "label": {
+                "description": "String"
+            },
+            "plugin": {
+                "description": "String"
+            }
+        }
+    },
+    "instanaQueryTopologyNodesItemsEntityId": {
+        "description": "",
+        "fields": {
+            "host": {
+                "description": "String!"
+            },
+            "pluginId": {
+                "description": "String!"
+            },
+            "steadyId": {
+                "description": "String!"
+            }
+        }
+    }
+}

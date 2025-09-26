@@ -1,0 +1,18 @@
+type ConcertCVEFilters {
+  token: Secret
+  application: [concert_ApplicationDetails]
+  hasExceptionsRequested: [Boolean]
+  hasOpenTickets: [Boolean]
+  hasUnassessedFindings: [Boolean]
+  highestFindingPriority: [String]
+  scanType: [String]
+}
+
+type Secret {
+  # Define fields for Secret type here if needed
+}
+
+type concert_ApplicationDetails {
+  application_id: String
+  release_version: [String]
+}

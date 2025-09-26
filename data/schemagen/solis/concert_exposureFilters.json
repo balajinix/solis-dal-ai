@@ -1,0 +1,31 @@
+{
+    "ConcertExposureFilters": {
+        "description": "",
+        "fields": {
+            "token": {
+                "description": "Secret"
+            },
+            "exposure_type": {
+                "description": "[String]"
+            },
+            "has_open_ticket": {
+                "description": "[Boolean]"
+            },
+            "has_solution": {
+                "description": "[Boolean]"
+            },
+            "impacts_public_access_point": {
+                "description": "[Boolean]"
+            },
+            "scan_type": {
+                "description": "[String]"
+            },
+            "severity": {
+                "description": "[String]"
+            },
+            "status": {
+                "description": "[String]"
+            }
+        }
+    }
+}

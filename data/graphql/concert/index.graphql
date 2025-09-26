@@ -1,0 +1,14 @@
+schema @sdl(
+  files: [
+    "access_management.graphql",
+    "applications.graphql",
+    "common.graphql",
+    "common_1.graphql",
+    "schema.graphql",
+    "vulnerabilities.graphql",
+  ],
+  visibility: { expose: true, types: "Query", fields: "getCallGroup" }
+) {
+  query: Query
+  mutation: Mutation
+}

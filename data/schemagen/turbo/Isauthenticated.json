@@ -1,0 +1,10 @@
+{
+    "Isauthenticated": {
+        "description": "",
+        "fields": {
+            "isAuthenticated": {
+                "description": "Boolean!"
+            }
+        }
+    }
+}

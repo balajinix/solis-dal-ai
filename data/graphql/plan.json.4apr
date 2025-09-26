@@ -1,0 +1,509 @@
+{
+  "Use Instana Probe to get Instana entities and convert them into Turbo entities.": [
+    {
+      "step": 1,
+      "description": "Get Instana Applications",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/applications",
+      "payload": {
+        "applicationBoundaryScope": "ALL",
+        "pagination": {
+          "page": 1,
+          "pageSize": 200
+        },
+        "timeFrame": {
+          "windowSize": 600000,
+          "to": 1741339500000
+        },
+        "metrics": [
+          {
+            "metric": "calls",
+            "aggregation": "SUM"
+          },
+          {
+            "metric": "latency",
+            "aggregation": "SUM"
+          }
+        ]
+      },
+      "graphql_endpoint": "http://solis-graphql.sl.cloud9.ibm.com:9002/api/instana",
+      "product": "instana"
+    },
+    {
+      "step": 3,
+      "description": "Get snapshot metrics for each supported plugin",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/infrastructure-monitoring/analyze/entities",
+      "payload": {
+        "type": "host",
+        "pagination": {
+          "retrievalSize": 200
+        },
+        "metrics": [
+          {
+            "metric": "cpu.used",
+            "aggregation": "MEAN",
+            "granularity": 120000
+          },
+          {
+            "metric": "memory.used",
+            "aggregation": "MEAN",
+            "granularity": 120000
+          }
+        ],
+        "timeFrame": {
+          "windowSize": 600000,
+          "to": 1741339320000
+        },
+        "tagFilterExpression": {
+          "type": "TAG_FILTER",
+          "entity": "NOT_APPLICABLE",
+          "name": "label",
+          "operator": "NOT_EMPTY",
+          "value": ""
+        }
+      },
+      "graphql_endpoint": "http://9.46.216.247:9000/",
+      "product": "turbo"
+    },
+    {
+      "step": 4,
+      "description": "Get SLI",
+      "rest_example": "GET https://poc-turbonomic.instana.io/api/settings/v2/sli",
+      "graphql_endpoint": "http://solis-graphql.sl.cloud9.ibm.com:9002/api/instana",
+      "product": "instana"
+    },
+    {
+      "step": 5,
+      "description": "Get Services for each Instana Application (Prerequisite: Applications)",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/services?includeSnapshotIds=true",
+      "payload": {
+        "applicationBoundaryScope": "ALL",
+        "pagination": {
+          "page": 1,
+          "pageSize": 200
+        },
+        "timeFrame": {
+          "windowSize": 600000,
+          "to": 1741339440000
+        },
+        "metrics": [
+          {
+            "metric": "calls",
+            "aggregation": "SUM"
+          },
+          {
+            "metric": "latency",
+            "aggregation": "SUM"
+          }
+        ],
+        "applicationId": "xfbzwMBqQVq6yJZMx1uxJQ"
+      },
+      "graphql_endpoint": "http://solis-graphql.sl.cloud9.ibm.com:9002/api/instana",
+      "product": "instana"
+    },
+    {
+      "step": 6,
+      "description": "Get Endpoints for each Instana Application (Prerequisite: Applications)",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/endpoints",
+      "payload": {
+        "applicationBoundaryScope": "ALL",
+        "pagination": {
+          "page": 1,
+          "pageSize": 200
+        },
+        "timeFrame": {
+          "windowSize": 600000,
+          "to": 1741339440000
+        },
+        "metrics": [
+          {
+            "metric": "calls",
+            "aggregation": "SUM"
+          },
+          {
+            "metric": "latency",
+            "aggregation": "SUM"
+          }
+        ],
+        "applicationId": "NorTmaIZRrWcvlMcyUPA"
+      },
+      "graphql_endpoint": "http://solis-graphql.sl.cloud9.ibm.com:9002/api/instana",
+      "product": "instana"
+    },
+    {
+      "step": 7,
+      "description": "Get Process Calls for each Instana Application (Prerequisite: Applications and Snapshots)",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/analyze/call-groups",
+      "payload": {
+        "group": {
+          "groupbyTag": "process.snapshotId",
+          "groupbyTagEntity": "DESTINATION"
+        },
+        "metrics": [
+          {
+            "metric": "calls",
+            "aggregation": "SUM"
+          },
+          {
+            "metric": "latency",
+            "aggregation": "SUM"
+          }
+        ],
+        "pagination": {
+          "offset": 0,
+          "retrievalSize": 200,
+          "ingestionTime": 0
+        },
+        "tagFilterExpression": {
+          "type": "EXPRESSION",
+          "logicalOperator": "AND",
+          "elements": [
+            {
+              "type": "TAG_FILTER",
+              "entity": "DESTINATION",
+              "name": "application.id",
+              "operator": "EQUALS",
+              "value": "0aHzQMLPRyujahhLgPeizg"
+            },
+            {
+              "type": "EXPRESSION",
+              "logicalOperator": "OR",
+              "elements": [
+                {
+                  "type": "TAG_FILTER",
+                  "entity": "DESTINATION",
+                  "name": "process.snapshotId",
+                  "operator": "EQUALS",
+                  "value": "h08vPgBJajCFrJkA-5a4zHS_e9I"
+                },
+                {
+                  "type": "TAG_FILTER",
+                  "entity": "DESTINATION",
+                  "name": "process.snapshotId",
+                  "operator": "EQUALS",
+                  "value": "2X6bMR-aFe6z-SoJozB7-2bmmgU"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "graphql_endpoint": "http://solis-graphql.sl.cloud9.ibm.com:9002/api/instana",
+      "product": "instana"
+    }
+  ],
+  "Tell me which active vulnerabilities related to container images my applications run time may have?": [
+    {
+      "step": 1,
+      "description": "Get vulnerabilities related to container images",
+      "rest_example": "GET https://ibmdemo-instanaibm.instana.io/core/api/v1/vulnerability/cves",
+      "graphql_endpoint": "https://solis-instance1:9000",
+      "product": "concert"
+    }
+  ],
+  "Get snapshot metrics for each supported plugin": [
+    {
+      "step": 1,
+      "description": "Get snapshot metrics for each supported plugin",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/infrastructure-monitoring/analyze/entities",
+      "payload": {
+        "type": "host",
+        "pagination": {
+          "retrievalSize": 200
+        },
+        "metrics": [
+          {
+            "metric": "cpu.used",
+            "aggregation": "MEAN",
+            "granularity": 120000
+          },
+          {
+            "metric": "memory.used",
+            "aggregation": "MEAN",
+            "granularity": 120000
+          }
+        ],
+        "timeFrame": {
+          "windowSize": 600000,
+          "to": 1741339320000
+        },
+        "tagFilterExpression": {
+          "type": "TAG_FILTER",
+          "entity": "NOT_APPLICABLE",
+          "name": "label",
+          "operator": "NOT_EMPTY",
+          "value": ""
+        }
+      },
+      "graphql_endpoint": "http://9.46.216.247:9000/",
+      "product": "turbo"
+    }
+  ],
+  "Get Instana Applications": [
+    {
+      "step": 1,
+      "description": "Get Instana Applications",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/applications",
+      "payload": {
+        "applicationBoundaryScope": "ALL",
+        "pagination": {
+          "page": 1,
+          "pageSize": 200
+        },
+        "timeFrame": {
+          "windowSize": 600000,
+          "to": 1741339500000
+        },
+        "metrics": [
+          {
+            "metric": "calls",
+            "aggregation": "SUM"
+          },
+          {
+            "metric": "latency",
+            "aggregation": "SUM"
+          }
+        ]
+      },
+      "graphql_endpoint": "http://solis-graphql.sl.cloud9.ibm.com:9002/api/instana",
+      "product": "instana"
+    }
+  ],
+  "Show all active CVEs": [
+    {
+      "step": 1,
+      "description": "Show all active CVEs",
+      "graphql_endpoint": "https://solis-instance1:9000",
+      "product": "concert"
+    }
+  ],
+  "Show all applications and calls affected by a particular CVE": [
+    {
+      "step": 1,
+      "description": "Show all applications and calls affected by a particular CVE",
+      "graphql_endpoint": "https://solis-instance1:9000",
+      "product": "concert"
+    }
+  ],
+  "Show all vulnerabilities for a specific entity/container": [
+    {
+      "step": 1,
+      "description": "Show all vulnerabilities for a specific entity/container",
+      "graphql_endpoint": "https://solis-instance1:9000",
+      "product": "concert"
+    }
+  ],
+  "Get Endpoints for each Instana Application (Prerequisite: Applications)": [
+    {
+      "step": 6,
+      "description": "Get Endpoints for each Instana Application (Prerequisite: Applications)",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/endpoints",
+      "payload": {
+        "applicationBoundaryScope": "ALL",
+        "pagination": {
+          "page": 1,
+          "pageSize": 200
+        },
+        "timeFrame": {
+          "windowSize": 600000,
+          "to": 1741339440000
+        },
+        "metrics": [
+          {
+            "metric": "calls",
+            "aggregation": "SUM"
+          },
+          {
+            "metric": "latency",
+            "aggregation": "SUM"
+          }
+        ],
+        "applicationId": "NorTmaIZRrWcvlMcyUPA"
+      },
+      "graphql_endpoint": "http://solis-graphql.sl.cloud9.ibm.com:9002/api/instana",
+      "product": "instana"
+    }
+  ],
+  "Show all vulnerabilities for a specific application.": [
+    {
+      "step": 1,
+      "description": "Show all vulnerabilities for a specific application.",
+      "graphql_endpoint": "https://solis-instance1:9000",
+      "product": "concert"
+    }
+  ],
+  "Show all entities/containers affected by CVEs (All Detections)": [
+    {
+      "step": 1,
+      "description": "Show all entities/containers affected by CVEs (All Detections)",
+      "graphql_endpoint": "https://solis-instance1:9000",
+      "product": "concert"
+    }
+  ],
+  "Get Services for each Instana Application (Prerequisite: Applications)": [
+    {
+      "step": 5,
+      "description": "Get Services for each Instana Application (Prerequisite: Applications)",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/services?includeSnapshotIds=true",
+      "payload": {
+        "applicationBoundaryScope": "ALL",
+        "pagination": {
+          "page": 1,
+          "pageSize": 200
+        },
+        "timeFrame": {
+          "windowSize": 600000,
+          "to": 1741339440000
+        },
+        "metrics": [
+          {
+            "metric": "calls",
+            "aggregation": "SUM"
+          },
+          {
+            "metric": "latency",
+            "aggregation": "SUM"
+          }
+        ],
+        "applicationId": "xfbzwMBqQVq6yJZMx1uxJQ"
+      },
+      "graphql_endpoint": "http://solis-graphql.sl.cloud9.ibm.com:9002/api/instana",
+      "product": "instana"
+    }
+  ],
+  "Get SLI": [
+    {
+      "step": 1,
+      "description": "Get SLI",
+      "rest_example": "GET https://poc-turbonomic.instana.io/api/settings/v2/sli",
+      "graphql_endpoint": "http://solis-graphql.sl.cloud9.ibm.com:9002/api/instana",
+      "product": "instana"
+    }
+  ],
+  "Get Process Calls for each Instana Application (Prerequisite: Applications and Snapshots)": [
+    {
+      "step": 1,
+      "description": "Get Process Calls for each Instana Application (Prerequisite: Applications and Snapshots)",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/analyze/call-groups",
+      "payload": {
+        "group": {
+          "groupbyTag": "process.snapshotId",
+          "groupbyTagEntity": "DESTINATION"
+        },
+        "metrics": [
+          {
+            "metric": "calls",
+            "aggregation": "SUM"
+          },
+          {
+            "metric": "latency",
+            "aggregation": "SUM"
+          }
+        ],
+        "pagination": {
+          "offset": 0,
+          "retrievalSize": 200,
+          "ingestionTime": 0
+        },
+        "tagFilterExpression": {
+          "type": "EXPRESSION",
+          "logicalOperator": "AND",
+          "elements": [
+            {
+              "type": "TAG_FILTER",
+              "entity": "DESTINATION",
+              "name": "application.id",
+              "operator": "EQUALS",
+              "value": "0aHzQMLPRyujahhLgPeizg"
+            },
+            {
+              "type": "EXPRESSION",
+              "logicalOperator": "OR",
+              "elements": [
+                {
+                  "type": "TAG_FILTER",
+                  "entity": "DESTINATION",
+                  "name": "process.snapshotId",
+                  "operator": "EQUALS",
+                  "value": "h08vPgBJajCFrJkA-5a4zHS_e9I"
+                },
+                {
+                  "type": "TAG_FILTER",
+                  "entity": "DESTINATION",
+                  "name": "process.snapshotId",
+                  "operator": "EQUALS",
+                  "value": "2X6bMR-aFe6z-SoJozB7-2bmmgU"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "graphql_endpoint": "http://solis-graphql.sl.cloud9.ibm.com:9002/api/instana",
+      "product": "instana"
+    }
+  ],
+  "Show me the top 10 issues I need to look into today.": [
+    {
+      "step": 1,
+      "description": "Get top 10 issues to review today",
+      "graphql_endpoint": "https://solis-instance1:9000",
+      "product": "concert"
+    }
+  ],
+  "For these issues, what recommended actions can I take to fix them?": [
+    {
+      "step": 1,
+      "description": "Get recommended actions for today's top issues",
+      "graphql_endpoint": "https://solis-instance1:9000",
+      "product": "concert"
+    }
+  ],
+  "Are there any (runtime) vulnerabilities associated with the application Robot Shop or Quote of the Day?": [
+    {
+      "step": 1,
+      "description": "Get runtime vulnerabilities for Robot Shop and Quote of the Day",
+      "graphql_endpoint": "https://solis-instance1:9000",
+      "product": "concert"
+    }
+  ],
+  "List applications that show high resource utilization AND high number of vulnerabilities and recommend actions I can take to address performance and security.": [
+    {
+      "step": 1,
+      "description": "Get applications with high resource utilization and vulnerabilities",
+      "graphql_endpoint": "http://solis-graphql.sl.cloud9.ibm.com:9002/api/instana",
+      "product": "instana"
+    }
+  ],
+  "What fraction of my applications contain images with the highest critical or high vulnerabilities? List them in order of total critical and high vulnerability counts.": [
+    {
+      "step": 1,
+      "description": "Get fraction of applications with high critical/high vulnerabilities",
+      "graphql_endpoint": "https://solis-instance1:9000",
+      "product": "concert"
+    }
+  ],
+  "What actions can I take to optimize under- and over-provisioned resources and what will my net investment or savings be if I took those actions?": [
+    {
+      "step": 1,
+      "description": "Get optimization actions for resource provisioning",
+      "graphql_endpoint": "http://9.46.216.247:9000/",
+      "product": "turbo"
+    }
+  ],
+  "Which of my highest cost resources have actions that are not being acted on or have a high amount of unaddressed CVEs?": [
+    {
+      "step": 1,
+      "description": "Get highest cost resources with unaddressed CVEs",
+      "graphql_endpoint": "https://solis-instance1:9000",
+      "product": "concert"
+    }
+  ],
+  "Do I have any increases in utilization that seem to correlate with recent CVE vulnerability detections": [
+    {
+      "step": 1,
+      "description": "Get correlation between utilization increases and recent CVE detections",
+      "graphql_endpoint": "http://9.46.216.247:9000/",
+      "product": "turbo"
+    }
+  ]
+}

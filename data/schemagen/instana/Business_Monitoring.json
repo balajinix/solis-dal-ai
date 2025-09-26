@@ -1,0 +1,51 @@
+{
+    "BusinessActivity": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "[BusinessTag!]!"
+            }
+        }
+    },
+    "BusinessTag": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            }
+        }
+    },
+    "BusinessPerspective": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "[BusinessTag!]!"
+            }
+        }
+    },
+    "Mutation": {
+        "description": "",
+        "fields": {}
+    }
+}

@@ -1,0 +1,21 @@
+type ConcertCvesPublicAccessPoints {
+  token: Secret
+  cves: [ConcertCve]
+  highestRisk: String
+  mostImpact: String
+}
+
+type ConcertCve {
+  cve: String
+  impactedPublicAccessPoints: Int
+  priority: String
+  riskScore: Int
+}
+
+type Secret {
+  // default JSON type
+}
+
+type Query {
+  concertVulnerabilitiesAffectingPublicAccessPoints: ConcertCvesPublicAccessPoints
+}

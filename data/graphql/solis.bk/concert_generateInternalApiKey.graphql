@@ -1,0 +1,8 @@
+type concert_ApiKey {
+  username: String!
+  apikey: String
+}
+
+type Mutation {
+  generateInternalApiKey(username: String!): concert_ApiKey
+}

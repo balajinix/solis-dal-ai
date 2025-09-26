@@ -1,0 +1,28 @@
+type Secret {
+  # fields
+}
+
+type concert_FilterInfo {
+  key: String!
+  value: String!
+}
+
+type concert_FilterValueType {
+  # fields
+}
+
+type concert_FiltersValues {
+  filter_key: String!
+  filter_values: [concert_FilterInfo!]!
+  label: String!
+  type: concert_FilterValueType!
+}
+
+type concert_ApplicationFilters {
+  token: Secret!
+  application_filters: [concert_FiltersValues!]!
+}
+
+type Query {
+  concert_applicationFilters: concert_ApplicationFilters
+}

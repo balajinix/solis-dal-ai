@@ -1,0 +1,36 @@
+{
+    "Getgroupbuilderusecases": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "value": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "subValues": {
+                "description": "[String!]!"
+            }
+        }
+    },
+    "Getcriteriaoptions": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "value": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "subValues": {
+                "description": "[String!]!"
+            }
+        }
+    }
+}

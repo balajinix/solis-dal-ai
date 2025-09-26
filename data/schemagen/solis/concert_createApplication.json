@@ -1,0 +1,355 @@
+{
+    "ApplicationPrototypeInput": {
+        "description": "",
+        "fields": {
+            "criticality": {
+                "description": "Int"
+            },
+            "tags": {
+                "description": "[EntityTagsInput!]"
+            },
+            "properties": {
+                "description": "ApplicationReleasePropertiesPrototypeInput"
+            },
+            "associations": {
+                "description": "ApplicationAssociationsInfo"
+            },
+            "dataImpactRisk": {
+                "description": "Int"
+            },
+            "description": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "version": {
+                "description": "String"
+            },
+            "sample": {
+                "description": "Boolean"
+            },
+            "buildArtifacts": {
+                "description": "[BuildArtifact!]!"
+            },
+            "environments": {
+                "description": "[AppEnvironment!]!"
+            },
+            "releases": {
+                "description": "[Release!]!"
+            },
+            "sourceRepos": {
+                "description": "[SourceRepo!]!"
+            }
+        }
+    },
+    "Secret": {
+        "description": "",
+        "fields": {
+            "token": {
+                "description": "String"
+            }
+        }
+    },
+    "ApplicationAssociationsInfoPrototypeInput": {
+        "description": "",
+        "fields": {
+            "environments": {
+                "description": "[String!]!"
+            },
+            "buildArtifacts": {
+                "description": "[String!]!"
+            },
+            "sourceRepos": {
+                "description": "[String!]!"
+            }
+        }
+    },
+    "ApplicationReleasePropertiesPrototypeInput": {
+        "description": "",
+        "fields": {
+            "revenue": {
+                "description": "Float"
+            }
+        }
+    },
+    "BuildArtifact": {
+        "description": "",
+        "fields": {
+            "associations": {
+                "description": "BuildArtifactAssociations"
+            },
+            "bomRef": {
+                "description": "String"
+            },
+            "cyclonedxLink": {
+                "description": "String"
+            },
+            "dataImpactRisk": {
+                "description": "Int"
+            },
+            "digest": {
+                "description": "String"
+            },
+            "fileName": {
+                "description": "String"
+            },
+            "id": {
+                "description": "String!"
+            },
+            "imageTag": {
+                "description": "String"
+            },
+            "lastUpdatedBy": {
+                "description": "String"
+            },
+            "lastUpdatedOn": {
+                "description": "Int"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "purl": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "[TagsPrototype!]!"
+            },
+            "type": {
+                "description": "ArtifactType!"
+            },
+            "uri": {
+                "description": "String"
+            },
+            "url": {
+                "description": "String"
+            },
+            "version": {
+                "description": "String"
+            }
+        }
+    },
+    "BuildArtifactAssociations": {
+        "description": "",
+        "fields": {
+            "accessPoints": {
+                "description": "[AssociationID!]!"
+            },
+            "applications": {
+                "description": "[Release!]!"
+            },
+            "environments": {
+                "description": "[AssociationID!]!"
+            },
+            "sourceRepos": {
+                "description": "[AssociationID!]!"
+            }
+        }
+    },
+    "AppEnvironment": {
+        "description": "",
+        "fields": {
+            "authUserRole": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "id": {
+                "description": "String!"
+            },
+            "lastUpdatedBy": {
+                "description": "String!"
+            },
+            "lastUpdatedOn": {
+                "description": "Int"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "platformK8": {
+                "description": "String"
+            },
+            "purpose": {
+                "description": "String"
+            },
+            "region": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "[TagsPrototype!]"
+            },
+            "type": {
+                "description": "String"
+            }
+        }
+    },
+    "Release": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "String!"
+            },
+            "version": {
+                "description": "String"
+            }
+        }
+    },
+    "SourceRepo": {
+        "description": "",
+        "fields": {
+            "associations": {
+                "description": "RepositoryAssociations"
+            },
+            "branch": {
+                "description": "String"
+            },
+            "commitSha": {
+                "description": "String"
+            },
+            "cyclonedxLink": {
+                "description": "String"
+            },
+            "id": {
+                "description": "String!"
+            },
+            "lastUpdatedBy": {
+                "description": "String!"
+            },
+            "lastUpdatedOn": {
+                "description": "Int"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "repoUrl": {
+                "description": "String!"
+            },
+            "tags": {
+                "description": "[TagsPrototype!]!"
+            }
+        }
+    },
+    "RepositoryAssociations": {
+        "description": "",
+        "fields": {
+            "buildArtifacts": {
+                "description": "[AssociationID!]!"
+            }
+        }
+    },
+    "TagsPrototype": {
+        "description": "",
+        "fields": {
+            "color": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String!"
+            }
+        }
+    },
+    "ArtifactType": {
+        "description": "",
+        "fields": {
+            "type": {
+                "description": "String!"
+            }
+        }
+    },
+    "Application": {
+        "description": "",
+        "fields": {
+            "application": {
+                "description": "ApplicationPrototypeInput"
+            },
+            "token": {
+                "description": "Secret"
+            },
+            "associations": {
+                "description": "ApplicationAssociationsInfo"
+            },
+            "buildArtifacts": {
+                "description": "[BuildArtifact!]!"
+            },
+            "environments": {
+                "description": "[AppEnvironment!]!"
+            },
+            "releases": {
+                "description": "[Release!]!"
+            },
+            "sourceRepos": {
+                "description": "[SourceRepo!]!"
+            },
+            "authUserRole": {
+                "description": "String"
+            },
+            "businessId": {
+                "description": "String"
+            },
+            "businessName": {
+                "description": "String"
+            },
+            "businessUnits": {
+                "description": "[String!]!"
+            },
+            "createdOn": {
+                "description": "Int"
+            },
+            "criticality": {
+                "description": "Int!"
+            },
+            "dataImpactRisk": {
+                "description": "Int!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "id": {
+                "description": "String!"
+            },
+            "lastModifiedBy": {
+                "description": "String"
+            },
+            "lastUpdatedBy": {
+                "description": "String"
+            },
+            "lastUpdatedOn": {
+                "description": "Int"
+            },
+            "latest": {
+                "description": "Boolean!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "properties": {
+                "description": "ApplicationReleaseProperties"
+            },
+            "resilienceStatus": {
+                "description": "String"
+            },
+            "revenuePerHour": {
+                "description": "Float"
+            },
+            "sample": {
+                "description": "Boolean!"
+            },
+            "status": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "[TagsPrototype!]!"
+            },
+            "version": {
+                "description": "String"
+            }
+        }
+    }
+}

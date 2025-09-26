@@ -1,0 +1,32 @@
+{
+    "GetSaaSReportingConfiguration": {
+        "description": "",
+        "fields": {
+            "configuration": {
+                "description": "String!"
+            },
+            "enabled": {
+                "description": "String!"
+            }
+        }
+    },
+    "SetSaaSReportingConfiguration": {
+        "description": "",
+        "fields": {
+            "configuration": {
+                "description": "String!"
+            },
+            "enabled": {
+                "description": "String!"
+            }
+        }
+    },
+    "DeleteSaaSReportingConfiguration": {
+        "description": "",
+        "fields": {
+            "success": {
+                "description": "Boolean!"
+            }
+        }
+    }
+}

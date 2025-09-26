@@ -1,0 +1,29 @@
+type Secret {
+  description: String
+  type: String
+  fields: JSON
+}
+
+type concert_MostVulnerableApplication {
+  id: String
+  name: String
+  priority_1_findings: Int
+  priority_2_findings: Int
+  priority_3_findings: Int
+}
+
+type concert_IDNamePair {
+  id: String
+  name: String
+}
+
+type concert_MostVulnerableApplicationCollection {
+  token: Secret
+  applications: [concert_MostVulnerableApplication]
+  most_priority_1_findings: concert_IDNamePair
+  most_total_findings: concert_IDNamePair
+}
+
+type Query {
+  concert_mostVulnerableApplications: concert_MostVulnerableApplicationCollection
+}

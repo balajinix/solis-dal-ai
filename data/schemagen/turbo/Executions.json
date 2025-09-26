@@ -1,0 +1,47 @@
+{
+    "GetActionExecution": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "String!"
+            },
+            "actionIds": {
+                "description": "[String!]!"
+            },
+            "skippedActions": {
+                "description": "[SkippedAction!]!"
+            },
+            "acceptTime": {
+                "description": "String!"
+            }
+        }
+    },
+    "CreateActionExecution": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "String!"
+            },
+            "actionIds": {
+                "description": "[String!]!"
+            },
+            "skippedActions": {
+                "description": "[SkippedAction!]!"
+            },
+            "acceptTime": {
+                "description": "String!"
+            }
+        }
+    },
+    "SkippedAction": {
+        "description": "",
+        "fields": {
+            "actionId": {
+                "description": "String!"
+            },
+            "reason": {
+                "description": "String!"
+            }
+        }
+    }
+}

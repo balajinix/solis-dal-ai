@@ -1,0 +1,193 @@
+@use "~@carbon/type";
+@use "~@carbon/colors";
+
+.helper-text {
+  @include type.type-style("helper-text-01");
+}
+
+.helper-box {
+  background-color: colors.$gray-20;
+}
+
+.landing-page__tile {
+  margin-bottom: 16px !important;
+  min-height: 300px; // Ensure minimum height for content
+}
+
+.landing-page {
+  &__tile {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem !important; // Ensure consistent padding
+
+    .tile-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      min-height: 260px; // Ensure minimum height for content inside
+
+      .tile-image {
+        width: 100%;
+        height: auto;
+        margin-bottom: 0.75rem;
+      }
+
+      .tile-text {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        
+        h5 {
+          margin-top: 0;
+          margin-bottom: 0.5rem;
+        }
+
+        p {
+          margin-top: 0.25rem;
+          margin-bottom: 0.25rem;
+          font-size: 0.875rem;
+          line-height: 1.25;
+        }
+        
+        br {
+          content: "";
+          display: block;
+          margin-bottom: 0.25rem;
+        }
+      }
+
+      .completion-indicator {
+        align-self: flex-end;
+        margin-top: 0.75rem;
+        font-size: 0.8rem;
+
+        &.completed {
+          color: green;
+        }
+
+        &.not-completed {
+          color: red;
+        }
+      }
+    }
+  }
+}
+
+// Adjust card grid layout
+.card-grid {
+  .bx--col {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.custom-tooltip-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  .tooltip-trigger-button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    color: #0f62fe; // IBM Carbon blue
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .custom-tooltip-trigger {
+    &::before,
+    &::after {
+      display: none; // Remove default tooltip arrow
+    }
+  }
+}
+
+// Override Carbon's default tooltip styles
+.custom-tooltip {
+  background-color: #f4f4f4 !important; // Light grey background
+  color: #e9e5e5 !important; // Dark text for contrast
+  padding: 0.2rem 0.2rem !important;
+  max-width: 10rem;
+}
+
+.custom-tooltip-modals {
+  background-color: #ffff !important; // white background
+  color: #161616 !important;
+  padding: 0.2rem 0.2rem !important;
+  max-width: 10rem;
+}
+
+// Make ClickableTile content fit better
+.bx--tile.bx--tile--clickable {
+  padding: 1rem;
+  transition: transform 150ms ease-in-out;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+// Adjust table styles in tiles
+.landing-page__tile .monitoring-table {
+  margin-top: 0.5rem;
+  width: 100%;
+  
+  // Ensure the table is fully visible
+  overflow: visible;
+}
+
+// Specific styles for the monitoring summary tile
+.monitoring-summary-tile {
+  .tile-subtitle {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+    margin-top: 0.5rem;
+  }
+  
+  .table-container {
+    margin-top: 0.25rem;
+    width: 100%;
+    max-width: 100%;
+    overflow: visible;
+    
+    // Ensure specific table styling within monitoring summary
+    .bx--data-table-container,
+    .bx--data-table {
+      max-width: 100%;
+      width: 100%;
+    }
+    
+    .bx--data-table th, 
+    .bx--data-table td {
+      font-size: 0.7rem;
+      padding: 0.2rem 0.3rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    
+    // Extremely compact rows
+    .bx--data-table tbody tr {
+      height: 1.25rem;
+      min-height: 1.25rem;
+    }
+    
+    // First column (endpoint name) styling
+    .bx--data-table th:first-child,
+    .bx--data-table td:first-child {
+      max-width: 130px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+}

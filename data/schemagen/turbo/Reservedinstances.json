@@ -1,0 +1,381 @@
+{
+    "Getreservedinstances": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "platform": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "location": {
+                "description": "String"
+            },
+            "accountId": {
+                "description": "String"
+            },
+            "accountDisplayName": {
+                "description": "String"
+            },
+            "targetId": {
+                "description": "String"
+            },
+            "masterAccountId": {
+                "description": "String"
+            },
+            "term": {
+                "description": "String"
+            },
+            "payment": {
+                "description": "String"
+            },
+            "onDemandPrice": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "coupons": {
+                "description": "String"
+            },
+            "totalCoupons": {
+                "description": "String"
+            },
+            "expDate": {
+                "description": "String"
+            },
+            "instanceCount": {
+                "description": "String"
+            },
+            "tenancy": {
+                "description": "String"
+            },
+            "upFrontCost": {
+                "description": "String"
+            },
+            "actualHourlyCost": {
+                "description": "String"
+            },
+            "effectiveHourlyCost": {
+                "description": "String"
+            },
+            "isExpired": {
+                "description": "String"
+            },
+            "expDateEpochTime": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "scopeType": {
+                "description": "String"
+            },
+            "appliedScopes": {
+                "description": "String"
+            },
+            "orderID": {
+                "description": "String"
+            },
+            "trueID": {
+                "description": "String"
+            },
+            "coveredEntityCount": {
+                "description": "String"
+            },
+            "undiscoveredAccountsCoveredCount": {
+                "description": "String"
+            },
+            "sizeFlexible": {
+                "description": "String"
+            },
+            "toBuy": {
+                "description": "String"
+            }
+        }
+    },
+    "Links": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Getreservedinstanceswithfilter": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "platform": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "location": {
+                "description": "String"
+            },
+            "accountId": {
+                "description": "String"
+            },
+            "accountDisplayName": {
+                "description": "String"
+            },
+            "targetId": {
+                "description": "String"
+            },
+            "masterAccountId": {
+                "description": "String"
+            },
+            "term": {
+                "description": "String"
+            },
+            "payment": {
+                "description": "String"
+            },
+            "onDemandPrice": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "coupons": {
+                "description": "String"
+            },
+            "totalCoupons": {
+                "description": "String"
+            },
+            "expDate": {
+                "description": "String"
+            },
+            "instanceCount": {
+                "description": "String"
+            },
+            "tenancy": {
+                "description": "String"
+            },
+            "upFrontCost": {
+                "description": "String"
+            },
+            "actualHourlyCost": {
+                "description": "String"
+            },
+            "effectiveHourlyCost": {
+                "description": "String"
+            },
+            "isExpired": {
+                "description": "String"
+            },
+            "expDateEpochTime": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "scopeType": {
+                "description": "String"
+            },
+            "appliedScopes": {
+                "description": "String"
+            },
+            "orderID": {
+                "description": "String"
+            },
+            "trueID": {
+                "description": "String"
+            },
+            "coveredEntityCount": {
+                "description": "String"
+            },
+            "undiscoveredAccountsCoveredCount": {
+                "description": "String"
+            },
+            "sizeFlexible": {
+                "description": "String"
+            },
+            "toBuy": {
+                "description": "String"
+            }
+        }
+    },
+    "Getworkflowbyreservedinstanceuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "platform": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "location": {
+                "description": "String"
+            },
+            "accountId": {
+                "description": "String"
+            },
+            "accountDisplayName": {
+                "description": "String"
+            },
+            "targetId": {
+                "description": "String"
+            },
+            "masterAccountId": {
+                "description": "String"
+            },
+            "term": {
+                "description": "String"
+            },
+            "payment": {
+                "description": "String"
+            },
+            "onDemandPrice": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "coupons": {
+                "description": "String"
+            },
+            "totalCoupons": {
+                "description": "String"
+            },
+            "expDate": {
+                "description": "String"
+            },
+            "instanceCount": {
+                "description": "String"
+            },
+            "tenancy": {
+                "description": "String"
+            },
+            "upFrontCost": {
+                "description": "String"
+            },
+            "actualHourlyCost": {
+                "description": "String"
+            },
+            "effectiveHourlyCost": {
+                "description": "String"
+            },
+            "isExpired": {
+                "description": "String"
+            },
+            "expDateEpochTime": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "scopeType": {
+                "description": "String"
+            },
+            "appliedScopes": {
+                "description": "String"
+            },
+            "orderID": {
+                "description": "String"
+            },
+            "trueID": {
+                "description": "String"
+            },
+            "coveredEntityCount": {
+                "description": "String"
+            },
+            "undiscoveredAccountsCoveredCount": {
+                "description": "String"
+            },
+            "sizeFlexible": {
+                "description": "String"
+            },
+            "toBuy": {
+                "description": "String"
+            }
+        }
+    },
+    "Getentitiescoveredbyreservedinstance": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    }
+}

@@ -1,0 +1,286 @@
+{
+    "GetAllReservationsResponse": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "prefix": {
+                "description": "String"
+            },
+            "count": {
+                "description": "String"
+            },
+            "status": {
+                "description": "String"
+            },
+            "reserveDateTime": {
+                "description": "String"
+            },
+            "expireDateTime": {
+                "description": "String"
+            },
+            "deployDateTime": {
+                "description": "String"
+            },
+            "reserveCount": {
+                "description": "String"
+            },
+            "deployCount": {
+                "description": "String"
+            },
+            "placementExpirationDateTime": {
+                "description": "String"
+            },
+            "placementResultMessage": {
+                "description": "String"
+            },
+            "constraintInfos": {
+                "description": "[ConstraintInfo]"
+            },
+            "reservationDeployed": {
+                "description": "String"
+            },
+            "mode": {
+                "description": "String"
+            },
+            "grouping": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "demandEntities": {
+                "description": "[DemandEntity]"
+            }
+        }
+    },
+    "Links": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "ConstraintInfo": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "constraintType": {
+                "description": "String"
+            }
+        }
+    },
+    "DemandEntity": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "deploymentProfile": {
+                "description": "String"
+            },
+            "operationalCost": {
+                "description": "String"
+            },
+            "placements": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateReservationForDemandResponse": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "prefix": {
+                "description": "String"
+            },
+            "count": {
+                "description": "String"
+            },
+            "status": {
+                "description": "String"
+            },
+            "reserveDateTime": {
+                "description": "String"
+            },
+            "expireDateTime": {
+                "description": "String"
+            },
+            "deployDateTime": {
+                "description": "String"
+            },
+            "reserveCount": {
+                "description": "String"
+            },
+            "deployCount": {
+                "description": "String"
+            },
+            "placementExpirationDateTime": {
+                "description": "String"
+            },
+            "placementResultMessage": {
+                "description": "String"
+            },
+            "constraintInfos": {
+                "description": "[ConstraintInfo]"
+            },
+            "reservationDeployed": {
+                "description": "String"
+            },
+            "mode": {
+                "description": "String"
+            },
+            "grouping": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "demandEntities": {
+                "description": "[DemandEntity]"
+            }
+        }
+    },
+    "GetReservationByIdResponse": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "prefix": {
+                "description": "String"
+            },
+            "count": {
+                "description": "String"
+            },
+            "status": {
+                "description": "String"
+            },
+            "reserveDateTime": {
+                "description": "String"
+            },
+            "expireDateTime": {
+                "description": "String"
+            },
+            "deployDateTime": {
+                "description": "String"
+            },
+            "reserveCount": {
+                "description": "String"
+            },
+            "deployCount": {
+                "description": "String"
+            },
+            "placementExpirationDateTime": {
+                "description": "String"
+            },
+            "placementResultMessage": {
+                "description": "String"
+            },
+            "constraintInfos": {
+                "description": "[ConstraintInfo]"
+            },
+            "reservationDeployed": {
+                "description": "String"
+            },
+            "mode": {
+                "description": "String"
+            },
+            "grouping": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "demandEntities": {
+                "description": "[DemandEntity]"
+            }
+        }
+    },
+    "DeleteReservationByIdResponse": {
+        "description": "",
+        "fields": {
+            "success": {
+                "description": "Boolean"
+            }
+        }
+    }
+}

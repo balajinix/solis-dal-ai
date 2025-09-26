@@ -1,0 +1,223 @@
+{
+    "concert_ExposuresCollection": {
+        "description": "",
+        "fields": {
+            "filter": {
+                "description": "String"
+            },
+            "pageNumber": {
+                "description": "Int"
+            },
+            "pageSize": {
+                "description": "Int"
+            },
+            "search": {
+                "description": "String"
+            },
+            "sortBy": {
+                "description": "concert_SortDirection"
+            },
+            "sortDirection": {
+                "description": "concert_SortDirection"
+            },
+            "token": {
+                "description": "Secret"
+            },
+            "exposures": {
+                "description": "[concert_Exposures]"
+            }
+        }
+    },
+    "concert_Exposures": {
+        "description": "",
+        "fields": {
+            "additionalData": {
+                "description": "String"
+            },
+            "assessmentId": {
+                "description": "String"
+            },
+            "assessmentStatus": {
+                "description": "String"
+            },
+            "associations": {
+                "description": "concert_ExposureAssociationsDetails"
+            },
+            "count": {
+                "description": "Int"
+            },
+            "createdOn": {
+                "description": "Int"
+            },
+            "cweId": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "exposureObjectAttr1": {
+                "description": "String"
+            },
+            "exposureObjectAttr2": {
+                "description": "String"
+            },
+            "exposureObjectAttr3": {
+                "description": "String"
+            },
+            "exposureObjectId": {
+                "description": "String"
+            },
+            "exposurePath": {
+                "description": "String"
+            },
+            "exposureType": {
+                "description": "String"
+            },
+            "id": {
+                "description": "String"
+            },
+            "isArchived": {
+                "description": "Boolean"
+            },
+            "issues": {
+                "description": "[concert_Issue]"
+            },
+            "lastUpdatedBy": {
+                "description": "String"
+            },
+            "lastUpdatedOn": {
+                "description": "Int"
+            },
+            "otherInfo": {
+                "description": "String"
+            },
+            "priority": {
+                "description": "String"
+            },
+            "ruleId": {
+                "description": "String"
+            },
+            "ruleName": {
+                "description": "String"
+            },
+            "scanType": {
+                "description": "String"
+            },
+            "score": {
+                "description": "Float"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "solution": {
+                "description": "String"
+            },
+            "status": {
+                "description": "String"
+            },
+            "toolNames": {
+                "description": "[String]"
+            },
+            "toolVersion": {
+                "description": "String"
+            },
+            "wascId": {
+                "description": "String"
+            }
+        }
+    },
+    "concert_ExposureAssociationsDetails": {
+        "description": "",
+        "fields": {
+            "accessPoints": {
+                "description": "[String]"
+            },
+            "applications": {
+                "description": "[String]"
+            },
+            "environments": {
+                "description": "[String]"
+            },
+            "sourceRepos": {
+                "description": "[String]"
+            }
+        }
+    },
+    "concert_Issue": {
+        "description": "",
+        "fields": {
+            "comment": {
+                "description": "String"
+            },
+            "fixedOn": {
+                "description": "Int"
+            },
+            "id": {
+                "description": "String"
+            },
+            "idType": {
+                "description": "String"
+            },
+            "issueLink": {
+                "description": "concert_IssueLink"
+            },
+            "lastUpdatedBy": {
+                "description": "String"
+            },
+            "lastUpdatedOn": {
+                "description": "Int"
+            },
+            "openedOn": {
+                "description": "Int"
+            },
+            "status": {
+                "description": "String"
+            }
+        }
+    },
+    "concert_IssueLink": {
+        "description": "",
+        "fields": {
+            "assignees": {
+                "description": "[String!]!"
+            },
+            "hasIssueUpdated": {
+                "description": "Boolean"
+            },
+            "issueId": {
+                "description": "String!"
+            },
+            "labels": {
+                "description": "[String!]!"
+            },
+            "system": {
+                "description": "String!"
+            },
+            "systemStatus": {
+                "description": "String!"
+            },
+            "url": {
+                "description": "String!"
+            }
+        }
+    },
+    "concert_SortDirection": {
+        "description": "",
+        "fields": {
+            "ASC": {
+                "description": "String"
+            },
+            "DESC": {
+                "description": "String"
+            }
+        }
+    },
+    "Secret": {
+        "description": "",
+        "fields": {
+            "value": {
+                "description": "String"
+            }
+        }
+    }
+}

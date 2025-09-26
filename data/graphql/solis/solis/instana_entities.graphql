@@ -1,0 +1,88 @@
+enum instana_mutation_manuallyCloseEvent_entityType {
+  ""
+  Service20
+  ""
+  Endpoint20
+  ""
+  Website
+  ""
+  Synthetic
+  ""
+  MobileApp
+  ""
+  Log
+  ""
+  Entity10
+  ""
+  App20
+}
+
+type instana_mutation_entities_items_items_entityHealthInfo_openIssues_items {
+  end: instana_BigInt
+  endpointServiceId: instana_mutation_manuallyCloseEvent_endpointServiceId
+  entityId: instana_mutation_manuallyCloseEvent_entityId!
+  entityType: instana_mutation_manuallyCloseEvent_entityType
+  id: instana_mutation_manuallyCloseEvent_id!
+  metadata: JSON
+  metricAccessId: instana_mutation_manuallyCloseEvent_metricAccessId
+  plugin: instana_mutation_manuallyCloseEvent_plugin!
+  problem: instana_mutation_manuallyCloseEvent_problem
+  rca: JSON
+  start: instana_BigInt
+  state: instana_mutation_manuallyCloseEvent_state!
+  type: instana_mutation_manuallyCloseEvent_type!
+}
+
+type instana_mutation_entities_items_items_entityHealthInfo {
+  maxSeverity: instana_NonNegativeFloat
+  openIssues: [instana_mutation_entities_items_items_entityHealthInfo_openIssues_items]!
+}
+
+type instana_mutation_entities_items_items {
+  entityHealthInfo: instana_mutation_entities_items_items_entityHealthInfo
+  label: String
+  metrics: JSON
+  plugin: String
+  snapshotId: String
+  tags: JSON
+  "Epoch time in milliseconds if the snapshot is offline. Set to 9223372036854775807 if the snapshot is online."
+  time: instana_BigInt
+}
+
+type instana__entities_200_response {
+  adjustedTimeframe: instana_mutation_entities_adjustedTimeframe
+  canLoadMore: Boolean
+  items: [instana_mutation_entities_items_items]!
+  next: JSON
+  "represents the total number of results"
+  totalHits: instana_BigInt
+}
+
+type instana_mutation_entities_adjustedTimeframe {
+  "end of timeframe expressed as the Unix epoch time in milliseconds. Eg: `ISO 8601` standard time `2024-06-27T05:05:55.615Z` can be represented as `1719464755615` in Unix epoch time in milliseconds."
+  to: instana_BigInt!
+  "windowSize in milliseconds"
+  windowSize: instana_BigInt
+}
+
+type instana_mutation_manuallyCloseEvent_problem {
+  fixSuggestion: instana_mutation_manuallyCloseEvent_problem_fixSuggestion
+  id: instana_mutation_manuallyCloseEvent_problem_id!
+  problemText: instana_mutation_manuallyCloseEvent_problem_problemText
+  severity: Int
+}
+
+type Query {
+  instana_entities(
+    input: instana_entities_request_Input
+  ): instana__entities_200_response
+    @graphql(
+      endpoint: "https://watzen.us-east-a.ibm.stepzen.net/solis-dal/federated-all/graphql"
+      headers: [
+        {
+          name: "authorization"
+          value: "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NDM2MDcyMzMsImV4cCI6MTc1MTQ5MTIzM30.8ltkpyvXktHBFf5zVuslZ1s0WH1znqluUnOEmRdV1Xs"
+        }
+      ]
+    )
+}

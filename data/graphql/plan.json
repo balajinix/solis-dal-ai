@@ -1,0 +1,176 @@
+{
+  "Use Instana Probe to get Instana entities and convert them into Turbo entities.": [
+    {
+      "step": 1,
+      "description": "Get Instana Applications"
+    },
+    {
+      "step": 2,
+      "description": "Get snapshot details"
+    },
+    {
+      "step": 3,
+      "description": "Get snapshot metrics for each supported plugin"
+    },
+    {
+      "step": 4,
+      "description": "Get SLI"
+    },
+    {
+      "step": 5,
+      "description": "Get Services for each Instana Application (Prerequisite: Applications)"
+    },
+    {
+      "step": 6,
+      "description": "Get Endpoints for each Instana Application (Prerequisite: Applications)"
+    },
+    {
+      "step": 7,
+      "description": "Get Process Calls for each Instana Application (Prerequisite: Applications and Snapshots)"
+    }
+  ],
+  "Get data for all concert applications" : [
+      {
+          "step" : 1,
+          "description" : "Get data for all concert applications"
+      }
+  ],
+  "Get data for all instana applications and corresponding turbonomic applications" : [
+      {
+          "step" : 1,
+          "description" : "Get data for all instana applications and corresponding turbonomic applications"
+      }
+  ],
+  "Get data for all market actions in Turbonomic" : [
+      {
+          "step" : 1,
+          "description" : "Get data for all market actions in Turbonomic"
+      }
+  ],
+  "Get me the list of recommended actions for five of my applications and show me all the services and number of endpoints within a given app and the severity and description of recommended actions for the time period 2025-03-18, 2025-03-25":[
+    {
+      "step": 1,
+      "description": "Get me the list of recommended actions for five of my applications and show me all the services and number of endpoints within a given app and the severity and description of recommended actions for the time period 2025-03-18, 2025-03-25"
+    }
+  ],
+  "Tell me which active vulnerabilities related to container images my applications run time may have?": [
+    {
+      "step": 1,
+      "description": "Get vulnerabilities related to container images"
+    }
+  ],
+  "Get snapshot metrics for each supported plugin": [
+    {
+      "step": 1,
+      "description": "Get snapshot metrics for each supported plugin"
+    }
+  ],
+  "Get Instana Applications": [
+    {
+      "step": 1,
+      "description": "Get Instana Applications"
+    }
+  ],
+  "Show all active CVEs": [
+    {
+      "step": 1,
+      "description": "Show all active CVEs"
+    }
+  ],
+  "Show all applications and calls affected by a particular CVE": [
+    {
+      "step": 1,
+      "description": "Show all applications and calls affected by a particular CVE"
+    }
+  ],
+  "Show all vulnerabilities for a specific entity/container": [
+    {
+      "step": 1,
+      "description": "Show all vulnerabilities for a specific entity/container"
+    }
+  ],
+  "Get Endpoints for each Instana Application (Prerequisite: Applications)": [
+    {
+      "step": 6,
+      "description": "Get Endpoints for each Instana Application (Prerequisite: Applications)"
+    }
+  ],
+  "Show all vulnerabilities for a specific application.": [
+    {
+      "step": 1,
+      "description": "Show all vulnerabilities for a specific application."
+    }
+  ],
+  "Show all entities/containers affected by CVEs (All Detections)": [
+    {
+      "step": 1,
+      "description": "Show all entities/containers affected by CVEs (All Detections)"
+    }
+  ],
+  "Get Services for each Instana Application (Prerequisite: Applications)": [
+    {
+      "step": 5,
+      "description": "Get Services for each Instana Application (Prerequisite: Applications)"
+    }
+  ],
+  "Get SLI": [
+    {
+      "step": 1,
+      "description": "Get SLI"
+    }
+  ],
+  "Get Process Calls for each Instana Application (Prerequisite: Applications and Snapshots)": [
+    {
+      "step": 1,
+      "description": "Get Process Calls for each Instana Application (Prerequisite: Applications and Snapshots)"
+    }
+  ],
+  "Show me the top 10 issues I need to look into today.": [
+    {
+      "step": 1,
+      "description": "Get top 10 issues to review today"
+    }
+  ],
+  "For these issues, what recommended actions can I take to fix them?": [
+    {
+      "step": 1,
+      "description": "Get recommended actions for today's top issues"
+    }
+  ],
+  "Are there any (runtime) vulnerabilities associated with the application Robot Shop or Quote of the Day?": [
+    {
+      "step": 1,
+      "description": "Get runtime vulnerabilities for Robot Shop and Quote of the Day"
+    }
+  ],
+  "List applications that show high resource utilization AND high number of vulnerabilities and recommend actions I can take to address performance and security.": [
+    {
+      "step": 1,
+      "description": "Get applications with high resource utilization and vulnerabilities"
+    }
+  ],
+  "What fraction of my applications contain images with the highest critical or high vulnerabilities? List them in order of total critical and high vulnerability counts.": [
+    {
+      "step": 1,
+      "description": "Get fraction of applications with high critical/high vulnerabilities"
+    }
+  ],
+  "What actions can I take to optimize under- and over-provisioned resources and what will my net investment or savings be if I took those actions?": [
+    {
+      "step": 1,
+      "description": "Get optimization actions for resource provisioning"
+    }
+  ],
+  "Which of my highest cost resources have actions that are not being acted on or have a high amount of unaddressed CVEs?": [
+    {
+      "step": 1,
+      "description": "Get highest cost resources with unaddressed CVEs"
+    }
+  ],
+  "Do I have any increases in utilization that seem to correlate with recent CVE vulnerability detections": [
+    {
+      "step": 1,
+      "description": "Get correlation between utilization increases and recent CVE detections"
+    }
+  ]
+}

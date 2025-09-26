@@ -1,0 +1,33 @@
+{
+    "ConcertVulnerabilitiesSummary": {
+        "description": "",
+        "fields": {
+            "application_id": {
+                "description": "String!"
+            },
+            "token": {
+                "description": "Secret!"
+            },
+            "critical": {
+                "description": "Int"
+            },
+            "high": {
+                "description": "Int"
+            },
+            "low": {
+                "description": "Int"
+            },
+            "medium": {
+                "description": "Int"
+            }
+        }
+    },
+    "Secret": {
+        "description": "",
+        "fields": {
+            "value": {
+                "description": "String!"
+            }
+        }
+    }
+}

@@ -1,0 +1,96 @@
+{
+    "Gethealthstate": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "healthState": {
+                "description": "String!"
+            }
+        }
+    },
+    "Getallusage": {
+        "description": "",
+        "fields": {
+            "totalUsage": {
+                "description": "Float!"
+            },
+            "entities": {
+                "description": "[EntityUsage!]!"
+            }
+        }
+    },
+    "EntityUsage": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "usage": {
+                "description": "Float!"
+            }
+        }
+    },
+    "Getusageperday": {
+        "description": "",
+        "fields": {
+            "date": {
+                "description": "String!"
+            },
+            "usage": {
+                "description": "Float!"
+            }
+        }
+    },
+    "Getusagepermonth": {
+        "description": "",
+        "fields": {
+            "date": {
+                "description": "String!"
+            },
+            "usage": {
+                "description": "Float!"
+            }
+        }
+    },
+    "Gethostsperday": {
+        "description": "",
+        "fields": {
+            "date": {
+                "description": "String!"
+            },
+            "hosts": {
+                "description": "Int!"
+            }
+        }
+    },
+    "Gethostspermonth": {
+        "description": "",
+        "fields": {
+            "date": {
+                "description": "String!"
+            },
+            "hosts": {
+                "description": "Int!"
+            }
+        }
+    },
+    "Getversion": {
+        "description": "",
+        "fields": {
+            "version": {
+                "description": "String!"
+            },
+            "build": {
+                "description": "Int!"
+            }
+        }
+    }
+}

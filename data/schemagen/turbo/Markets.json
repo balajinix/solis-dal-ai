@@ -1,0 +1,1376 @@
+{
+    "Getmarkets": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "stateProgress": {
+                "description": "String"
+            },
+            "scenario": {
+                "description": "String"
+            },
+            "saved": {
+                "description": "String"
+            },
+            "unplacedEntities": {
+                "description": "String"
+            },
+            "runDate": {
+                "description": "String"
+            },
+            "runCompleteDate": {
+                "description": "String"
+            },
+            "violations": {
+                "description": "[Violation]"
+            },
+            "relatedPlanMarkets": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "planDestination": {
+                "description": "String"
+            }
+        }
+    },
+    "Getmarketbyuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "stateProgress": {
+                "description": "String"
+            },
+            "scenario": {
+                "description": "String"
+            },
+            "saved": {
+                "description": "String"
+            },
+            "unplacedEntities": {
+                "description": "String"
+            },
+            "runDate": {
+                "description": "String"
+            },
+            "runCompleteDate": {
+                "description": "String"
+            },
+            "violations": {
+                "description": "[Violation]"
+            },
+            "relatedPlanMarkets": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "planDestination": {
+                "description": "String"
+            }
+        }
+    },
+    "Executeoperation": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "stateProgress": {
+                "description": "String"
+            },
+            "scenario": {
+                "description": "String"
+            },
+            "saved": {
+                "description": "String"
+            },
+            "unplacedEntities": {
+                "description": "String"
+            },
+            "runDate": {
+                "description": "String"
+            },
+            "runCompleteDate": {
+                "description": "String"
+            },
+            "violations": {
+                "description": "[Violation]"
+            },
+            "relatedPlanMarkets": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "planDestination": {
+                "description": "String"
+            }
+        }
+    },
+    "Deletemarketbyuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "stateProgress": {
+                "description": "String"
+            },
+            "scenario": {
+                "description": "String"
+            },
+            "saved": {
+                "description": "String"
+            },
+            "unplacedEntities": {
+                "description": "String"
+            },
+            "runDate": {
+                "description": "String"
+            },
+            "runCompleteDate": {
+                "description": "String"
+            },
+            "violations": {
+                "description": "[Violation]"
+            },
+            "relatedPlanMarkets": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "planDestination": {
+                "description": "String"
+            }
+        }
+    },
+    "Getcurrentactionsbymarketuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "actionImpactID": {
+                "description": "String"
+            },
+            "marketID": {
+                "description": "String"
+            },
+            "createTime": {
+                "description": "String"
+            },
+            "updateTime": {
+                "description": "String"
+            },
+            "clearTime": {
+                "description": "String"
+            },
+            "actionType": {
+                "description": "String"
+            },
+            "actionState": {
+                "description": "String"
+            },
+            "actionMode": {
+                "description": "String"
+            },
+            "userName": {
+                "description": "String"
+            },
+            "details": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "String"
+            },
+            "target": {
+                "description": "String"
+            },
+            "currentEntity": {
+                "description": "String"
+            },
+            "newEntity": {
+                "description": "String"
+            },
+            "currentValue": {
+                "description": "String"
+            },
+            "newValue": {
+                "description": "String"
+            },
+            "valueUnits": {
+                "description": "String"
+            },
+            "resizeAttribute": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "risk": {
+                "description": "String"
+            },
+            "prerequisites": {
+                "description": "String"
+            },
+            "prioritizedAutomationOpportunities": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stat]"
+            },
+            "currentLocation": {
+                "description": "String"
+            },
+            "newLocation": {
+                "description": "String"
+            },
+            "virtualDisks": {
+                "description": "[VirtualDisk]"
+            },
+            "policy": {
+                "description": "String"
+            },
+            "relatedSettingsPolicies": {
+                "description": "[RelatedSettingsPolicy]"
+            },
+            "actionSchedule": {
+                "description": "String"
+            },
+            "compoundActions": {
+                "description": "String"
+            },
+            "reservedInstance": {
+                "description": "String"
+            },
+            "reservedInstancePlatform": {
+                "description": "String"
+            },
+            "externalActionName": {
+                "description": "String"
+            },
+            "externalActionUrl": {
+                "description": "String"
+            },
+            "executionStatus": {
+                "description": "ExecutionStatus"
+            },
+            "executionCharacteristics": {
+                "description": "String"
+            },
+            "entityCharacteristics": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "actionID": {
+                "description": "String"
+            }
+        }
+    },
+    "Getactionsbymarketuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "actionImpactID": {
+                "description": "String"
+            },
+            "marketID": {
+                "description": "String"
+            },
+            "createTime": {
+                "description": "String"
+            },
+            "updateTime": {
+                "description": "String"
+            },
+            "clearTime": {
+                "description": "String"
+            },
+            "actionType": {
+                "description": "String"
+            },
+            "actionState": {
+                "description": "String"
+            },
+            "actionMode": {
+                "description": "String"
+            },
+            "userName": {
+                "description": "String"
+            },
+            "details": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "String"
+            },
+            "target": {
+                "description": "String"
+            },
+            "currentEntity": {
+                "description": "String"
+            },
+            "newEntity": {
+                "description": "String"
+            },
+            "currentValue": {
+                "description": "String"
+            },
+            "newValue": {
+                "description": "String"
+            },
+            "valueUnits": {
+                "description": "String"
+            },
+            "resizeAttribute": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "risk": {
+                "description": "String"
+            },
+            "prerequisites": {
+                "description": "String"
+            },
+            "prioritizedAutomationOpportunities": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stat]"
+            },
+            "currentLocation": {
+                "description": "String"
+            },
+            "newLocation": {
+                "description": "String"
+            },
+            "virtualDisks": {
+                "description": "[VirtualDisk]"
+            },
+            "policy": {
+                "description": "String"
+            },
+            "relatedSettingsPolicies": {
+                "description": "[RelatedSettingsPolicy]"
+            },
+            "actionSchedule": {
+                "description": "String"
+            },
+            "compoundActions": {
+                "description": "String"
+            },
+            "reservedInstance": {
+                "description": "String"
+            },
+            "reservedInstancePlatform": {
+                "description": "String"
+            },
+            "externalActionName": {
+                "description": "String"
+            },
+            "externalActionUrl": {
+                "description": "String"
+            },
+            "executionStatus": {
+                "description": "ExecutionStatus"
+            },
+            "executionCharacteristics": {
+                "description": "String"
+            },
+            "entityCharacteristics": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "actionID": {
+                "description": "String"
+            }
+        }
+    },
+    "Getactioncountstatsbymarketuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[Stat]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "Getactionstatsresourceimpactbymarketuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[Stat]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "Getactionbymarketuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "actionImpactID": {
+                "description": "String"
+            },
+            "marketID": {
+                "description": "String"
+            },
+            "createTime": {
+                "description": "String"
+            },
+            "updateTime": {
+                "description": "String"
+            },
+            "clearTime": {
+                "description": "String"
+            },
+            "actionType": {
+                "description": "String"
+            },
+            "actionState": {
+                "description": "String"
+            },
+            "actionMode": {
+                "description": "String"
+            },
+            "userName": {
+                "description": "String"
+            },
+            "details": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "String"
+            },
+            "target": {
+                "description": "String"
+            },
+            "currentEntity": {
+                "description": "String"
+            },
+            "newEntity": {
+                "description": "String"
+            },
+            "currentValue": {
+                "description": "String"
+            },
+            "newValue": {
+                "description": "String"
+            },
+            "valueUnits": {
+                "description": "String"
+            },
+            "resizeAttribute": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "risk": {
+                "description": "String"
+            },
+            "prerequisites": {
+                "description": "String"
+            },
+            "prioritizedAutomationOpportunities": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stat]"
+            },
+            "currentLocation": {
+                "description": "String"
+            },
+            "newLocation": {
+                "description": "String"
+            },
+            "virtualDisks": {
+                "description": "[VirtualDisk]"
+            },
+            "policy": {
+                "description": "String"
+            },
+            "relatedSettingsPolicies": {
+                "description": "[RelatedSettingsPolicy]"
+            },
+            "actionSchedule": {
+                "description": "String"
+            },
+            "compoundActions": {
+                "description": "String"
+            },
+            "reservedInstance": {
+                "description": "String"
+            },
+            "reservedInstancePlatform": {
+                "description": "String"
+            },
+            "externalActionName": {
+                "description": "String"
+            },
+            "externalActionUrl": {
+                "description": "String"
+            },
+            "executionStatus": {
+                "description": "ExecutionStatus"
+            },
+            "executionCharacteristics": {
+                "description": "String"
+            },
+            "entityCharacteristics": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "actionID": {
+                "description": "String"
+            }
+        }
+    },
+    "Getactiondetailsbyactionandmarketid": {
+        "description": "",
+        "fields": {
+            "actionType": {
+                "description": "String"
+            },
+            "actionDetailType": {
+                "description": "String"
+            }
+        }
+    },
+    "Getmarketcloudcoststats": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[Stat]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "Renamemarketbyuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "stateProgress": {
+                "description": "String"
+            },
+            "scenario": {
+                "description": "String"
+            },
+            "saved": {
+                "description": "String"
+            },
+            "unplacedEntities": {
+                "description": "String"
+            },
+            "runDate": {
+                "description": "String"
+            },
+            "runCompleteDate": {
+                "description": "String"
+            },
+            "violations": {
+                "description": "[Violation]"
+            },
+            "relatedPlanMarkets": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "planDestination": {
+                "description": "String"
+            }
+        }
+    },
+    "Getentitiesbymarketuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "priceIndex": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "unplacementDetails": {
+                "description": "String"
+            },
+            "placedOn": {
+                "description": "String"
+            },
+            "notPlacedOn": {
+                "description": "String"
+            },
+            "unplacedExplanation": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severityBreakdown": {
+                "description": "String"
+            },
+            "remoteId": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "providers": {
+                "description": "[Provider]"
+            },
+            "consumers": {
+                "description": "[Consumer]"
+            },
+            "template": {
+                "description": "String"
+            },
+            "numRelatedVMs": {
+                "description": "String"
+            },
+            "connectedEntities": {
+                "description": "[ConnectedEntity]"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "String"
+            },
+            "onDemandRateBefore": {
+                "description": "String"
+            },
+            "onDemandRateAfter": {
+                "description": "String"
+            }
+        }
+    },
+    "Getstatsbyentitiesinmarketquery": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stat]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "Getsettingsbyentityandmarketid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "category": {
+                "description": "String"
+            },
+            "settings": {
+                "description": "[Setting]"
+            }
+        }
+    },
+    "Getstatsbyentitiesingroupinmarketquery": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stat]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "Getpoliciesbymarketuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "enabled": {
+                "description": "String"
+            },
+            "capacity": {
+                "description": "String"
+            },
+            "commodityType": {
+                "description": "String"
+            },
+            "mergeType": {
+                "description": "String"
+            },
+            "consumerGroup": {
+                "description": "String"
+            },
+            "providerGroup": {
+                "description": "String"
+            },
+            "mergeGroups": {
+                "description": "[MergeGroup]"
+            }
+        }
+    },
+    "Addmarketpolicy": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "enabled": {
+                "description": "String"
+            },
+            "capacity": {
+                "description": "String"
+            },
+            "commodityType": {
+                "description": "String"
+            },
+            "mergeType": {
+                "description": "String"
+            },
+            "consumerGroup": {
+                "description": "String"
+            },
+            "providerGroup": {
+                "description": "String"
+            },
+            "mergeGroups": {
+                "description": "[MergeGroup]"
+            }
+        }
+    },
+    "Getpolicy": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "enabled": {
+                "description": "String"
+            },
+            "capacity": {
+                "description": "String"
+            },
+            "commodityType": {
+                "description": "String"
+            },
+            "mergeType": {
+                "description": "String"
+            },
+            "consumerGroup": {
+                "description": "String"
+            },
+            "providerGroup": {
+                "description": "String"
+            },
+            "mergeGroups": {
+                "description": "[MergeGroup]"
+            }
+        }
+    },
+    "Editpolicy": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "enabled": {
+                "description": "String"
+            },
+            "capacity": {
+                "description": "String"
+            },
+            "commodityType": {
+                "description": "String"
+            },
+            "mergeType": {
+                "description": "String"
+            },
+            "consumerGroup": {
+                "description": "String"
+            },
+            "providerGroup": {
+                "description": "String"
+            },
+            "mergeGroups": {
+                "description": "[MergeGroup]"
+            }
+        }
+    },
+    "Deletemarketpolicy": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Getreservationsbymarketuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "prefix": {
+                "description": "String"
+            },
+            "count": {
+                "description": "String"
+            },
+            "status": {
+                "description": "String"
+            },
+            "reserveDateTime": {
+                "description": "String"
+            },
+            "expireDateTime": {
+                "description": "String"
+            },
+            "deployDateTime": {
+                "description": "String"
+            },
+            "reserveCount": {
+                "description": "String"
+            },
+            "deployCount": {
+                "description": "String"
+            },
+            "placementExpirationDateTime": {
+                "description": "String"
+            },
+            "placementResultMessage": {
+                "description": "String"
+            },
+            "constraintInfos": {
+                "description": "[ConstraintInfo]"
+            },
+            "reservationDeployed": {
+                "description": "String"
+            },
+            "mode": {
+                "description": "String"
+            },
+            "grouping": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "demandEntities": {
+                "description": "[DemandEntity]"
+            }
+        }
+    },
+    "Applyandrunscenario": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "stateProgress": {
+                "description": "String"
+            },
+            "scenario": {
+                "description": "String"
+            },
+            "saved": {
+                "description": "String"
+            },
+            "unplacedEntities": {
+                "description": "String"
+            },
+            "runDate": {
+                "description": "String"
+            },
+            "runCompleteDate": {
+                "description": "String"
+            },
+            "violations": {
+                "description": "[Violation]"
+            },
+            "relatedPlanMarkets": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "planDestination": {
+                "description": "String"
+            }
+        }
+    },
+    "Getstatsbymarketuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[Stat]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "Getstatsbymarketquery": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[Stat]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "Getsupplychainbymarketuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "seMap": {
+                "description": "String"
+            }
+        }
+    },
+    "Getunplacedentitiesbymarketuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "priceIndex": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "unplacementDetails": {
+                "description": "String"
+            },
+            "placedOn": {
+                "description": "String"
+            },
+            "notPlacedOn": {
+                "description": "String"
+            },
+            "unplacedExplanation": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severityBreakdown": {
+                "description": "String"
+            },
+            "remoteId": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "providers": {
+                "description": "[Provider]"
+            },
+            "consumers": {
+                "description": "[Consumer]"
+            },
+            "template": {
+                "description": "String"
+            },
+            "numRelatedVMs": {
+                "description": "String"
+            },
+            "connectedEntities": {
+                "description": "[ConnectedEntity]"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "String"
+            },
+            "onDemandRateBefore": {
+                "description": "String"
+            },
+            "onDemandRateAfter": {
+                "description": "String"
+            }
+        }
+    }
+}

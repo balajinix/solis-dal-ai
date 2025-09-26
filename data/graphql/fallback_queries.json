@@ -1,0 +1,6 @@
+{
+  "Get me the list of recommended actions for five of my applications and show me all the services and number of endpoints within a given app and the severity and description of recommended actions for the time period 2025-03-18, 2025-03-25": {
+    "query": "query myQuery {\n  instana_applications(\n    filter: {timeFrame: {ge: \"2025-03-18T00:00:00Z\", le: \"2025-03-25T23:59:59Z\"}}\n    first: 5\n  ) {\n    edges {\n      node {\n        id\n        services {\n          endpoints {\n            label\n            id\n          }\n          label\n          id\n        }\n        turbonomicsApplication {\n          actions {\n            actionID\n            details\n            displayName\n            risk {\n              severity\n            }\n          }\n        }\n      }\n    }\n  }\n}",
+    "variables": {}
+  }
+}

@@ -1,0 +1,1511 @@
+type instana_entities_request_Input {
+  missingPlaceholder: String
+  order: instana_mutationInput_entities_input_order_Input
+  pagination: instana_mutationInput_entities_input_pagination_Input!
+  tagFilterExpression: instana_tagFilterExpressionElement_Input!
+  tags: [String]
+  timeFrame: instana_mutationInput_entities_input_timeFrame_Input!
+  type: String
+  metrics: [instana_mutationInput_entities_input_metrics_items_Input]
+}
+
+type instana_mutation_entities_adjustedTimeframe {
+  to: instana_BigInt!
+  windowSize: instana_BigInt
+}
+
+type instana_mutation_entities_items_items {
+  entityHealthInfo: instana_mutation_entities_items_items_entityHealthInfo
+  label: String
+  metrics: JSON
+  plugin: String
+  snapshotId: String
+  tags: JSON
+  time: instana_BigInt
+}
+
+type instana_mutation_entities_items_items_entityHealthInfo {
+  maxSeverity: instana_NonNegativeFloat
+  openIssues: [instana_mutation_manuallyCloseEvent_openIssues_items]!
+}
+
+type instana_mutation_manuallyCloseEvent_openIssues_items {
+  end: instana_BigInt
+  endpointServiceId: instana_mutation_manuallyCloseEvent_endpointServiceId
+  entityId: instana_mutation_manuallyCloseEvent_entityId!
+  entityType: instana_mutation_manuallyCloseEvent_entityType
+  id: instana_mutation_manuallyCloseEvent_id!
+  metadata: JSON
+  metricAccessId: instana_mutation_manuallyCloseEvent_metricAccessId
+  plugin: instana_mutation_manuallyCloseEvent_plugin!
+  problem: instana_mutation_manuallyCloseEvent_problem
+  rca: JSON
+  start: instana_BigInt
+  state: instana_mutation_manuallyCloseEvent_state!
+  type: instana_mutation_manuallyCloseEvent_type!
+}
+
+type instana_mutation_manuallyCloseEvent_problem {
+  fixSuggestion: instana_mutation_manuallyCloseEvent_problem_fixSuggestion
+  id: instana_mutation_manuallyCloseEvent_problem_id!
+  problemText: instana_mutation_manuallyCloseEvent_problem_problemText
+  severity: Int
+}
+
+type instana_mutation_manuallyCloseEvent_problem_fixSuggestion {
+  // fields for fixSuggestion
+}
+
+type instana_mutation_manuallyCloseEvent_state {
+  // fields for state
+}
+
+type instana_mutation_manuallyCloseEvent_type {
+  // fields for type
+}
+
+type instana_tagFilterExpressionElement_Input {
+  operator: instana_tagOperator_Input
+  key: String
+  value: JSON
+  elements: [instana_tagFilterExpressionElement_Input!]
+  logicalOperator: instana_LogicalOperator
+  type: instana_tagFilterElementType_Input!
+  entity: instana_groupbyTagEntity
+  name: String
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_mutationInput_entities_input_order_Input {
+  collation: String
+  direction: instana_queryInput_getCallGroup_input_order_direction!
+  by: String!
+}
+
+type instana_mutationInput_entities_input_pagination_Input {
+  cursor: JSON
+  retrievalSize: Int
+}
+
+type instana_mutationInput_entities_input_timeFrame_Input {
+  to: instana_BigInt
+  windowSize: instana_BigInt
+}
+
+type instana_mutationInput_entities_input_metrics_items_Input {
+  required: Boolean
+  aggregation: instana_mutationInput_entities_input_metrics_items_aggregation!
+  crossSeriesAggregation: instana_mutationInput_entities_input_metrics_items_crossSeriesAggregation
+  granularity: instana_BigInt
+  metric: String!
+  regex: Boolean
+}
+
+type instana_mutationInput_entities_input_metrics_items_aggregation {
+  // fields for aggregation
+}
+
+type instana_mutationInput_entities_input_metrics_items_crossSeriesAggregation {
+  // fields for crossSeriesAggregation
+}
+
+type instana_NonNegativeFloat {
+  // fields for NonNegativeFloat
+}
+
+type instana_BigInt {
+  // fields for BigInt
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type instana_groupbyTagEntity {
+  // fields for groupbyTagEntity
+}
+
+type instana_queryInput_getCallGroup_input_order_direction {
+  // fields for order direction
+}
+
+type instana_tagOperator_Input {
+  // fields for tagOperator
+}
+
+type instana_LogicalOperator {
+  // fields for LogicalOperator
+}
+
+type instana_tagFilterElementType_Input {
+  // fields for tagFilterElementType
+}
+
+type

@@ -1,0 +1,6 @@
+extend schema
+  @sdl(
+    files: ["infrastructure.graphql"]
+    visibility: { expose: true, types: "Query", fields: "[a-z].*" }
+    executables: { document: "op-infrastructure.graphql" }
+  )

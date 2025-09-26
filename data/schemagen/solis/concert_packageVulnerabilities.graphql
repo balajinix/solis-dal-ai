@@ -1,0 +1,33 @@
+type Query {
+  concertPackageVulnerabilities(
+    pageNumber: Int,
+    pageSize: Int,
+    token: Secret
+  ): concert_PackageVulnerabilityCollection {
+    pageNumber: Int
+    pageSize: Int
+    token: Secret
+    packageVulnerabilities: [concert_PackageVulnerability]
+  }
+}
+
+type concert_PackageVulnerability {
+  avgScore: Float
+  cve: String
+  findingsId: String
+  fixedVersion: String
+  packageName: String
+  packageVersion: String
+  riskScore: Int
+}
+
+type concert_PackageVulnerabilityCollection {
+  pageNumber: Int
+  pageSize: Int
+  token: Secret
+  packageVulnerabilities: [concert_PackageVulnerability]
+}
+
+type Secret {
+  # Define the structure of a secret type here
+}

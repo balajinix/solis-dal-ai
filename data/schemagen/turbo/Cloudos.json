@@ -1,0 +1,10 @@
+{
+    "Getlistofsupportedoses": {
+        "description": "",
+        "fields": {
+            "supportedOses": {
+                "description": "[String!]!"
+            }
+        }
+    }
+}

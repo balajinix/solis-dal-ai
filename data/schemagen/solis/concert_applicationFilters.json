@@ -1,0 +1,49 @@
+{
+    "Secret": {
+        "description": "",
+        "fields": {}
+    },
+    "concert_FilterInfo": {
+        "description": "",
+        "fields": {
+            "key": {
+                "description": "String!"
+            },
+            "value": {
+                "description": "String!"
+            }
+        }
+    },
+    "concert_FilterValueType": {
+        "description": "",
+        "fields": {}
+    },
+    "concert_FiltersValues": {
+        "description": "",
+        "fields": {
+            "filter_key": {
+                "description": "String!"
+            },
+            "filter_values": {
+                "description": "[concert_FilterInfo!]!"
+            },
+            "label": {
+                "description": "String!"
+            },
+            "type": {
+                "description": "concert_FilterValueType!"
+            }
+        }
+    },
+    "concert_ApplicationFilters": {
+        "description": "",
+        "fields": {
+            "token": {
+                "description": "Secret!"
+            },
+            "application_filters": {
+                "description": "[concert_FiltersValues!]!"
+            }
+        }
+    }
+}

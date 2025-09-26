@@ -1,0 +1,34 @@
+{
+    "GetVersionInfo": {
+        "description": "",
+        "fields": {
+            "versionInfo": {
+                "description": "String!"
+            },
+            "version": {
+                "description": "String!"
+            },
+            "build": {
+                "description": "String!"
+            },
+            "commit": {
+                "description": "String"
+            },
+            "branch": {
+                "description": "String"
+            },
+            "gitDescription": {
+                "description": "String"
+            },
+            "updates": {
+                "description": "String"
+            },
+            "marketVersion": {
+                "description": "String"
+            },
+            "apiVersion": {
+                "description": "String"
+            }
+        }
+    }
+}

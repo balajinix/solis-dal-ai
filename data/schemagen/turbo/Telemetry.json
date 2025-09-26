@@ -1,0 +1,32 @@
+{
+    "GetTelemetry": {
+        "description": "",
+        "fields": {
+            "telemetryTermsViewed": {
+                "description": "String"
+            },
+            "telemetryEnabled": {
+                "description": "String"
+            }
+        }
+    },
+    "SetTelemetry": {
+        "description": "",
+        "fields": {
+            "telemetryTermsViewed": {
+                "description": "String"
+            },
+            "telemetryEnabled": {
+                "description": "String"
+            }
+        }
+    },
+    "GetTelemetryData": {
+        "description": "",
+        "fields": {
+            "telemetryData": {
+                "description": "String"
+            }
+        }
+    }
+}

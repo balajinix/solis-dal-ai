@@ -1,0 +1,190 @@
+{
+    "Getcorrelatedtraces": {
+        "description": "",
+        "fields": {}
+    },
+    "Getcallgroup": {
+        "description": "",
+        "fields": {}
+    },
+    "Gettracegroups": {
+        "description": "",
+        "fields": {}
+    },
+    "Gettraces": {
+        "description": "",
+        "fields": {}
+    },
+    "Gettrace": {
+        "description": "",
+        "fields": {}
+    },
+    "Getapplications": {
+        "description": "",
+        "fields": {}
+    },
+    "Getapplicationservices": {
+        "description": "",
+        "fields": {}
+    },
+    "Getapplicationendpoints": {
+        "description": "",
+        "fields": {}
+    },
+    "Getapplicationtagcatalog": {
+        "description": "",
+        "fields": {}
+    },
+    "Getapplicationcatalogmetrics": {
+        "description": "",
+        "fields": {}
+    },
+    "Getapplicationtags": {
+        "description": "",
+        "fields": {}
+    },
+    "Getapplicationmetrics": {
+        "description": "",
+        "fields": {}
+    },
+    "Getendpointsmetrics": {
+        "description": "",
+        "fields": {}
+    },
+    "Getservicesmetrics": {
+        "description": "",
+        "fields": {}
+    },
+    "Getservices": {
+        "description": "",
+        "fields": {}
+    },
+    "Getapplicationconfigs": {
+        "description": "",
+        "fields": {}
+    },
+    "Addapplicationconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Deleteapplicationconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Getapplicationconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Putapplicationconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Getendpointconfigs": {
+        "description": "",
+        "fields": {}
+    },
+    "Createendpointconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Deleteendpointconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Getendpointconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Updateendpointconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Gethttpendpointconfigs": {
+        "description": "",
+        "fields": {}
+    },
+    "Createhttpendpointconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Deletehttpendpointconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Gethttpendpointconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Updatehttpendpointconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Getallmanualserviceconfigs": {
+        "description": "",
+        "fields": {}
+    },
+    "Addmanualserviceconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Replaceallmanualserviceconfigs": {
+        "description": "",
+        "fields": {}
+    },
+    "Deletemanualserviceconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Updatemanualserviceconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Getserviceconfigs": {
+        "description": "",
+        "fields": {}
+    },
+    "Addserviceconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Replaceall": {
+        "description": "",
+        "fields": {}
+    },
+    "Orderserviceconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Deleteserviceconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Getserviceconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Putserviceconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Deletesubtraceconfig": {
+        "description": "",
+        "fields": {}
+    },
+    "Getservicesmap": {
+        "description": "",
+        "fields": {}
+    },
+    "Gettracedownload": {
+        "description": "",
+        "fields": {}
+    },
+    "Getcalldetails": {
+        "description": "",
+        "fields": {}
+    },
+    "Getapplicationdatametricsv2": {
+        "description": "",
+        "fields": {}
+    }
+}

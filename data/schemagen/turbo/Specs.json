@@ -1,0 +1,251 @@
+{
+    "GetSettingsSpecs": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Links]"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "category": {
+                "description": "String"
+            },
+            "settings": {
+                "description": "[Settings]"
+            }
+        }
+    },
+    "Links": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Settings": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "valueDisplayName": {
+                "description": "String"
+            },
+            "defaultValue": {
+                "description": "String"
+            },
+            "categories": {
+                "description": "String"
+            },
+            "valueType": {
+                "description": "String"
+            },
+            "valueObjectType": {
+                "description": "String"
+            },
+            "options": {
+                "description": "String"
+            },
+            "min": {
+                "description": "String"
+            },
+            "max": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "range": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "activeSettingsPolicies": {
+                "description": "String"
+            },
+            "sourceGroupName": {
+                "description": "String"
+            },
+            "sourceGroupUuid": {
+                "description": "String"
+            }
+        }
+    },
+    "GetProbes": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Links]"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "category": {
+                "description": "String"
+            },
+            "isProbeRegistered": {
+                "description": "String"
+            },
+            "uiCategory": {
+                "description": "String"
+            },
+            "identifyingFields": {
+                "description": "String"
+            },
+            "inputFields": {
+                "description": "[InputField]"
+            },
+            "lastValidated": {
+                "description": "String"
+            },
+            "status": {
+                "description": "String"
+            },
+            "derivedTargets": {
+                "description": "String"
+            },
+            "patchedTargets": {
+                "description": "[PatchedTarget]"
+            },
+            "parentTargets": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "subType": {
+                "description": "String"
+            },
+            "readonly": {
+                "description": "String"
+            },
+            "healthSummary": {
+                "description": "String"
+            }
+        }
+    },
+    "PatchedTarget": {
+        "description": "",
+        "fields": {
+            "probeType": {
+                "description": "String"
+            },
+            "patchedFields": {
+                "description": "String"
+            }
+        }
+    },
+    "InputField": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "defaultValue": {
+                "description": "String"
+            },
+            "isMandatory": {
+                "description": "String"
+            },
+            "isSecret": {
+                "description": "String"
+            },
+            "isMultiline": {
+                "description": "String"
+            },
+            "isTargetDisplayName": {
+                "description": "String"
+            },
+            "valueType": {
+                "description": "String"
+            },
+            "specificValueType": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "verificationRegex": {
+                "description": "String"
+            },
+            "groupProperties": {
+                "description": "String"
+            },
+            "allowedValues": {
+                "description": "String"
+            },
+            "dependencyKey": {
+                "description": "String"
+            },
+            "dependencyValue": {
+                "description": "String"
+            }
+        }
+    }
+}

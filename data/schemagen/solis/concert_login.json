@@ -1,0 +1,34 @@
+{
+    "ConcertTokenDetails": {
+        "description": "",
+        "fields": {
+            "password": {
+                "description": "String"
+            },
+            "username": {
+                "description": "String"
+            },
+            "display_name": {
+                "description": "String"
+            },
+            "expiry": {
+                "description": "Int"
+            },
+            "instance_id": {
+                "description": "String"
+            },
+            "isAuthenticated": {
+                "description": "Boolean!"
+            },
+            "quickstart": {
+                "description": "Boolean!"
+            },
+            "roles": {
+                "description": "[String!]!"
+            },
+            "token": {
+                "description": "String"
+            }
+        }
+    }
+}

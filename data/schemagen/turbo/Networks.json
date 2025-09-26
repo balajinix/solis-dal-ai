@@ -1,0 +1,110 @@
+{
+    "ClientFirewallAllowlist": {
+        "description": "",
+        "fields": {
+            "name": {
+                "description": "String!"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "host": {
+                "description": "String"
+            },
+            "ip": {
+                "description": "String!"
+            },
+            "port": {
+                "description": "String!"
+            }
+        }
+    },
+    "ClientNetworkSite": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "String!"
+            },
+            "name": {
+                "description": "String!"
+            }
+        }
+    },
+    "SiteInformation": {
+        "description": "",
+        "fields": {
+            "tunnelComponents": {
+                "description": "String"
+            },
+            "siteId": {
+                "description": "String!"
+            },
+            "clientOperatorVersion": {
+                "description": "String"
+            },
+            "autoUpdateEnabled": {
+                "description": "String"
+            },
+            "lastUpdated": {
+                "description": "String"
+            },
+            "probes": {
+                "description": "["
+            },
+            "name": {
+                "description": "String!"
+            },
+            "version": {
+                "description": "String"
+            },
+            "image": {
+                "description": "String!"
+            },
+            "imageHash": {
+                "description": "String"
+            }
+        }
+    },
+    "ClientNetworkToken": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "String!"
+            },
+            "created": {
+                "description": "String!"
+            },
+            "claimsMade": {
+                "description": "String"
+            },
+            "claimsRemaining": {
+                "description": "String"
+            },
+            "claimExpiration": {
+                "description": "String"
+            }
+        }
+    },
+    "NetworkQuery": {
+        "description": "",
+        "fields": {
+            "clientNetworkSites": {
+                "description": "[ClientNetworkSite!]!"
+            },
+            "clientNetworkTokens": {
+                "description": "[ClientNetworkToken!]!"
+            }
+        }
+    },
+    "NetworkMutation": {
+        "description": "",
+        "fields": {
+            "createClientNetwork": {
+                "description": "CreateClientNetwork"
+            },
+            "revokeClientNetworkSites": {
+                "description": "RevokeClientNetworkSites"
+            }
+        }
+    }
+}

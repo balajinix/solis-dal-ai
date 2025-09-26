@@ -1,0 +1,152 @@
+{
+    "Getproxyinfo": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "linksHref": {
+                "description": "[String!]!"
+            },
+            "linksHreflang": {
+                "description": "[String!]!"
+            },
+            "linksMedia": {
+                "description": "[String!]!"
+            },
+            "linksTitle": {
+                "description": "[String!]!"
+            },
+            "linksType": {
+                "description": "[String!]!"
+            },
+            "linksDeprecation": {
+                "description": "[String!]!"
+            },
+            "linksProfile": {
+                "description": "[String!]!"
+            },
+            "linksName": {
+                "description": "[String!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "isProxyEnabled": {
+                "description": "Boolean!"
+            },
+            "proxyHost": {
+                "description": "String!"
+            },
+            "proxyPortNumber": {
+                "description": "String!"
+            },
+            "userName": {
+                "description": "String"
+            },
+            "password": {
+                "description": "String"
+            },
+            "isProxySecure": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "Setproxyconfig": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "linksHref": {
+                "description": "[String!]!"
+            },
+            "linksHreflang": {
+                "description": "[String!]!"
+            },
+            "linksMedia": {
+                "description": "[String!]!"
+            },
+            "linksTitle": {
+                "description": "[String!]!"
+            },
+            "linksType": {
+                "description": "[String!]!"
+            },
+            "linksDeprecation": {
+                "description": "[String!]!"
+            },
+            "linksProfile": {
+                "description": "[String!]!"
+            },
+            "linksName": {
+                "description": "[String!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "isProxyEnabled": {
+                "description": "Boolean!"
+            },
+            "proxyHost": {
+                "description": "String!"
+            },
+            "proxyPortNumber": {
+                "description": "String!"
+            },
+            "userName": {
+                "description": "String"
+            },
+            "password": {
+                "description": "String"
+            },
+            "isProxySecure": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "Link": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String!"
+            },
+            "href": {
+                "description": "String!"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    }
+}

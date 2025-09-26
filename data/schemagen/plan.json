@@ -1,0 +1,46 @@
+{
+  "Use Instana Probe to get Instana entities and convert them into Turbo entities.": [
+    {
+      "step": 1,
+      "description": "Get Instana Applications",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/applications"
+    },
+    {
+      "step": 2,
+      "description": "Get snapshot details",
+      "rest_example": "GET https://poc-turbonomic.instana.io/api/infrastructure-monitoring/topology?includeData=true"
+    },
+    {
+      "step": 3,
+      "description": "Get snapshot metrics for each supported plugin",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/infrastructure-monitoring/analyze/entities"
+    },
+    {
+      "step": 4,
+      "description": "Get SLI",
+      "rest_example": "GET https://poc-turbonomic.instana.io/api/settings/v2/sli"
+    },
+    {
+      "step": 5,
+      "description": "Get Services for each Instana Application (Prerequisite: Applications)",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/services?includeSnapshotIds=true"
+    },
+    {
+      "step": 6,
+      "description": "Get Endpoints for each Instana Application (Prerequisite: Applications)",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/endpoints"
+    },
+    {
+      "step": 7,
+      "description": "Get Process Calls for each Instana Application (Prerequisite: Applications and Snapshots)",
+      "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/analyze/call-groups"
+    }
+  ],
+  "Tell me which active vulnerabilities related to container images my applications run time may have?" : [
+    {
+      "step": 1,
+      "description": "Get vulnerabilities related to container images",
+      "rest_example": "GET https://ibmdemo-instanaibm.instana.io/core/api/v1/vulnerability/cves"
+    }
+  ]
+}

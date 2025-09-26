@@ -1,0 +1,28 @@
+{
+    "ProductCapabilities": {
+        "description": "",
+        "fields": {
+            "deploymentMode": {
+                "description": "String!"
+            },
+            "searchApiEnabled": {
+                "description": "String!"
+            },
+            "parkingEnabled": {
+                "description": "String!"
+            },
+            "frontEndTelemetryEnabled": {
+                "description": "String!"
+            },
+            "jdbcHttpSessionEnabled": {
+                "description": "String!"
+            },
+            "saasReportingEnabled": {
+                "description": "String!"
+            },
+            "reportingEnabled": {
+                "description": "String!"
+            }
+        }
+    }
+}

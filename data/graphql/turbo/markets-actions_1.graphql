@@ -1,0 +1,515 @@
+"""
+actions for supply chain "Market" (root)
+
+import curl isn't a good starting point...
+"""
+type ActionSchedule {
+  acceptedByUserForMaintenanceWindow: Boolean
+  displayName: String
+  mode: String
+  nextOccurrence: DateTime
+  nextOccurrenceTimestamp: Float
+  timeZoneId: String
+  uuid: ID
+}
+
+type AttachedVirtualMachine {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type BusinessAccount {
+  className: String
+  displayName: String
+  uuid: ID
+
+  discoveredBy: DiscoveredBy
+  environmentType: String
+  staleness: String
+  state: String
+  tags: JSON
+  """
+  possibly transform as vendorIds is a JSON dict indexed by keyword.
+      "vendorIds": {
+        "Turbonomic Sales": "https://www.googleapis.com/compute/v1/projects/turbonomic-sales/zones/us-central1-c/disks/disk-translator-translate-6ml7q",
+        "turbonomic-qe-115558894891411855705": "gcp::REGION::us-central1"
+
+      },
+  """
+  vendorIds: JSON
+}
+
+type Capacity {
+  avg: Float
+  max: Float
+  min: Float
+  total: Float
+}
+
+type CloudAspect {
+  businessAccount: BusinessAccount
+  resourceGroup: ResourceGroup
+  resourceId: ID
+  type: String
+}
+
+type CompoundActionsEntry {
+  actionMode: String
+  actionState: String
+  actionType: String
+  currentEntity: CurrentEntity
+  currentLocation: CurrentLocation
+  currentValue: Float
+  details: String
+  displayName: String
+  newEntity: NewEntity
+  newLocation: NewLocation
+  newValue: Float
+  resizeAttribute: String
+  risk: Risk
+  target: Target
+  valueUnits: String
+}
+
+type ConnectedEntitiesEntry {
+  className: String
+  discoveredBy: DiscoveredBy
+  displayName: String
+  environmentType: String
+  state: String
+  tags: JSON
+  uuid: ID
+  vendorIds: JSON
+}
+
+type ContainerClusterEntity {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type ContainerPlatformContextAspect {
+  containerClusterEntity: ContainerClusterEntity
+  containerPlatformCluster: String
+  namespace: String
+  namespaceEntity: NamespaceEntity
+  serviceEntity: JSON
+  type: String
+  workloadControllerEntity: JSON
+}
+
+type CurrentEntity {
+  aspects: JSON
+  className: String
+  discoveredBy: DiscoveredBy
+  displayName: String
+  environmentType: String
+  state: String
+  tags: JSON
+  uuid: ID
+  vendorIds: JSON
+}
+
+type CurrentLocation {
+  className: String
+  discoveredBy: DiscoveredBy
+  displayName: String
+  environmentType: String
+  uuid: ID
+  vendorIds: JSON
+}
+
+type DataCenter {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type DiscoveredBy {
+  category: String
+
+  displayName: String
+  isProbeRegistered: Boolean
+  readonly: Boolean
+  type: String
+  uuid: ID
+}
+
+type ExecutionCharacteristics {
+  disruptiveness: String
+  reversibility: String
+}
+
+type FiltersEntry {
+  displayName: String
+  type: String
+  value: String
+}
+
+type NamespaceEntity {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type NewEntity {
+  aspects: JSON
+  className: String
+  discoveredBy: DiscoveredBy
+  displayName: String
+  environmentType: String
+  state: String
+  tags: JSON
+  uuid: ID
+  vendorIds: JSON
+}
+
+type NewLocation {
+  className: String
+  discoveredBy: DiscoveredBy
+  displayName: String
+  environmentType: String
+  uuid: ID
+  vendorIds: JSON
+}
+
+type Provider {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type RelatedActionsCountByType {
+  BLOCKED_BY: Int
+  BLOCKING: Int
+  CAUSED_BY: Int
+  CAUSING: Int
+}
+
+type RelatedEntity {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type ResourceGroup {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type Risk {
+  description: String
+  importance: Int
+  reasonCommodities: [String]
+  severity: String
+  subCategory: String
+}
+
+type Risk1 {
+  importance: Int
+  reasonCommodities: [String]
+}
+
+type MarketActions {
+  actionID: ID
+  actionImpactID: ID
+  actionMode: String
+  actionSchedule: ActionSchedule
+  actionState: String
+  actionType: String
+  compoundActions: [CompoundActionsEntry]
+  createTime: DateTime
+  currentEntity: CurrentEntity
+  currentLocation: CurrentLocation
+  currentValue: Float
+  details: String
+  displayName: String
+  executionCharacteristics: ExecutionCharacteristics
+  importance: Int
+  marketID: Int
+  newEntity: NewEntity
+  newLocation: NewLocation
+  newValue: Float
+  prerequisites: [String]
+  relatedActionsCountByType: RelatedActionsCountByType
+  risk: Risk
+  source: String
+  stats: [StatsEntry]
+  target: Target
+  template: Template
+  uuid: ID
+  valueUnits: String
+  virtualDisks: [VirtualDisksEntry]
+}
+
+type StatsEntry {
+  capacity: Capacity
+  filters: [FiltersEntry]
+  name: String
+  relatedEntity: RelatedEntity
+  units: String
+  value: Int
+  values: Values
+}
+
+type Target {
+  aspects: JSON
+  className: String
+  connectedEntities: [ConnectedEntitiesEntry]
+  discoveredBy: DiscoveredBy
+  displayName: String
+  environmentType: String
+  state: String
+  tags: JSON
+  uuid: ID
+  vendorIds: JSON
+}
+
+type Template {
+  className: String
+  discovered: Boolean
+  displayName: String
+  enableMatch: Boolean
+  uuid: ID
+}
+
+type Values {
+  avg: Int
+  max: Int
+  min: Int
+  total: Int
+}
+
+type VirtualDisksAspect {
+  type: String
+  virtualDisks: [VirtualDisksEntry]
+}
+
+type VirtualDisksEntry {
+  attachedVMStorageCompatibility: String
+  attachedVirtualMachine: AttachedVirtualMachine
+  attachmentState: String
+  businessAccount: BusinessAccount
+  creationTimeStamp: Float
+  dataCenter: DataCenter
+  diskRole: String
+  displayName: String
+  encryption: String
+  environmentType: String
+  hourlyBilledOps: Float
+  lastModified: Float
+  numDaysUnattached: Int
+  provider: Provider
+  redundancyType: String
+  resourceId: ID
+  snapshotId: ID
+  stats: [StatsEntry]
+  tier: String
+  uuid: ID
+}
+
+type AccessToken {
+  access_token: Secret!
+  scope: String!
+  token_type: String!
+  expires_in: Int!
+}
+type Query {
+  """
+  curl  -v 'https://sales1.demo.turbonomic.com/oauth2/token' --data 'grant_type=client_credentials&scope=role:$role;&client_id=$client_id;&client_secret=$client_secret'
+  """
+  _accessTokenTurbonomics: AccessToken!
+    @rest(
+      endpoint: "https://$hostname;/oauth2/token"
+      method: POST
+      configuration: "turbonomics"
+      contenttype: "application/x-www-form-urlencoded"
+      postbody: """
+      grant_type=client_credentials&scope=role:{{ .Get "role"}}&client_id={{ .Get "client_id"}}&client_secret={{ .Get "client_secret"}}
+      """
+      ecmascript: """
+      function transformREST(body) {
+        if (status == 200) {
+           return body
+        }
+        let resp = JSON.parse(body);
+        let err = "unknown error"
+        if ("error" in resp) {
+            err = `${resp?.error} ${resp?.error_description} ${resp?.error_uri}`;
+        }
+        throw new Error(`IAM: ${err}`);
+      }
+      """
+    )
+}
+
+enum EnvironmentTypes {
+  HYBRID
+  CLOUD
+  ONPREM
+  UNKNOWN
+}
+
+enum DetailLevel {
+  STANDARD
+  EXECUTION
+}
+
+enum OrderBy {
+  NAME
+  SEVERITY
+  RISK_CATEGORY
+  SAVINGS
+  CREATION_DATE
+  DISRUPTIVENESS
+  REVERSIBILITY
+  IDLE_TIME
+  FILE_SIZE
+  RISK
+  DATE_EXECUTED
+  EXECUTION_ERROR
+  IMPORTANCE
+}
+
+enum filterOperator {
+  EQ
+  NEQ
+}
+
+input TagValueFilterInput {
+  values: [String!]
+  operator: filterOperator
+  caseSensitive: Boolean
+}
+
+
+type Query {
+  """
+  /api/v3/markets/{market_uuid}/actions
+  default market is "Market"
+  """
+  marketActions(
+    market_uuid: String! = "Market"
+    detail_level: DetailLevel
+    cursor: String
+    limit: Int
+    order_by: OrderBy
+    ascending: Boolean
+    environment_type: EnvironmentTypes
+  ): [MarketActions]
+    @sequence(
+      steps: [
+        { query: "_accessTokenTurbonomics" }
+        {
+          query: "_marketActions"
+          arguments: [
+            # needed because marketActions doesn't inherit arguments
+            { name: "detail_level", argument: "detail_level" }
+            { name: "environment_type", argument: "environment_type" }
+            { name: "cursor", argument: "cursor" }
+            { name: "limit", argument: "limit" }
+            { name: "order_by", argument: "order_by" }
+            { name: "ascending", argument: "ascending" }
+          ]
+        }
+      ]
+    )
+
+  _marketActions(
+    market_uuid: String! = "Market"
+    detail_level: DetailLevel
+    cursor: String
+    limit: Int
+    order_by: OrderBy
+    ascending: Boolean
+    environment_type: EnvironmentTypes
+    access_token: Secret!
+  ): [MarketActions]
+    @rest(
+      endpoint: "https://$hostname;/api/v3/markets/$market_uuid;/actions"
+      configuration: "turbonomics"
+      headers: [{ name: "authorization", value: "bearer $access_token" }]
+    )
+
+  """
+  /api/v3/markets/{market_uuid}/actions POST
+  default market is "Market"
+  """
+  marketActionsFiltered(
+    market_uuid: String! = "Market"
+    cursor: Int = 0
+    limit: Int = 1000
+    order_by: OrderBy = SEVERITY
+    ascending: Boolean = true
+
+    ### PARTIAL LIST OF FILTERS
+    environment_type: EnvironmentTypes
+    relatedEntityTypes: [String!]
+    targetEntityTypes: [String!]
+    relatedCloudServiceProviderIds: [String!]
+    groupBy: [String!]
+    startTime: String
+    endTime: String
+    # snake to camel
+    detailLevel: DetailLevel
+    tagValueFilter: TagValueFilterInput
+  ): [MarketActions]
+    @sequence(
+      steps: [
+        { query: "_accessTokenTurbonomics" }
+        {
+          query: "_marketActionsFiltered"
+          arguments: [
+            # needed because marketActions doesn't inherit arguments
+
+            { name: "cursor", argument: "cursor" }
+            { name: "limit", argument: "limit" }
+            { name: "order_by", argument: "order_by" }
+
+            { name: "environment_type", argument: "environment_type" }
+
+            { name: "relatedEntityTypes", argument: "relatedEntityTypes" }
+            { name: "targetEntityTypes", argument: "targetEntityTypes" }
+            { name: "relatedCloudServiceProviderIds", argument: "relatedCloudServiceProviderIds" }
+            { name: "groupBy", argument: "groupBy" }
+            { name: "startTime", argument: "startTime" }
+            { name: "endTime", argument: "endTime" }
+            { name: "detailLevel", argument: "detailLevel" }
+            { name: "tagValueFilter" argument: "tagValueFilter" }
+          ]
+        }
+      ]
+    )
+
+  _marketActionsFiltered(
+    market_uuid: String! = "Market"
+    cursor: Int = 0
+    limit: Int = 1000
+    order_by: OrderBy = SEVERITY
+    ascending: Boolean = true
+
+    environment_type: EnvironmentTypes
+    relatedEntityTypes: [String!]
+    targetEntityTypes: [String!]
+    relatedCloudServiceProviderIds: [String!]
+    groupBy: [String!]
+    startTime: String
+    endTime: String
+    # snake to camel
+    detailLevel: DetailLevel
+    tagValueFilter: TagValueFilterInput
+
+
+    access_token: Secret!
+  ): [MarketActions]
+    @rest(
+      method: POST
+      # these query parameters end up in body for now, but turbonomics seems to ignore so leave for now (use bodyPOST to remove if need)
+      endpoint: "https://$hostname;/api/v3/markets/$market_uuid;/actions?cursor=$cursor&limit=$limit&order_by=$order_by&ascending=$ascending"
+      configuration: "turbonomics"
+      headers: [{ name: "authorization", value: "bearer $access_token" }, { name: "Content-Type", value: "application/json" }]
+    )
+
+}

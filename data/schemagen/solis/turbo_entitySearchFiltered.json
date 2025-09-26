@@ -1,0 +1,593 @@
+{
+    "Action": {
+        "description": "",
+        "fields": {
+            "actionID": {
+                "description": "ID!"
+            },
+            "actionImpactID": {
+                "description": "ID!"
+            },
+            "actionMode": {
+                "description": "ActionMode!"
+            },
+            "actionSchedule": {
+                "description": "ActionSchedule!"
+            },
+            "actionState": {
+                "description": "ActionState!"
+            },
+            "actionType": {
+                "description": "ActionType!"
+            },
+            "clearTime": {
+                "description": "DateTime!"
+            },
+            "compoundActions": {
+                "description": "[CompoundActionsEntry!]!"
+            },
+            "createTime": {
+                "description": "DateTime!"
+            },
+            "currentEntity": {
+                "description": "CurrentEntity!"
+            },
+            "currentLocation": {
+                "description": "CurrentLocation!"
+            },
+            "currentValue": {
+                "description": "Float!"
+            },
+            "details": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "entityCharacteristics": {
+                "description": "JSON!"
+            },
+            "executionCharacteristics": {
+                "description": "ExecutionCharacteristics!"
+            },
+            "externalActionName": {
+                "description": "String"
+            },
+            "externalActionUrl": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "Float!"
+            },
+            "marketID": {
+                "description": "ID"
+            },
+            "newEntity": {
+                "description": "NewEntity!"
+            },
+            "newLocation": {
+                "description": "NewLocation!"
+            },
+            "newValue": {
+                "description": "Float!"
+            },
+            "policy": {
+                "description": "JSON!"
+            },
+            "prerequisites": {
+                "description": "[String!]"
+            },
+            "prioritizedAutomationOpportunities": {
+                "description": "[String!]"
+            },
+            "relatedActionsCountByType": {
+                "description": "RelatedActionsCountByType!"
+            },
+            "relatedSettingsPolicies": {
+                "description": "JSON!"
+            },
+            "reservedInstance": {
+                "description": "JSON!"
+            },
+            "reservedInstancePlatform": {
+                "description": "String"
+            },
+            "resizeAttribute": {
+                "description": "ResizeAttribute!"
+            },
+            "risk": {
+                "description": "Risk!"
+            },
+            "source": {
+                "description": "ActionSource!"
+            },
+            "stats": {
+                "description": "[StatsEntry!]!"
+            },
+            "target": {
+                "description": "Target!"
+            },
+            "template": {
+                "description": "Template!"
+            },
+            "updateTime": {
+                "description": "DateTime!"
+            },
+            "uuid": {
+                "description": "ID!"
+            },
+            "valueUnits": {
+                "description": "String!"
+            },
+            "virtualDisks": {
+                "description": "[VirtualDisksEntry!]!"
+            }
+        }
+    },
+    "ActionMode": {
+        "description": "",
+        "fields": {}
+    },
+    "ActionSchedule": {
+        "description": "",
+        "fields": {
+            "acceptedByUserForMaintenanceWindow": {
+                "description": "Boolean!"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "mode": {
+                "description": "String"
+            },
+            "nextOccurrence": {
+                "description": "DateTime!"
+            },
+            "nextOccurrenceTimestamp": {
+                "description": "Float!"
+            },
+            "timeZoneId": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID!"
+            }
+        }
+    },
+    "ActionState": {
+        "description": "",
+        "fields": {}
+    },
+    "ActionType": {
+        "description": "",
+        "fields": {}
+    },
+    "ExecutionCharacteristics": {
+        "description": "",
+        "fields": {
+            "disruptiveness": {
+                "description": "String!"
+            },
+            "reversibility": {
+                "description": "String!"
+            }
+        }
+    },
+    "Risk": {
+        "description": "",
+        "fields": {
+            "description": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "Float!"
+            },
+            "reasonCommodities": {
+                "description": "[String!]"
+            },
+            "severity": {
+                "description": "Severity!"
+            },
+            "subCategory": {
+                "description": "String"
+            }
+        }
+    },
+    "Severity": {
+        "description": "",
+        "fields": {}
+    },
+    "ActionSource": {
+        "description": "",
+        "fields": {}
+    },
+    "CurrentEntity": {
+        "description": "",
+        "fields": {
+            "aspects": {
+                "description": "JSON"
+            },
+            "className": {
+                "description": "String!"
+            },
+            "discoveredBy": {
+                "description": "DiscoveredBy!"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "JSON"
+            },
+            "uuid": {
+                "description": "ID!"
+            },
+            "vendorIds": {
+                "description": "JSON"
+            }
+        }
+    },
+    "CurrentLocation": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String!"
+            },
+            "discoveredBy": {
+                "description": "DiscoveredBy!"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID!"
+            },
+            "vendorIds": {
+                "description": "JSON"
+            }
+        }
+    },
+    "NewEntity": {
+        "description": "",
+        "fields": {
+            "aspects": {
+                "description": "JSON"
+            },
+            "className": {
+                "description": "String!"
+            },
+            "discoveredBy": {
+                "description": "DiscoveredBy!"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "JSON"
+            },
+            "uuid": {
+                "description": "ID!"
+            },
+            "vendorIds": {
+                "description": "JSON"
+            }
+        }
+    },
+    "NewLocation": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String!"
+            },
+            "discoveredBy": {
+                "description": "DiscoveredBy!"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID!"
+            },
+            "vendorIds": {
+                "description": "JSON"
+            }
+        }
+    },
+    "StatsEntry": {
+        "description": "",
+        "fields": {
+            "capacity": {
+                "description": "Capacity!"
+            },
+            "filters": {
+                "description": "[FiltersEntry!]!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "relatedEntity": {
+                "description": "RelatedEntity!"
+            },
+            "units": {
+                "description": "String!"
+            },
+            "value": {
+                "description": "Int!"
+            },
+            "values": {
+                "description": "Values!"
+            }
+        }
+    },
+    "Capacity": {
+        "description": "",
+        "fields": {
+            "avg": {
+                "description": "Float!"
+            },
+            "max": {
+                "description": "Float!"
+            },
+            "min": {
+                "description": "Float!"
+            },
+            "total": {
+                "description": "Float!"
+            }
+        }
+    },
+    "FiltersEntry": {
+        "description": "",
+        "fields": {
+            "displayName": {
+                "description": "String!"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "value": {
+                "description": "String!"
+            }
+        }
+    },
+    "RelatedEntity": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "uuid": {
+                "description": "ID!"
+            }
+        }
+    },
+    "Values": {
+        "description": "",
+        "fields": {
+            "avg": {
+                "description": "Int!"
+            },
+            "max": {
+                "description": "Int!"
+            },
+            "min": {
+                "description": "Int!"
+            },
+            "total": {
+                "description": "Int!"
+            }
+        }
+    },
+    "Template": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String!"
+            },
+            "discovered": {
+                "description": "Boolean!"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "enableMatch": {
+                "description": "Boolean!"
+            },
+            "price": {
+                "description": "Float!"
+            },
+            "uuid": {
+                "description": "ID!"
+            }
+        }
+    },
+    "DiscoveredBy": {
+        "description": "",
+        "fields": {
+            "category": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "isProbeRegistered": {
+                "description": "Boolean!"
+            },
+            "readonly": {
+                "description": "Boolean!"
+            },
+            "subType": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "uuid": {
+                "description": "ID!"
+            }
+        }
+    },
+    "BusinessAccount": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String!"
+            },
+            "discoveredBy": {
+                "description": "DiscoveredBy!"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "staleness": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "JSON"
+            },
+            "uuid": {
+                "description": "ID!"
+            },
+            "vendorIds": {
+                "description": "JSON"
+            }
+        }
+    },
+    "Provider": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "uuid": {
+                "description": "ID!"
+            }
+        }
+    },
+    "DataCenter": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "uuid": {
+                "description": "ID!"
+            }
+        }
+    },
+    "VirtualDisksEntry": {
+        "description": "",
+        "fields": {
+            "attachedVMStorageCompatibility": {
+                "description": "String"
+            },
+            "attachedVirtualMachine": {
+                "description": "AttachedVirtualMachine!"
+            },
+            "attachmentState": {
+                "description": "String"
+            },
+            "businessAccount": {
+                "description": "BusinessAccount!"
+            },
+            "creationTimeStamp": {
+                "description": "Float!"
+            },
+            "dataCenter": {
+                "description": "DataCenter!"
+            },
+            "diskRole": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "encryption": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "hourlyBilledOps": {
+                "description": "Float"
+            },
+            "lastAttachedVm": {
+                "description": "String"
+            },
+            "lastModified": {
+                "description": "Float"
+            },
+            "numDaysUnattached": {
+                "description": "Int"
+            },
+            "provider": {
+                "description": "Provider!"
+            },
+            "redundancyType": {
+                "description": "String"
+            },
+            "resourceId": {
+                "description": "ID"
+            },
+            "snapshotId": {
+                "description": "ID"
+            },
+            "stats": {
+                "description": "[StatsEntry!]!"
+            },
+            "tier": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID!"
+            }
+        }
+    },
+    "AttachedVirtualMachine": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "uuid": {
+                "description": "ID!"
+            }
+        }
+    }
+}

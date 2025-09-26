@@ -1,0 +1,251 @@
+{
+    "GetEntities": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "priceIndex": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "unplacementDetails": {
+                "description": "String"
+            },
+            "placedOn": {
+                "description": "String"
+            },
+            "notPlacedOn": {
+                "description": "String"
+            },
+            "unplacedExplanation": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severityBreakdown": {
+                "description": "String"
+            },
+            "remoteId": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "providers": {
+                "description": "[Provider!]!"
+            },
+            "consumers": {
+                "description": "[Consumer!]!"
+            },
+            "template": {
+                "description": "Template"
+            },
+            "numRelatedVMs": {
+                "description": "String"
+            },
+            "connectedEntities": {
+                "description": "[ConnectedEntity!]!"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "String"
+            },
+            "onDemandRateBefore": {
+                "description": "String"
+            },
+            "onDemandRateAfter": {
+                "description": "String"
+            }
+        }
+    },
+    "Link": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String!"
+            },
+            "href": {
+                "description": "String!"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Provider": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Consumer": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Template": {
+        "description": "",
+        "fields": {}
+    },
+    "ConnectedEntity": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "GetEntityGroups": {
+        "description": "",
+        "fields": {}
+    },
+    "GetAvailablePlugins": {
+        "description": "",
+        "fields": {}
+    },
+    "GetAvailableMetrics": {
+        "description": "",
+        "fields": {}
+    },
+    "GetInfrastructureCatalogMetrics": {
+        "description": "",
+        "fields": {}
+    },
+    "GetAvailablePayloadKeysByPluginId": {
+        "description": "",
+        "fields": {}
+    },
+    "GetInfrastructureCatalogPlugins": {
+        "description": "",
+        "fields": {}
+    },
+    "GetInfrastructureCatalogPluginsWithCustomMetrics": {
+        "description": "",
+        "fields": {}
+    },
+    "GetInfrastructureCatalogSearchFields": {
+        "description": "",
+        "fields": {}
+    },
+    "GetTagCatalogAll": {
+        "description": "",
+        "fields": {}
+    },
+    "GetTagCatalog": {
+        "description": "",
+        "fields": {}
+    },
+    "GetRelatedHosts": {
+        "description": "",
+        "fields": {}
+    },
+    "GetInfrastructureMetrics": {
+        "description": "",
+        "fields": {}
+    },
+    "GetMonitoringState": {
+        "description": "",
+        "fields": {}
+    },
+    "GetPluginPayload": {
+        "description": "",
+        "fields": {}
+    },
+    "Getsnapshots": {
+        "description": "",
+        "fields": {}
+    },
+    "Postsnapshots": {
+        "description": "",
+        "fields": {}
+    },
+    "Getsnapshot": {
+        "description": "",
+        "fields": {}
+    },
+    "Softwareversions": {
+        "description": "",
+        "fields": {}
+    },
+    "GetTopology": {
+        "description": "",
+        "fields": {}
+    }
+}

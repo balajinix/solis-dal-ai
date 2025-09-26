@@ -1,0 +1,24 @@
+.graphql-modal {
+    .bx--modal-container {
+      .bx--modal-header {
+        padding-bottom: 1rem;
+      }
+      
+      .bx--modal-content {
+        padding: 0 1rem;
+        
+        .bx--data-table-container {
+          margin-bottom: 1rem;
+        }
+        
+        p {
+          margin-bottom: 1rem;
+        }
+        
+        .bx--tag {
+          margin-top: 0;
+          margin-bottom: 0;
+        }
+      }
+    }
+  }

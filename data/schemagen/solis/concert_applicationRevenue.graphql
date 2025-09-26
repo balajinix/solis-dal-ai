@@ -1,0 +1,18 @@
+type ConcertApplicationReleaseProperties {
+  application_id: String!
+  release_version: String
+  token: Secret
+  revenue: Float
+}
+
+type Secret {
+  value: String!
+}
+
+type Query {
+  concert_applicationRevenue(
+    application_id: String!
+    release_version: String
+    token: Secret!
+  ): ConcertApplicationReleaseProperties
+}

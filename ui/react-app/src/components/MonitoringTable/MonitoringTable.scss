@@ -1,0 +1,65 @@
+.simple-monitoring-table {
+    width: 100%;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+      table-layout: fixed;
+    }
+    
+    th, td {
+      padding: 2px 4px;
+      text-align: left;
+      border-bottom: 1px solid #e0e0e0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    
+    th {
+      font-weight: 600;
+      font-size: 11px;
+      background-color: #f4f4f4;
+    }
+    
+    tr:last-child td {
+      border-bottom: none;
+    }
+    
+    // Column widths
+    .endpoint-name {
+      width: 50%;
+      max-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    
+    .calls, .error-rate {
+      width: 25%;
+      text-align: right;
+    }
+    
+    // Zebra striping
+    tbody tr:nth-child(even) {
+      background-color: #fafafa;
+    }
+  }
+
+// Add styles for highlighted metrics
+.warning-metric {
+  color: #FF8C00 !important;
+  font-weight: bold !important;
+}
+
+.critical-metric {
+  color: #FF0000 !important;
+  font-weight: bold !important;
+}
+
+.endpoint-name-cell {
+  color: #0066CC !important;
+}

@@ -1,0 +1,15 @@
+Get Endpoints for each Instana Application (Prerequisite: Applications)
+Get Instana Applications
+Get Process Calls for each Instana Application (Prerequisite: Applications and Snapshots)
+Get SLI
+Get Services for each Instana Application (Prerequisite: Applications)
+Get snapshot details
+Get snapshot metrics for each supported plugin
+Show all active CVEs
+Show all applications and calls affected by a particular CVE
+Show all entities/containers affected by CVEs (All Detections)
+Show all entities/containers affected by a particular CVE
+Show all vulnerabilities for a specific application.
+Show all vulnerabilities for a specific entity/container
+Tell me which active vulnerabilities related to container images my applications run time may have?
+Use Instana Probe to get Instana entities and convert them into Turbo entities.

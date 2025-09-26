@@ -1,0 +1,27 @@
+{
+    "ConcertApplicationReleaseProperties": {
+        "description": "",
+        "fields": {
+            "application_id": {
+                "description": "String!"
+            },
+            "release_version": {
+                "description": "String"
+            },
+            "token": {
+                "description": "Secret"
+            },
+            "revenue": {
+                "description": "Float"
+            }
+        }
+    },
+    "Secret": {
+        "description": "",
+        "fields": {
+            "value": {
+                "description": "String!"
+            }
+        }
+    }
+}

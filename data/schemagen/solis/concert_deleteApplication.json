@@ -1,0 +1,26 @@
+{
+    "ConcertDeleteApplication": {
+        "description": "",
+        "fields": {
+            "application_id": {
+                "description": "String!"
+            },
+            "delete_all_versions": {
+                "description": "Boolean"
+            },
+            "is_cascade_delete": {
+                "description": "Boolean"
+            },
+            "remove_associations": {
+                "description": "Boolean"
+            },
+            "token": {
+                "description": "Secret"
+            }
+        }
+    },
+    "Mutation": {
+        "description": "",
+        "fields": {}
+    }
+}

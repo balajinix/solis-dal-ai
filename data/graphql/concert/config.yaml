@@ -1,0 +1,7 @@
+configurationset:
+  - configuration:
+      name: ibmConcert
+      hostname: STEPZEN_CONCERT_HOST
+      instanceId: STEPZEN_CONCERT_INSTANCE_ID
+      stepzen.tls: true
+      rootcertificateauthority: STEPZEN_CONCERT_ROOTCA_PEM

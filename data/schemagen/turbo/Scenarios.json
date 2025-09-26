@@ -1,0 +1,697 @@
+{
+    "GetScenario": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "owners": {
+                "description": "Owner"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "projectionDays": {
+                "description": "String"
+            },
+            "topologyChanges": {
+                "description": "String"
+            },
+            "loadChanges": {
+                "description": "String"
+            },
+            "configChanges": {
+                "description": "String"
+            },
+            "timebasedTopologyChanges": {
+                "description": "String"
+            }
+        }
+    },
+    "Createscenario": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "owners": {
+                "description": "Owner"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "projectionDays": {
+                "description": "String"
+            },
+            "topologyChanges": {
+                "description": "String"
+            },
+            "loadChanges": {
+                "description": "String"
+            },
+            "configChanges": {
+                "description": "String"
+            },
+            "timebasedTopologyChanges": {
+                "description": "String"
+            }
+        }
+    },
+    "GetScenarioByName": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "owners": {
+                "description": "Owner"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "projectionDays": {
+                "description": "String"
+            },
+            "topologyChanges": {
+                "description": "String"
+            },
+            "loadChanges": {
+                "description": "String"
+            },
+            "configChanges": {
+                "description": "String"
+            },
+            "timebasedTopologyChanges": {
+                "description": "String"
+            }
+        }
+    },
+    "ConfigureScenario": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "owners": {
+                "description": "Owner"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "projectionDays": {
+                "description": "String"
+            },
+            "topologyChanges": {
+                "description": "String"
+            },
+            "loadChanges": {
+                "description": "String"
+            },
+            "configChanges": {
+                "description": "String"
+            },
+            "timebasedTopologyChanges": {
+                "description": "String"
+            }
+        }
+    },
+    "Deletescenario": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "owners": {
+                "description": "Owner"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "projectionDays": {
+                "description": "String"
+            },
+            "topologyChanges": {
+                "description": "String"
+            },
+            "loadChanges": {
+                "description": "String"
+            },
+            "configChanges": {
+                "description": "String"
+            },
+            "timebasedTopologyChanges": {
+                "description": "String"
+            }
+        }
+    },
+    "ConfigureEntities": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "owners": {
+                "description": "Owner"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "projectionDays": {
+                "description": "String"
+            },
+            "topologyChanges": {
+                "description": "String"
+            },
+            "loadChanges": {
+                "description": "String"
+            },
+            "configChanges": {
+                "description": "String"
+            },
+            "timebasedTopologyChanges": {
+                "description": "String"
+            }
+        }
+    },
+    "DeleteEntities": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "owners": {
+                "description": "Owner"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "projectionDays": {
+                "description": "String"
+            },
+            "topologyChanges": {
+                "description": "String"
+            },
+            "loadChanges": {
+                "description": "String"
+            },
+            "configChanges": {
+                "description": "String"
+            },
+            "timebasedTopologyChanges": {
+                "description": "String"
+            }
+        }
+    },
+    "ConfigureGroups": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "owners": {
+                "description": "Owner"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "projectionDays": {
+                "description": "String"
+            },
+            "topologyChanges": {
+                "description": "String"
+            },
+            "loadChanges": {
+                "description": "String"
+            },
+            "configChanges": {
+                "description": "String"
+            },
+            "timebasedTopologyChanges": {
+                "description": "String"
+            }
+        }
+    },
+    "GetMarketsByScenario": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "stateProgress": {
+                "description": "String"
+            },
+            "scenario": {
+                "description": "String"
+            },
+            "saved": {
+                "description": "String"
+            },
+            "unplacedEntities": {
+                "description": "String"
+            },
+            "runDate": {
+                "description": "String"
+            },
+            "runCompleteDate": {
+                "description": "String"
+            },
+            "violations": {
+                "description": "[Violation!]!"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "planDestination": {
+                "description": "String"
+            }
+        }
+    },
+    "AddScenarioPolicy": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "owners": {
+                "description": "Owner"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "projectionDays": {
+                "description": "String"
+            },
+            "topologyChanges": {
+                "description": "String"
+            },
+            "loadChanges": {
+                "description": "String"
+            },
+            "configChanges": {
+                "description": "String"
+            },
+            "timebasedTopologyChanges": {
+                "description": "String"
+            }
+        }
+    },
+    "Deletescenariopolicy": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "owners": {
+                "description": "Owner"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "projectionDays": {
+                "description": "String"
+            },
+            "topologyChanges": {
+                "description": "String"
+            },
+            "loadChanges": {
+                "description": "String"
+            },
+            "configChanges": {
+                "description": "String"
+            },
+            "timebasedTopologyChanges": {
+                "description": "String"
+            }
+        }
+    },
+    "AddScenarioTemplate": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "owners": {
+                "description": "Owner"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "projectionDays": {
+                "description": "String"
+            },
+            "topologyChanges": {
+                "description": "String"
+            },
+            "loadChanges": {
+                "description": "String"
+            },
+            "configChanges": {
+                "description": "String"
+            },
+            "timebasedTopologyChanges": {
+                "description": "String"
+            }
+        }
+    },
+    "Link": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String!"
+            },
+            "href": {
+                "description": "String!"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Owner": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "username": {
+                "description": "String"
+            },
+            "password": {
+                "description": "String"
+            },
+            "roles": {
+                "description": "String"
+            },
+            "loginProvider": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "atdScope": {
+                "description": "String"
+            },
+            "features": {
+                "description": "String"
+            },
+            "authToken": {
+                "description": "String"
+            },
+            "showSharedUserSC": {
+                "description": "String"
+            }
+        }
+    },
+    "Scope": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "projectionDays": {
+                "description": "String"
+            },
+            "topologyChanges": {
+                "description": "String"
+            },
+            "loadChanges": {
+                "description": "String"
+            },
+            "configChanges": {
+                "description": "String"
+            },
+            "timebasedTopologyChanges": {
+                "description": "String"
+            }
+        }
+    },
+    "Violation": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "priceIndex": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "unplacementDetails": {
+                "description": "String"
+            },
+            "placedOn": {
+                "description": "String"
+            },
+            "notPlacedOn": {
+                "description": "String"
+            },
+            "unplacedExplanation": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severityBreakdown": {
+                "description": "String"
+            },
+            "remoteId": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "providers": {
+                "description": "String"
+            },
+            "consumers": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "numRelatedVMs": {
+                "description": "String"
+            },
+            "connectedEntities": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "String"
+            },
+            "onDemandRateBefore": {
+                "description": "String"
+            },
+            "onDemandRateAfter": {
+                "description": "String"
+            }
+        }
+    }
+}

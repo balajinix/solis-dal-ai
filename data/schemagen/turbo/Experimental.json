@@ -1,0 +1,27 @@
+{
+    "EntityDetails": {
+        "description": "",
+        "fields": {
+            "key": {
+                "description": "String!"
+            },
+            "value": {
+                "description": "String!"
+            },
+            "critical": {
+                "description": "String"
+            }
+        }
+    },
+    "GetEntityDetailsResponse": {
+        "description": "",
+        "fields": {
+            "uuid": {
+                "description": "String!"
+            },
+            "details": {
+                "description": "[EntityDetails!]!"
+            }
+        }
+    }
+}

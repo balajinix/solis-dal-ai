@@ -1,0 +1,499 @@
+{
+    "Getusers": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "username": {
+                "description": "String"
+            },
+            "password": {
+                "description": "String"
+            },
+            "roles": {
+                "description": "[Role]"
+            },
+            "loginProvider": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "atdScope": {
+                "description": "AtdScope"
+            },
+            "features": {
+                "description": "String"
+            },
+            "authToken": {
+                "description": "String"
+            },
+            "showSharedUserSC": {
+                "description": "String"
+            }
+        }
+    },
+    "Createuser": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "username": {
+                "description": "String"
+            },
+            "password": {
+                "description": "String"
+            },
+            "roles": {
+                "description": "[Role]"
+            },
+            "loginProvider": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "atdScope": {
+                "description": "AtdScope"
+            },
+            "features": {
+                "description": "String"
+            },
+            "authToken": {
+                "description": "String"
+            },
+            "showSharedUserSC": {
+                "description": "String"
+            }
+        }
+    },
+    "Getuser": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "username": {
+                "description": "String"
+            },
+            "password": {
+                "description": "String"
+            },
+            "roles": {
+                "description": "[Role]"
+            },
+            "loginProvider": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "atdScope": {
+                "description": "AtdScope"
+            },
+            "features": {
+                "description": "String"
+            },
+            "authToken": {
+                "description": "String"
+            },
+            "showSharedUserSC": {
+                "description": "String"
+            }
+        }
+    },
+    "Edituser": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "username": {
+                "description": "String"
+            },
+            "password": {
+                "description": "String"
+            },
+            "roles": {
+                "description": "[Role]"
+            },
+            "loginProvider": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "atdScope": {
+                "description": "AtdScope"
+            },
+            "features": {
+                "description": "String"
+            },
+            "authToken": {
+                "description": "String"
+            },
+            "showSharedUserSC": {
+                "description": "String"
+            }
+        }
+    },
+    "Deleteuser": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "username": {
+                "description": "String"
+            },
+            "password": {
+                "description": "String"
+            },
+            "roles": {
+                "description": "[Role]"
+            },
+            "loginProvider": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "atdScope": {
+                "description": "AtdScope"
+            },
+            "features": {
+                "description": "String"
+            },
+            "authToken": {
+                "description": "String"
+            },
+            "showSharedUserSC": {
+                "description": "String"
+            }
+        }
+    },
+    "Changeuserpassword": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "username": {
+                "description": "String"
+            },
+            "password": {
+                "description": "String"
+            },
+            "roles": {
+                "description": "[Role]"
+            },
+            "loginProvider": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "Scope"
+            },
+            "atdScope": {
+                "description": "AtdScope"
+            },
+            "features": {
+                "description": "String"
+            },
+            "authToken": {
+                "description": "String"
+            },
+            "showSharedUserSC": {
+                "description": "String"
+            }
+        }
+    },
+    "Getpreferencepropertiesbyuser": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Setpreferenceproperty": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Deletepreferenceproperty": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Links": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Role": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Scope": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "entitiesCount": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "groupType": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "isStatic": {
+                "description": "String"
+            },
+            "logicalOperator": {
+                "description": "String"
+            },
+            "criteriaList": {
+                "description": "String"
+            },
+            "memberUuidList": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "String"
+            },
+            "temporary": {
+                "description": "String"
+            },
+            "activeEntitiesCount": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "memberTypes": {
+                "description": "String"
+            },
+            "entityTypes": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "groupOrigin": {
+                "description": "String"
+            },
+            "targetType": {
+                "description": "String"
+            },
+            "groupClassName": {
+                "description": "String"
+            },
+            "atdScope": {
+                "description": "AtdScope"
+            }
+        }
+    },
+    "AtdScope": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    }
+}

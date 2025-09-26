@@ -1,0 +1,61 @@
+{
+    "PackageDetailsSummary": {
+        "description": "",
+        "fields": {
+            "avg_score": {
+                "description": "Float"
+            },
+            "backlevel": {
+                "description": "String!"
+            },
+            "checks": {
+                "description": "[concert_Checks!]!"
+            },
+            "cves": {
+                "description": "[concert_CveInfo!]!"
+            },
+            "default_published_at": {
+                "description": "String"
+            },
+            "default_version": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "id": {
+                "description": "String"
+            },
+            "last_updated_by": {
+                "description": "String"
+            },
+            "last_updated_on": {
+                "description": "Int"
+            },
+            "latest_published_at": {
+                "description": "String"
+            },
+            "latest_version": {
+                "description": "String"
+            },
+            "license_status": {
+                "description": "String"
+            },
+            "licenses": {
+                "description": "[concert_LicenseStatus!]!"
+            },
+            "min_score": {
+                "description": "Int"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "ossrepo": {
+                "description": "String"
+            },
+            "published_at": {
+                "description": "String"
+            }
+        }
+    }
+}

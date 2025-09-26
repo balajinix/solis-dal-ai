@@ -1,0 +1,80 @@
+{
+  "name": "react-app",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@babel/core": "^7.25.2",
+    "@babel/plugin-syntax-flow": "^7.14.5",
+    "@babel/plugin-transform-private-property-in-object": "^7.24.7",
+    "@babel/plugin-transform-react-jsx": "^7.14.9",
+    "@carbon/charts": "^1.23.6",
+    "@carbon/charts-react": "^1.23.6",
+    "@carbon/colors": "^11.30.0",
+    "@carbon/icons-react": "^11.57.0",
+    "@carbon/react": "^1.66.0",
+    "@carbon/styles": "^1.65.0",
+    "@carbon/themes": "^11.40.0",
+    "@carbon/type": "^11.37.0",
+    "@reduxjs/toolkit": "^2.2.7",
+    "@testing-library/dom": "^10.0.0",
+    "@testing-library/jest-dom": "^6.5.0",
+    "@testing-library/react": "^16.0.1",
+    "@testing-library/user-event": "^14.5.2",
+    "@types/jest": "^29.5.13",
+    "@types/node": "^22.5.5",
+    "@types/react": "^18.3.6",
+    "@types/react-dom": "^18.3.0",
+    "axios": "^1.7.7",
+    "d3": "^7.9.0",
+    "dotenv": "^16.0.3",
+    "localforage": "^1.10.0",
+    "papaparse": "^5.5.2",
+    "plugin-syntax-flow": "^0.0.1-security",
+    "plugin-transform-react-jsx": "^0.0.1-security",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^10.1.0",
+    "react-redux": "^9.1.2",
+    "react-router-dom": "^6.26.2",
+    "react-scripts": "^5.0.1",
+    "react-syntax-highlighter": "^15.6.1",
+    "redux": "^5.0.1",
+    "redux-persist": "^6.0.0",
+    "sass": "^1.78.0",
+    "serve": "^14.2.4",
+    "typescript": "^5.6.2"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "sass-loader": "^16.0.1"
+  },
+  "sassConfig": {
+    "includePaths": [
+      "node_modules"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+    "AddEnforcementPauseResult": {
+        "description": "",
+        "fields": {
+            "error": {
+                "description": "String"
+            },
+            "entityUUID": {
+                "description": "String"
+            }
+        }
+    },
+    "DeleteEnforcementPauseResult": {
+        "description": "",
+        "fields": {
+            "error": {
+                "description": "String"
+            },
+            "entityUUID": {
+                "description": "String"
+            }
+        }
+    }
+}

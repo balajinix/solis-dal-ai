@@ -1,0 +1,1594 @@
+{
+  "items": [
+    {
+      "snapshotId": "yPeC9EgkrIpwoUc0MlKGOU7kfEA",
+      "label": "00-50-56-81-4d-b0",
+      "plugin": "host",
+      "time": 1742323140000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.377333333333333
+          ],
+          [
+            1741338840000,
+            0.400166666666667
+          ],
+          [
+            1741338960000,
+            0.393416666666667
+          ],
+          [
+            1741339080000,
+            0.400416666666667
+          ],
+          [
+            1741339200000,
+            0.41525
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.13881413399185
+          ],
+          [
+            1741338840000,
+            0.138916468385159
+          ],
+          [
+            1741338960000,
+            0.138893837052539
+          ],
+          [
+            1741339080000,
+            0.138946317606834
+          ],
+          [
+            1741339200000,
+            0.138930578612842
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "00-50-56-81-4d-b0",
+        "id.host": "yPeC9EgkrIpwoUc0MlKGOU7kfEA"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "CBE9xfk9Y4Mc96tIgvrlKZ3OZlA",
+      "label": "00-50-56-81-8d-a3",
+      "plugin": "host",
+      "time": 1742323140000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.521166666666667
+          ],
+          [
+            1741338840000,
+            0.514666666666667
+          ],
+          [
+            1741338960000,
+            0.53475
+          ],
+          [
+            1741339080000,
+            0.518833333333333
+          ],
+          [
+            1741339200000,
+            0.5415
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.269843467849958
+          ],
+          [
+            1741338840000,
+            0.270151212392384
+          ],
+          [
+            1741338960000,
+            0.269741124329067
+          ],
+          [
+            1741339080000,
+            0.271443256114395
+          ],
+          [
+            1741339200000,
+            0.270355506948139
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "00-50-56-81-8d-a3",
+        "id.host": "CBE9xfk9Y4Mc96tIgvrlKZ3OZlA"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "VQOr9kI2WW85RJkBp7k98v1tEi0",
+      "label": "inl-dnet-12.179",
+      "plugin": "host",
+      "time": 1742323140000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.0225833333333334
+          ],
+          [
+            1741338840000,
+            0.0206666666666667
+          ],
+          [
+            1741338960000,
+            0.0274166666666667
+          ],
+          [
+            1741339080000,
+            0.023
+          ],
+          [
+            1741339200000,
+            0.023
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.284809279432038
+          ],
+          [
+            1741338840000,
+            0.285435571425733
+          ],
+          [
+            1741338960000,
+            0.285431591172411
+          ],
+          [
+            1741339080000,
+            0.287388131196544
+          ],
+          [
+            1741339200000,
+            0.28774700678018
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "inl-dnet-12.179",
+        "id.host": "VQOr9kI2WW85RJkBp7k98v1tEi0"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "NgxgqKfmRx1VF-0pY0XiUcAlqkI",
+      "label": "inl-mysql8.turbo.rtp.raleigh.ibm.com",
+      "plugin": "host",
+      "time": 1741939200000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.0986666666666667
+          ],
+          [
+            1741338840000,
+            0.09775
+          ],
+          [
+            1741338960000,
+            0.0998333333333333
+          ],
+          [
+            1741339080000,
+            0.0815833333333333
+          ],
+          [
+            1741339200000,
+            0.111166666666667
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.947549319501707
+          ],
+          [
+            1741338840000,
+            0.943841290951811
+          ],
+          [
+            1741338960000,
+            0.945124617635324
+          ],
+          [
+            1741339080000,
+            0.949985592055681
+          ],
+          [
+            1741339200000,
+            0.949262002925921
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "inl-mysql8.turbo.rtp.raleigh.ibm.com",
+        "id.host": "NgxgqKfmRx1VF-0pY0XiUcAlqkI"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 5.0,
+        "openIssues": [
+          {
+            "id": "DAN34uS0Q8eM_2a-iO1EzQ",
+            "start": 1741110430000,
+            "end": 1743474616000,
+            "type": "issue",
+            "state": "open",
+            "problem": {
+              "id": "pi9ukeGbRR2qMKD3PGijQA",
+              "severity": 5,
+              "problemText": "System memory exhausted",
+              "fixSuggestion": "The free memory on your system is getting low, which will soon lead either to the system beginning to swap memory to disk or processes being killed."
+            },
+            "metadata": {
+              "entityLabel": "Unknown",
+              "incidentNeeded": false,
+              "eventConfigurationType": "Built-In Event",
+              "tags": "None",
+              "eventSpecificationId": "mMASi5l6zzayA12ngpFAk4kVNPs",
+              "entityName": "Host",
+              "metricAccessId": "NgxgqKfmRx1VF-0pY0XiUcAlqkI",
+              "windowWarmupTime": 180000,
+              "metrics": [
+                {
+                  "metricName": "memory.compUsed",
+                  "snapshotId": "NgxgqKfmRx1VF-0pY0XiUcAlqkI",
+                  "entityId": {
+                    "steadyId": "h",
+                    "pluginId": "com.instana.forge.infrastructure.os.host.Host",
+                    "host": "00:50:56:ff:fe:95:cc:10"
+                  }
+                },
+                {
+                  "metricName": "memory.free",
+                  "snapshotId": "NgxgqKfmRx1VF-0pY0XiUcAlqkI",
+                  "entityId": {
+                    "steadyId": "h",
+                    "pluginId": "com.instana.forge.infrastructure.os.host.Host",
+                    "host": "00:50:56:ff:fe:95:cc:10"
+                  }
+                },
+                {
+                  "metricName": "memory.used",
+                  "snapshotId": "NgxgqKfmRx1VF-0pY0XiUcAlqkI",
+                  "entityId": {
+                    "steadyId": "h",
+                    "pluginId": "com.instana.forge.infrastructure.os.host.Host",
+                    "host": "00:50:56:ff:fe:95:cc:10"
+                  }
+                }
+              ],
+              "relatedEntities": [
+                "Unknown"
+              ],
+              "notifyLegacyAlertChannels": [],
+              "deployedMaintenanceWindowIds": [],
+              "matchedAlertConfigIds": []
+            },
+            "entityId": "NgxgqKfmRx1VF-0pY0XiUcAlqkI",
+            "endpointServiceId": null,
+            "entityType": "Entity10",
+            "plugin": "host",
+            "metricAccessId": "NgxgqKfmRx1VF-0pY0XiUcAlqkI",
+            "rca": null
+          }
+        ]
+      }
+    },
+    {
+      "snapshotId": "RYuspvJ4YCIj2DxNmrXiDR920zc",
+      "label": "inl-ora11.turbo.rtp.raleigh.ibm.com",
+      "plugin": "host",
+      "time": 1742535900000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.0495833333333334
+          ],
+          [
+            1741338840000,
+            0.05075
+          ],
+          [
+            1741338960000,
+            0.0510833333333334
+          ],
+          [
+            1741339080000,
+            0.0505
+          ],
+          [
+            1741339200000,
+            0.0578333333333334
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.606940187788874
+          ],
+          [
+            1741338840000,
+            0.609224925024342
+          ],
+          [
+            1741338960000,
+            0.606840933170368
+          ],
+          [
+            1741339080000,
+            0.606799223519144
+          ],
+          [
+            1741339200000,
+            0.608029501479449
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "inl-ora11.turbo.rtp.raleigh.ibm.com",
+        "id.host": "RYuspvJ4YCIj2DxNmrXiDR920zc"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "Bk39wJ52miiP-tKdzBrX_YfGC2o",
+      "label": "inl-wlog12.turbo.rtp.raleigh.ibm.com",
+      "plugin": "host",
+      "time": 1742535900000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.0351666666666667
+          ],
+          [
+            1741338840000,
+            0.0373333333333333
+          ],
+          [
+            1741338960000,
+            0.0334166666666667
+          ],
+          [
+            1741339080000,
+            0.0304166666666667
+          ],
+          [
+            1741339200000,
+            0.0345
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.876448291887175
+          ],
+          [
+            1741338840000,
+            0.883290808342343
+          ],
+          [
+            1741338960000,
+            0.88737064673078
+          ],
+          [
+            1741339080000,
+            0.883854006620004
+          ],
+          [
+            1741339200000,
+            0.889222884538781
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "inl-wlog12.turbo.rtp.raleigh.ibm.com",
+        "id.host": "Bk39wJ52miiP-tKdzBrX_YfGC2o"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 10.0,
+        "openIssues": [
+          {
+            "id": "wrDj-arsTt27tJDZa-XJXQ",
+            "start": 1741110635000,
+            "end": 1742011835000,
+            "type": "issue",
+            "state": "closed",
+            "problem": {
+              "id": "Xj6fRBjkTHe8kMzAaDl30w",
+              "severity": 10,
+              "problemText": "Device '/dev/mapper/cs-root' has less than 130 MB capacity left and free space is further decreasing.",
+              "fixSuggestion": "Clean up space on '/dev/mapper/cs-root' or kill processes that fill up the disk."
+            },
+            "metadata": {
+              "entityLabel": "inl-wlog12.turbo.rtp.raleigh.ibm.com",
+              "fqdn": "inl-wlog12.turbo.rtp.raleigh.ibm.com",
+              "triggeredIncident": "U_oo4TXJRBW7G7GFft0xSQ",
+              "incidentNeeded": true,
+              "eventConfigurationType": "Built-In Event",
+              "triggering": "true",
+              "tags": "",
+              "eventSpecificationId": "AB6dXpNBoCc5R_CZm_YeYVFp2p4",
+              "triggeringTime": 1741110625000,
+              "entityName": "Host",
+              "metricAccessId": "Bk39wJ52miiP-tKdzBrX_YfGC2o",
+              "windowWarmupTime": 190000,
+              "metrics": [
+                {
+                  "metricName": "fs./dev/mapper/cs-root.free",
+                  "snapshotId": "Bk39wJ52miiP-tKdzBrX_YfGC2o",
+                  "entityId": {
+                    "steadyId": "h",
+                    "pluginId": "com.instana.forge.infrastructure.os.host.Host",
+                    "host": "00:50:56:ff:fe:95:ad:2c"
+                  }
+                }
+              ],
+              "relatedEntities": [
+                "inl-wlog12.turbo.rtp.raleigh.ibm.com"
+              ],
+              "notifyLegacyAlertChannels": [],
+              "deployedMaintenanceWindowIds": [],
+              "matchedAlertConfigIds": []
+            },
+            "entityId": "Bk39wJ52miiP-tKdzBrX_YfGC2o",
+            "endpointServiceId": null,
+            "entityType": "Entity10",
+            "plugin": "host",
+            "metricAccessId": "Bk39wJ52miiP-tKdzBrX_YfGC2o",
+            "rca": null
+          },
+          {
+            "id": "qh5EXc2kQ5WPYKETeZj8gA",
+            "start": 1741110625000,
+            "end": 1741597325000,
+            "type": "issue",
+            "state": "closed",
+            "problem": {
+              "id": "s0U-Soj5Qvyqe3PjnoMtmg",
+              "severity": 5,
+              "problemText": "Inode usage is greater than 90%",
+              "fixSuggestion": "Your file system is running out of available inodes. Please check available inodes on your file system."
+            },
+            "metadata": {
+              "entityLabel": "inl-wlog12.turbo.rtp.raleigh.ibm.com",
+              "fqdn": "inl-wlog12.turbo.rtp.raleigh.ibm.com",
+              "incidentNeeded": false,
+              "eventConfigurationType": "Built-In Event",
+              "tags": "",
+              "eventSpecificationId": "LJGaAvWvcdhP4fy-Hi6d3a_AUZE",
+              "entityName": "Host",
+              "metricAccessId": "Bk39wJ52miiP-tKdzBrX_YfGC2o",
+              "windowWarmupTime": 180000,
+              "metrics": [
+                {
+                  "metricName": "fs./dev/mapper/cs-root.inodeUsage",
+                  "snapshotId": "Bk39wJ52miiP-tKdzBrX_YfGC2o",
+                  "entityId": {
+                    "steadyId": "h",
+                    "pluginId": "com.instana.forge.infrastructure.os.host.Host",
+                    "host": "00:50:56:ff:fe:95:ad:2c"
+                  }
+                }
+              ],
+              "relatedEntities": [
+                "inl-wlog12.turbo.rtp.raleigh.ibm.com"
+              ],
+              "notifyLegacyAlertChannels": [],
+              "deployedMaintenanceWindowIds": [],
+              "matchedAlertConfigIds": []
+            },
+            "entityId": "Bk39wJ52miiP-tKdzBrX_YfGC2o",
+            "endpointServiceId": null,
+            "entityType": "Entity10",
+            "plugin": "host",
+            "metricAccessId": "Bk39wJ52miiP-tKdzBrX_YfGC2o",
+            "rca": null
+          }
+        ]
+      }
+    },
+    {
+      "snapshotId": "AIViFMmetS_lb6Uh0_7yEdJF2jI",
+      "label": "ip-10-0-128-224.us-west-1.compute.internal",
+      "plugin": "host",
+      "time": 1742322300000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.610833333333333
+          ],
+          [
+            1741338840000,
+            0.604916666666667
+          ],
+          [
+            1741338960000,
+            0.607
+          ],
+          [
+            1741339080000,
+            0.620166666666667
+          ],
+          [
+            1741339200000,
+            0.6275
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.286623463175755
+          ],
+          [
+            1741338840000,
+            0.284236022162605
+          ],
+          [
+            1741338960000,
+            0.291066022418061
+          ],
+          [
+            1741339080000,
+            0.292917437299468
+          ],
+          [
+            1741339200000,
+            0.293785246387397
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "ip-10-0-128-224.us-west-1.compute.internal",
+        "id.host": "AIViFMmetS_lb6Uh0_7yEdJF2jI"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "yANF-qQ6J6bs_WV7ZlS5WSiQ2cg",
+      "label": "ip-10-0-136-224.us-west-1.compute.internal",
+      "plugin": "host",
+      "time": 1742463540000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.606416666666667
+          ],
+          [
+            1741338840000,
+            0.608
+          ],
+          [
+            1741338960000,
+            0.607416666666667
+          ],
+          [
+            1741339080000,
+            0.61425
+          ],
+          [
+            1741339200000,
+            0.612666666666667
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.511124103137647
+          ],
+          [
+            1741338840000,
+            0.519696842303221
+          ],
+          [
+            1741338960000,
+            0.514782467994714
+          ],
+          [
+            1741339080000,
+            0.511427098520468
+          ],
+          [
+            1741339200000,
+            0.524302462503817
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "ip-10-0-136-224.us-west-1.compute.internal",
+        "id.host": "yANF-qQ6J6bs_WV7ZlS5WSiQ2cg"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "mgPdR2zMYK4WtJknmMmo9iM8XXo",
+      "label": "ip-10-0-136-37.us-west-1.compute.internal",
+      "plugin": "host",
+      "time": 1741342200000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.853916666666667
+          ],
+          [
+            1741338840000,
+            0.898083333333333
+          ],
+          [
+            1741338960000,
+            0.919333333333333
+          ],
+          [
+            1741339080000,
+            0.899333333333333
+          ],
+          [
+            1741339200000,
+            0.792
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.553818748163144
+          ],
+          [
+            1741338840000,
+            0.572883606109425
+          ],
+          [
+            1741338960000,
+            0.568199443556756
+          ],
+          [
+            1741339080000,
+            0.560400929923299
+          ],
+          [
+            1741339200000,
+            0.545731736464188
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "ip-10-0-136-37.us-west-1.compute.internal",
+        "id.host": "mgPdR2zMYK4WtJknmMmo9iM8XXo"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 5.0,
+        "openIssues": [
+          {
+            "id": "UPtvgq4LQKmODPIE7w2o0Q",
+            "start": 1741338640000,
+            "end": 1741339451000,
+            "type": "issue",
+            "state": "closed",
+            "problem": {
+              "id": "sMJRya8SSLGmU0PiY9vASA",
+              "severity": 5,
+              "problemText": "System load too high",
+              "fixSuggestion": "Machine is more than 50% of its time at a load higher than 8"
+            },
+            "metadata": {
+              "entityLabel": "ip-10-0-136-37.us-west-1.compute.internal",
+              "fqdn": "ip-10-0-136-37.us-west-1.compute.internal",
+              "incidentNeeded": false,
+              "eventConfigurationType": "Built-In Event",
+              "tags": "",
+              "eventSpecificationId": "xVYe3fW8kxjF3SbHfHdDxuycoB8",
+              "zone": "us-west-1a",
+              "triggeringTime": 1741338520000,
+              "entityName": "Host",
+              "metricAccessId": "mgPdR2zMYK4WtJknmMmo9iM8XXo",
+              "windowWarmupTime": 300000,
+              "metrics": [
+                {
+                  "metricName": "load.1min",
+                  "snapshotId": "mgPdR2zMYK4WtJknmMmo9iM8XXo",
+                  "entityId": {
+                    "steadyId": "h",
+                    "pluginId": "com.instana.forge.infrastructure.os.host.Host",
+                    "host": "EC2-i-00d7d7851df38b07f"
+                  }
+                }
+              ],
+              "relatedEntities": [
+                "us-west-1a",
+                "i-00d7d7851df38b07f in us-west-1a",
+                "ip-10-0-136-37.us-west-1.compute.internal"
+              ],
+              "notifyLegacyAlertChannels": [],
+              "deployedMaintenanceWindowIds": [],
+              "matchedAlertConfigIds": []
+            },
+            "entityId": "mgPdR2zMYK4WtJknmMmo9iM8XXo",
+            "endpointServiceId": null,
+            "entityType": "Entity10",
+            "plugin": "host",
+            "metricAccessId": "mgPdR2zMYK4WtJknmMmo9iM8XXo",
+            "rca": null
+          }
+        ]
+      }
+    },
+    {
+      "snapshotId": "vjAvj7rNZgXErKW_DOa0s9uQg2E",
+      "label": "ip-10-0-141-65.us-west-2.compute.internal",
+      "plugin": "host",
+      "time": 1742110500000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.360583333333333
+          ],
+          [
+            1741338840000,
+            0.388083333333333
+          ],
+          [
+            1741338960000,
+            0.34775
+          ],
+          [
+            1741339080000,
+            0.369916666666667
+          ],
+          [
+            1741339200000,
+            0.347833333333333
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.441994342410173
+          ],
+          [
+            1741338840000,
+            0.396464775509725
+          ],
+          [
+            1741338960000,
+            0.396823183751942
+          ],
+          [
+            1741339080000,
+            0.39267761788097
+          ],
+          [
+            1741339200000,
+            0.429531987461161
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "ip-10-0-141-65.us-west-2.compute.internal",
+        "id.host": "vjAvj7rNZgXErKW_DOa0s9uQg2E"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "N-VBh_5hbM2U3soI_mdv8sjTOhk",
+      "label": "ip-10-0-142-134.us-west-1.compute.internal",
+      "plugin": "host",
+      "time": 1741707060000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.623166666666667
+          ],
+          [
+            1741338840000,
+            0.609416666666667
+          ],
+          [
+            1741338960000,
+            0.610666666666667
+          ],
+          [
+            1741339080000,
+            0.611416666666667
+          ],
+          [
+            1741339200000,
+            0.618916666666667
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.30981514984288
+          ],
+          [
+            1741338840000,
+            0.308687177763795
+          ],
+          [
+            1741338960000,
+            0.311326227527652
+          ],
+          [
+            1741339080000,
+            0.31045358387002
+          ],
+          [
+            1741339200000,
+            0.308190390751114
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "ip-10-0-142-134.us-west-1.compute.internal",
+        "id.host": "N-VBh_5hbM2U3soI_mdv8sjTOhk"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "z16FBxv5TPcUMCJ_jQ0FfPhoiRk",
+      "label": "ip-10-0-157-81.us-west-2.compute.internal",
+      "plugin": "host",
+      "time": 1742033400000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.170666666666667
+          ],
+          [
+            1741338840000,
+            0.1755
+          ],
+          [
+            1741338960000,
+            0.16925
+          ],
+          [
+            1741339080000,
+            0.176
+          ],
+          [
+            1741339200000,
+            0.170416666666667
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.299959001542628
+          ],
+          [
+            1741338840000,
+            0.292935254269169
+          ],
+          [
+            1741338960000,
+            0.284972561691547
+          ],
+          [
+            1741339080000,
+            0.297118220004992
+          ],
+          [
+            1741339200000,
+            0.306781700393937
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "ip-10-0-157-81.us-west-2.compute.internal",
+        "id.host": "z16FBxv5TPcUMCJ_jQ0FfPhoiRk"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "Uno87bf0PReTasBNr0rmV0Qcppc",
+      "label": "ip-10-0-171-66.us-west-2.compute.internal",
+      "plugin": "host",
+      "time": 1742323140000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.206416666666667
+          ],
+          [
+            1741338840000,
+            0.214833333333333
+          ],
+          [
+            1741338960000,
+            0.203916666666667
+          ],
+          [
+            1741339080000,
+            0.217083333333333
+          ],
+          [
+            1741339200000,
+            0.210583333333333
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.296299490381139
+          ],
+          [
+            1741338840000,
+            0.294143111137139
+          ],
+          [
+            1741338960000,
+            0.294271789272795
+          ],
+          [
+            1741339080000,
+            0.298562285182857
+          ],
+          [
+            1741339200000,
+            0.317475660524346
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "ip-10-0-171-66.us-west-2.compute.internal",
+        "id.host": "Uno87bf0PReTasBNr0rmV0Qcppc"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "o5oG5XekCEbgwjTaRqLb19EBj6c",
+      "label": "ip-10-0-176-155.us-west-2.compute.internal",
+      "plugin": "host",
+      "time": 1742010780000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.32725
+          ],
+          [
+            1741338840000,
+            0.339833333333333
+          ],
+          [
+            1741338960000,
+            0.33125
+          ],
+          [
+            1741339080000,
+            0.336416666666667
+          ],
+          [
+            1741339200000,
+            0.32575
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.116623697137076
+          ],
+          [
+            1741338840000,
+            0.110615249743169
+          ],
+          [
+            1741338960000,
+            0.113360146667419
+          ],
+          [
+            1741339080000,
+            0.113914541782404
+          ],
+          [
+            1741339200000,
+            0.113934548902499
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "ip-10-0-176-155.us-west-2.compute.internal",
+        "id.host": "o5oG5XekCEbgwjTaRqLb19EBj6c"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "-NRjxlzOFPfOrBg8rmlRmyb1eoE",
+      "label": "ip-10-0-195-111.us-west-2.compute.internal",
+      "plugin": "host",
+      "time": 1742120280000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.541666666666667
+          ],
+          [
+            1741338840000,
+            0.55675
+          ],
+          [
+            1741338960000,
+            0.528
+          ],
+          [
+            1741339080000,
+            0.568416666666667
+          ],
+          [
+            1741339200000,
+            0.64575
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.124654592052485
+          ],
+          [
+            1741338840000,
+            0.125951788244032
+          ],
+          [
+            1741338960000,
+            0.125116653927381
+          ],
+          [
+            1741339080000,
+            0.129967323629392
+          ],
+          [
+            1741339200000,
+            0.210447101904472
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "ip-10-0-195-111.us-west-2.compute.internal",
+        "id.host": "-NRjxlzOFPfOrBg8rmlRmyb1eoE"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "X90gs3QpwolvUcEBCr3gozYSKPw",
+      "label": "ip-10-0-229-14.us-west-2.compute.internal",
+      "plugin": "host",
+      "time": 1742323140000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.296916666666667
+          ],
+          [
+            1741338840000,
+            0.302583333333333
+          ],
+          [
+            1741338960000,
+            0.282333333333333
+          ],
+          [
+            1741339080000,
+            0.305083333333333
+          ],
+          [
+            1741339200000,
+            0.305583333333333
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.531633497021202
+          ],
+          [
+            1741338840000,
+            0.501234842594373
+          ],
+          [
+            1741338960000,
+            0.496350293012039
+          ],
+          [
+            1741339080000,
+            0.499212765672618
+          ],
+          [
+            1741339200000,
+            0.536535249693058
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "ip-10-0-229-14.us-west-2.compute.internal",
+        "id.host": "X90gs3QpwolvUcEBCr3gozYSKPw"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "zAw5biEK6GimiokC6P7XF16vXgg",
+      "label": "ip-10-0-246-200.us-west-2.compute.internal",
+      "plugin": "host",
+      "time": 1742010660000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.124083333333333
+          ],
+          [
+            1741338840000,
+            0.112916666666667
+          ],
+          [
+            1741338960000,
+            0.0989166666666667
+          ],
+          [
+            1741339080000,
+            0.112416666666667
+          ],
+          [
+            1741339200000,
+            0.110833333333333
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.213754416292953
+          ],
+          [
+            1741338840000,
+            0.203002019685206
+          ],
+          [
+            1741338960000,
+            0.202057212405891
+          ],
+          [
+            1741339080000,
+            0.210839857728079
+          ],
+          [
+            1741339200000,
+            0.228610527151904
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "ip-10-0-246-200.us-west-2.compute.internal",
+        "id.host": "zAw5biEK6GimiokC6P7XF16vXgg"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "VwsY612jJeb1RWmHIxjYEdpHrow",
+      "label": "ocp4alll301.pok.stglabs.ibm.com",
+      "plugin": "host",
+      "time": 1742323140000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.0116666666666667
+          ],
+          [
+            1741338840000,
+            0.011
+          ],
+          [
+            1741338960000,
+            0.01125
+          ],
+          [
+            1741339080000,
+            0.0115833333333333
+          ],
+          [
+            1741339200000,
+            0.0110833333333333
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.101829821070504
+          ],
+          [
+            1741338840000,
+            0.101825371521349
+          ],
+          [
+            1741338960000,
+            0.101825403532494
+          ],
+          [
+            1741339080000,
+            0.101811670751289
+          ],
+          [
+            1741339200000,
+            0.101826459900279
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "ocp4alll301.pok.stglabs.ibm.com",
+        "id.host": "VwsY612jJeb1RWmHIxjYEdpHrow"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "CRu5oxYMfyFTB_e6msgTtGd6Eps",
+      "label": "turbo-instana-linux",
+      "plugin": "host",
+      "time": 1742323140000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.0130833333333333
+          ],
+          [
+            1741338840000,
+            0.0130833333333333
+          ],
+          [
+            1741338960000,
+            0.01325
+          ],
+          [
+            1741339080000,
+            0.0128333333333333
+          ],
+          [
+            1741339200000,
+            0.0135
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.172337024858575
+          ],
+          [
+            1741338840000,
+            0.172326333136145
+          ],
+          [
+            1741338960000,
+            0.172429280978465
+          ],
+          [
+            1741339080000,
+            0.172497752817621
+          ],
+          [
+            1741339200000,
+            0.172643819672257
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "turbo-instana-linux",
+        "id.host": "CRu5oxYMfyFTB_e6msgTtGd6Eps"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "ARc7OGuw36z2H6PoDHdwVSAszRE",
+      "label": "worker0.pt-vs-ocp.turbo.rtp.raleigh.ibm.com",
+      "plugin": "host",
+      "time": 1741771560000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.2965
+          ],
+          [
+            1741338840000,
+            0.298916666666667
+          ],
+          [
+            1741338960000,
+            0.285083333333333
+          ],
+          [
+            1741339080000,
+            0.287583333333333
+          ],
+          [
+            1741339200000,
+            0.2855
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.697329666517575
+          ],
+          [
+            1741338840000,
+            0.696875573354428
+          ],
+          [
+            1741338960000,
+            0.691083850024322
+          ],
+          [
+            1741339080000,
+            0.695057737227473
+          ],
+          [
+            1741339200000,
+            0.693824628207148
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "worker0.pt-vs-ocp.turbo.rtp.raleigh.ibm.com",
+        "id.host": "ARc7OGuw36z2H6PoDHdwVSAszRE"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    },
+    {
+      "snapshotId": "R_XfNxqPLhZPyLevmcH26ohQynM",
+      "label": "worker1.pt-vs-ocp.turbo.rtp.raleigh.ibm.com",
+      "plugin": "host",
+      "time": 1742323140000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.485416666666667
+          ],
+          [
+            1741338840000,
+            0.514583333333333
+          ],
+          [
+            1741338960000,
+            0.558583333333333
+          ],
+          [
+            1741339080000,
+            0.528583333333333
+          ],
+          [
+            1741339200000,
+            0.528916666666667
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.280457024289719
+          ],
+          [
+            1741338840000,
+            0.280608442068236
+          ],
+          [
+            1741338960000,
+            0.279152205458037
+          ],
+          [
+            1741339080000,
+            0.287744713870485
+          ],
+          [
+            1741339200000,
+            0.278142874956424
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "worker1.pt-vs-ocp.turbo.rtp.raleigh.ibm.com",
+        "id.host": "R_XfNxqPLhZPyLevmcH26ohQynM"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 5.0,
+        "openIssues": [
+          {
+            "id": "EuMkNF_dRkWGIDUQzZ1a8A",
+            "start": 1741339118000,
+            "end": 1741339366000,
+            "type": "issue",
+            "state": "closed",
+            "problem": {
+              "id": "GvGwUE_jR7eIuxSjCZjaLw",
+              "severity": 5,
+              "problemText": "System load too high",
+              "fixSuggestion": "Machine is more than 50% of its time at a load higher than 8"
+            },
+            "metadata": {
+              "entityLabel": "worker1.pt-vs-ocp.turbo.rtp.raleigh.ibm.com",
+              "fqdn": "worker1.pt-vs-ocp.turbo.rtp.raleigh.ibm.com",
+              "incidentNeeded": false,
+              "eventConfigurationType": "Built-In Event",
+              "tags": "",
+              "eventSpecificationId": "xVYe3fW8kxjF3SbHfHdDxuycoB8",
+              "triggeringTime": 1741338998000,
+              "entityName": "Host",
+              "metricAccessId": "R_XfNxqPLhZPyLevmcH26ohQynM",
+              "windowWarmupTime": 300000,
+              "metrics": [
+                {
+                  "metricName": "load.1min",
+                  "snapshotId": "R_XfNxqPLhZPyLevmcH26ohQynM",
+                  "entityId": {
+                    "steadyId": "h",
+                    "pluginId": "com.instana.forge.infrastructure.os.host.Host",
+                    "host": "36:29:73:ff:fe:50:37:8e"
+                  }
+                }
+              ],
+              "relatedEntities": [
+                "worker1.pt-vs-ocp.turbo.rtp.raleigh.ibm.com"
+              ],
+              "notifyLegacyAlertChannels": [],
+              "deployedMaintenanceWindowIds": [],
+              "matchedAlertConfigIds": []
+            },
+            "entityId": "R_XfNxqPLhZPyLevmcH26ohQynM",
+            "endpointServiceId": null,
+            "entityType": "Entity10",
+            "plugin": "host",
+            "metricAccessId": "R_XfNxqPLhZPyLevmcH26ohQynM",
+            "rca": null
+          }
+        ]
+      }
+    },
+    {
+      "snapshotId": "SOgMlxQIW4O5vBdWjtiqQ1nVzK0",
+      "label": "worker2.pt-vs-ocp.turbo.rtp.raleigh.ibm.com",
+      "plugin": "host",
+      "time": 1742323140000,
+      "metrics": {
+        "cpu.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.327916666666667
+          ],
+          [
+            1741338840000,
+            0.315083333333333
+          ],
+          [
+            1741338960000,
+            0.309583333333333
+          ],
+          [
+            1741339080000,
+            0.307416666666667
+          ],
+          [
+            1741339200000,
+            0.314916666666667
+          ]
+        ],
+        "memory.used.MEAN.120000": [
+          [
+            1741338720000,
+            0.106491959351121
+          ],
+          [
+            1741338840000,
+            0.106427497297636
+          ],
+          [
+            1741338960000,
+            0.105757618663074
+          ],
+          [
+            1741339080000,
+            0.106642231201979
+          ],
+          [
+            1741339200000,
+            0.104930716323642
+          ]
+        ]
+      },
+      "tags": {
+        "label.host": "worker2.pt-vs-ocp.turbo.rtp.raleigh.ibm.com",
+        "id.host": "SOgMlxQIW4O5vBdWjtiqQ1nVzK0"
+      },
+      "entityHealthInfo": {
+        "maxSeverity": 0.0,
+        "openIssues": []
+      }
+    }
+  ],
+  "canLoadMore": false,
+  "totalHits": 22,
+  "totalRepresentedItemCount": 22,
+  "totalRetainedItemCount": 22,
+  "next": null,
+  "adjustedTimeframe": null
+}

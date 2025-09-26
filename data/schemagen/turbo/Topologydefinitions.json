@@ -1,0 +1,164 @@
+{
+    "GetAllTopologyDefinitionsResponse": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "customEntityUuidList": {
+                "description": "String"
+            },
+            "discoveryState": {
+                "description": "String"
+            },
+            "contextBased": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "entityDefinitionData": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateTopologyDefinitionInput": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "customEntityUuidList": {
+                "description": "String"
+            },
+            "discoveryState": {
+                "description": "String"
+            },
+            "contextBased": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "entityDefinitionData": {
+                "description": "String"
+            }
+        }
+    },
+    "GetTopologyDefinitionResponse": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "customEntityUuidList": {
+                "description": "String"
+            },
+            "discoveryState": {
+                "description": "String"
+            },
+            "contextBased": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "entityDefinitionData": {
+                "description": "String"
+            }
+        }
+    },
+    "EditTopologyDefinitionInput": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "customEntityUuidList": {
+                "description": "String"
+            },
+            "discoveryState": {
+                "description": "String"
+            },
+            "contextBased": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "entityDefinitionData": {
+                "description": "String"
+            }
+        }
+    },
+    "DeleteTopologyDefinitionResponse": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            }
+        }
+    },
+    "Link": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String!"
+            },
+            "href": {
+                "description": "String!"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    }
+}

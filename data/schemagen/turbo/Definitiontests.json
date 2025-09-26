@@ -1,0 +1,57 @@
+{
+    "ValidateWorkflowLink": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String!"
+            },
+            "href": {
+                "description": "String!"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "ValidateWorkflow": {
+        "description": "",
+        "fields": {
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "succeeded": {
+                "description": "String"
+            },
+            "details": {
+                "description": "String"
+            },
+            "links": {
+                "description": "[ValidateWorkflowLink!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            }
+        }
+    }
+}

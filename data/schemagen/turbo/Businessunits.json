@@ -1,0 +1,1103 @@
+{
+    "GetBusinessUnit": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discount": {
+                "description": "String"
+            },
+            "priceAdjustment": {
+                "description": "String"
+            },
+            "accountId": {
+                "description": "String"
+            },
+            "master": {
+                "description": "String"
+            },
+            "associatedTargetId": {
+                "description": "String"
+            },
+            "budget": {
+                "description": "String"
+            },
+            "businessUnitType": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "accountType": {
+                "description": "String"
+            },
+            "riSupported": {
+                "description": "String"
+            },
+            "childrenBusinessUnits": {
+                "description": "[String]"
+            },
+            "targets": {
+                "description": "[Target]"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "memberType": {
+                "description": "String"
+            },
+            "resourceGroupsCount": {
+                "description": "String"
+            },
+            "displayable": {
+                "description": "String"
+            },
+            "pricingIdentifiers": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateBusinessUnit": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discount": {
+                "description": "String"
+            },
+            "priceAdjustment": {
+                "description": "String"
+            },
+            "accountId": {
+                "description": "String"
+            },
+            "master": {
+                "description": "String"
+            },
+            "associatedTargetId": {
+                "description": "String"
+            },
+            "budget": {
+                "description": "String"
+            },
+            "businessUnitType": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "accountType": {
+                "description": "String"
+            },
+            "riSupported": {
+                "description": "String"
+            },
+            "childrenBusinessUnits": {
+                "description": "[String]"
+            },
+            "targets": {
+                "description": "[Target]"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "memberType": {
+                "description": "String"
+            },
+            "resourceGroupsCount": {
+                "description": "String"
+            },
+            "displayable": {
+                "description": "String"
+            },
+            "pricingIdentifiers": {
+                "description": "String"
+            }
+        }
+    },
+    "EditBusinessUnit": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discount": {
+                "description": "String"
+            },
+            "priceAdjustment": {
+                "description": "String"
+            },
+            "accountId": {
+                "description": "String"
+            },
+            "master": {
+                "description": "String"
+            },
+            "associatedTargetId": {
+                "description": "String"
+            },
+            "budget": {
+                "description": "String"
+            },
+            "businessUnitType": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "accountType": {
+                "description": "String"
+            },
+            "riSupported": {
+                "description": "String"
+            },
+            "childrenBusinessUnits": {
+                "description": "[String]"
+            },
+            "targets": {
+                "description": "[Target]"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "memberType": {
+                "description": "String"
+            },
+            "resourceGroupsCount": {
+                "description": "String"
+            },
+            "displayable": {
+                "description": "String"
+            },
+            "pricingIdentifiers": {
+                "description": "String"
+            }
+        }
+    },
+    "DeleteBusinessUnit": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            }
+        }
+    },
+    "GetBusinessUnitByUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discount": {
+                "description": "String"
+            },
+            "priceAdjustment": {
+                "description": "String"
+            },
+            "accountId": {
+                "description": "String"
+            },
+            "master": {
+                "description": "String"
+            },
+            "associatedTargetId": {
+                "description": "String"
+            },
+            "budget": {
+                "description": "String"
+            },
+            "businessUnitType": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "accountType": {
+                "description": "String"
+            },
+            "riSupported": {
+                "description": "String"
+            },
+            "childrenBusinessUnits": {
+                "description": "[String]"
+            },
+            "targets": {
+                "description": "[Target]"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "memberType": {
+                "description": "String"
+            },
+            "resourceGroupsCount": {
+                "description": "String"
+            },
+            "displayable": {
+                "description": "String"
+            },
+            "pricingIdentifiers": {
+                "description": "String"
+            }
+        }
+    },
+    "GetBusinessUnitActions": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "actionImpactID": {
+                "description": "String"
+            },
+            "marketID": {
+                "description": "String"
+            },
+            "createTime": {
+                "description": "String"
+            },
+            "updateTime": {
+                "description": "String"
+            },
+            "clearTime": {
+                "description": "String"
+            },
+            "actionType": {
+                "description": "String"
+            },
+            "actionState": {
+                "description": "String"
+            },
+            "actionMode": {
+                "description": "String"
+            },
+            "userName": {
+                "description": "String"
+            },
+            "details": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "String"
+            },
+            "target": {
+                "description": "String"
+            },
+            "currentEntity": {
+                "description": "String"
+            },
+            "newEntity": {
+                "description": "String"
+            },
+            "currentValue": {
+                "description": "String"
+            },
+            "newValue": {
+                "description": "String"
+            },
+            "valueUnits": {
+                "description": "String"
+            },
+            "resizeAttribute": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "risk": {
+                "description": "String"
+            },
+            "prerequisites": {
+                "description": "String"
+            },
+            "prioritizedAutomationOpportunities": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stat]"
+            },
+            "virtualDisks": {
+                "description": "[VirtualDisk]"
+            },
+            "policy": {
+                "description": "String"
+            },
+            "relatedSettingsPolicies": {
+                "description": "[RelatedSettingsPolicy]"
+            },
+            "actionSchedule": {
+                "description": "String"
+            },
+            "compoundActions": {
+                "description": "String"
+            },
+            "reservedInstance": {
+                "description": "String"
+            },
+            "reservedInstancePlatform": {
+                "description": "String"
+            },
+            "externalActionName": {
+                "description": "String"
+            },
+            "externalActionUrl": {
+                "description": "String"
+            },
+            "executionStatus": {
+                "description": "ExecutionStatus"
+            },
+            "executionCharacteristics": {
+                "description": "String"
+            },
+            "entityCharacteristics": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "actionID": {
+                "description": "String"
+            }
+        }
+    },
+    "GetActionCountStatsByUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[Stat]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "GetCloudServicePricingModels": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discount": {
+                "description": "String"
+            },
+            "priceAdjustment": {
+                "description": "String"
+            },
+            "pricingModel": {
+                "description": "String"
+            },
+            "templateDiscounts": {
+                "description": "String"
+            },
+            "templatePriceAdjustments": {
+                "description": "String"
+            }
+        }
+    },
+    "GetEntitiesByBusinessUnitUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "Target"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "priceIndex": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "unplacementDetails": {
+                "description": "String"
+            },
+            "placedOn": {
+                "description": "String"
+            },
+            "notPlacedOn": {
+                "description": "String"
+            },
+            "unplacedExplanation": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severityBreakdown": {
+                "description": "String"
+            },
+            "remoteId": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "providers": {
+                "description": "[Provider]"
+            },
+            "consumers": {
+                "description": "[Consumer]"
+            },
+            "template": {
+                "description": "String"
+            },
+            "numRelatedVMs": {
+                "description": "String"
+            },
+            "connectedEntities": {
+                "description": "[ConnectedEntity]"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "String"
+            },
+            "onDemandRateBefore": {
+                "description": "String"
+            },
+            "onDemandRateAfter": {
+                "description": "String"
+            }
+        }
+    },
+    "GetBusinessUnitPriceAdjustments": {
+        "description": "",
+        "fields": {
+            "servicePriceAdjustments": {
+                "description": "[ServicePriceAdjustment]"
+            },
+            "serviceDiscounts": {
+                "description": "[ServiceDiscount]"
+            }
+        }
+    },
+    "EditBusinessUnitPriceAdjustments": {
+        "description": "",
+        "fields": {
+            "servicePriceAdjustments": {
+                "description": "[ServicePriceAdjustment]"
+            },
+            "serviceDiscounts": {
+                "description": "[ServiceDiscount]"
+            }
+        }
+    },
+    "GetRelatedBusinessUnits": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discount": {
+                "description": "String"
+            },
+            "priceAdjustment": {
+                "description": "String"
+            },
+            "accountId": {
+                "description": "String"
+            },
+            "master": {
+                "description": "String"
+            },
+            "associatedTargetId": {
+                "description": "String"
+            },
+            "budget": {
+                "description": "String"
+            },
+            "businessUnitType": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "accountType": {
+                "description": "String"
+            },
+            "riSupported": {
+                "description": "String"
+            },
+            "childrenBusinessUnits": {
+                "description": "[String]"
+            },
+            "targets": {
+                "description": "[Target]"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "memberType": {
+                "description": "String"
+            },
+            "resourceGroupsCount": {
+                "description": "String"
+            },
+            "displayable": {
+                "description": "String"
+            },
+            "pricingIdentifiers": {
+                "description": "String"
+            }
+        }
+    },
+    "GetSupplyChainByUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "seMap": {
+                "description": "String"
+            }
+        }
+    },
+    "GetBusinessUnitTemplates": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "price": {
+                "description": "String"
+            },
+            "model": {
+                "description": "String"
+            },
+            "cpuModel": {
+                "description": "String"
+            },
+            "vendor": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "image": {
+                "description": "String"
+            },
+            "imageTag": {
+                "description": "String"
+            },
+            "cmdWithArgs": {
+                "description": "String"
+            },
+            "dbEngine": {
+                "description": "String"
+            },
+            "dbEdition": {
+                "description": "String"
+            },
+            "computeResources": {
+                "description": "[ResourceStat]"
+            },
+            "storageResources": {
+                "description": "[ResourceStat]"
+            },
+            "networkResources": {
+                "description": "[ResourceStat]"
+            },
+            "infrastructureResources": {
+                "description": "[ResourceStat]"
+            },
+            "deploymentProfile": {
+                "description": "DeploymentProfile"
+            },
+            "discovered": {
+                "description": "String"
+            },
+            "family": {
+                "description": "String"
+            },
+            "enableMatch": {
+                "description": "String"
+            }
+        }
+    },
+    "Links": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Target": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "category": {
+                "description": "String"
+            },
+            "isProbeRegistered": {
+                "description": "String"
+            },
+            "uiCategory": {
+                "description": "String"
+            },
+            "identifyingFields": {
+                "description": "String"
+            },
+            "inputFields": {
+                "description": "String"
+            },
+            "lastValidated": {
+                "description": "String"
+            },
+            "status": {
+                "description": "String"
+            },
+            "derivedTargets": {
+                "description": "String"
+            },
+            "patchedTargets": {
+                "description": "String"
+            },
+            "parentTargets": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "subType": {
+                "description": "String"
+            },
+            "readonly": {
+                "description": "String"
+            },
+            "healthSummary": {
+                "description": "String"
+            }
+        }
+    },
+    "ResourceStat": {
+        "description": "",
+        "fields": {
+            "stats": {
+                "description": "[Stat]"
+            },
+            "provider": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "relatedResources": {
+                "description": "String"
+            },
+            "linkedResources": {
+                "description": "String"
+            }
+        }
+    },
+    "Stat": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "capacity": {
+                "description": "String"
+            },
+            "reserved": {
+                "description": "String"
+            },
+            "relatedEntityType": {
+                "description": "String"
+            },
+            "filters": {
+                "description": "String"
+            },
+            "relatedEntity": {
+                "description": "String"
+            },
+            "numRelatedEntities": {
+                "description": "String"
+            },
+            "units": {
+                "description": "String"
+            },
+            "values": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "commoditySource": {
+                "description": "String"
+            },
+            "histUtilizations": {
+                "description": "String"
+            }
+        }
+    },
+    "Provider": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Consumer": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "ConnectedEntity": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "DeploymentProfile": {
+        "description": "",
+        "fields": {}
+    },
+    "ServicePriceAdjustment": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discount": {
+                "description": "String"
+            },
+            "priceAdjustment": {
+                "description": "String"
+            },
+            "pricingModel": {
+                "description": "String"
+            },
+            "templateDiscounts": {
+                "description": "String"
+            },
+            "templatePriceAdjustments": {
+                "description": "String"
+            }
+        }
+    },
+    "ServiceDiscount": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discount": {
+                "description": "String"
+            },
+            "priceAdjustment": {
+                "description": "String"
+            },
+            "pricingModel": {
+                "description": "String"
+            },
+            "templateDiscounts": {
+                "description": "String"
+            },
+            "templatePriceAdjustments": {
+                "description": "String"
+            }
+        }
+    },
+    "RelatedSettingsPolicy": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "ExecutionStatus": {
+        "description": "",
+        "fields": {
+            "progress": {
+                "description": "String"
+            }
+        }
+    }
+}

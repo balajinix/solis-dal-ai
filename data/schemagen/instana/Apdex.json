@@ -1,0 +1,43 @@
+{
+    "GetApdexReport": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "title": {
+                "description": "String!"
+            },
+            "created_at": {
+                "description": "String!"
+            },
+            "updated_at": {
+                "description": "String!"
+            },
+            "score": {
+                "description": "Float!"
+            },
+            "satisfaction": {
+                "description": "Float!"
+            },
+            "frustration": {
+                "description": "Float!"
+            },
+            "request_count": {
+                "description": "Int!"
+            },
+            "success_count": {
+                "description": "Int!"
+            },
+            "failure_count": {
+                "description": "Int!"
+            },
+            "slow_count": {
+                "description": "Int!"
+            },
+            "very_slow_count": {
+                "description": "Int!"
+            }
+        }
+    }
+}

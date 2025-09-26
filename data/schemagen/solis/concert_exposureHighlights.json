@@ -1,0 +1,49 @@
+{
+    "ConcertVulnerabilitiesExposureHighlightSummary": {
+        "description": "",
+        "fields": {
+            "token": {
+                "description": "Secret"
+            },
+            "attentionRequired": {
+                "description": "Boolean"
+            },
+            "exposures": {
+                "description": "ConcertExposuresInfo"
+            }
+        }
+    },
+    "ConcertExposuresInfo": {
+        "description": "",
+        "fields": {
+            "impactingPublicAccessPoints": {
+                "description": "Int"
+            },
+            "priority1": {
+                "description": "Int"
+            },
+            "totalImpactedApplications": {
+                "description": "Int"
+            },
+            "totalImpactedEnvironments": {
+                "description": "Int"
+            },
+            "totalImpactedPublicAccessPoints": {
+                "description": "Int"
+            },
+            "totalUnique": {
+                "description": "Int"
+            },
+            "withOpenTickets": {
+                "description": "Int"
+            },
+            "withSolutions": {
+                "description": "Int"
+            }
+        }
+    },
+    "Secret": {
+        "description": "",
+        "fields": {}
+    }
+}

@@ -1,0 +1,1843 @@
+{
+    "GetGroups": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "entitiesCount": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "groupType": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "isStatic": {
+                "description": "String"
+            },
+            "logicalOperator": {
+                "description": "String"
+            },
+            "criteriaList": {
+                "description": "[Criteria!]"
+            },
+            "memberUuidList": {
+                "description": "[String]"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stats]"
+            },
+            "temporary": {
+                "description": "String"
+            },
+            "activeEntitiesCount": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "memberTypes": {
+                "description": "String"
+            },
+            "entityTypes": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "groupOrigin": {
+                "description": "String"
+            },
+            "targetType": {
+                "description": "String"
+            },
+            "groupClassName": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateGroup": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "entitiesCount": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "groupType": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "isStatic": {
+                "description": "String"
+            },
+            "logicalOperator": {
+                "description": "String"
+            },
+            "criteriaList": {
+                "description": "[Criteria!]"
+            },
+            "memberUuidList": {
+                "description": "[String]"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stats]"
+            },
+            "temporary": {
+                "description": "String"
+            },
+            "activeEntitiesCount": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "memberTypes": {
+                "description": "String"
+            },
+            "entityTypes": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "groupOrigin": {
+                "description": "String"
+            },
+            "targetType": {
+                "description": "String"
+            },
+            "groupClassName": {
+                "description": "String"
+            }
+        }
+    },
+    "EditGroup": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "entitiesCount": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "groupType": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "isStatic": {
+                "description": "String"
+            },
+            "logicalOperator": {
+                "description": "String"
+            },
+            "criteriaList": {
+                "description": "[Criteria!]"
+            },
+            "memberUuidList": {
+                "description": "[String]"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stats]"
+            },
+            "temporary": {
+                "description": "String"
+            },
+            "activeEntitiesCount": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "memberTypes": {
+                "description": "String"
+            },
+            "entityTypes": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "groupOrigin": {
+                "description": "String"
+            },
+            "targetType": {
+                "description": "String"
+            },
+            "groupClassName": {
+                "description": "String"
+            }
+        }
+    },
+    "DeleteGroup": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            }
+        }
+    },
+    "GetGroupByUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "entitiesCount": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "groupType": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "isStatic": {
+                "description": "String"
+            },
+            "logicalOperator": {
+                "description": "String"
+            },
+            "criteriaList": {
+                "description": "[Criteria!]"
+            },
+            "memberUuidList": {
+                "description": "[String]"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stats]"
+            },
+            "temporary": {
+                "description": "String"
+            },
+            "activeEntitiesCount": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "memberTypes": {
+                "description": "String"
+            },
+            "entityTypes": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "groupOrigin": {
+                "description": "String"
+            },
+            "targetType": {
+                "description": "String"
+            },
+            "groupClassName": {
+                "description": "String"
+            }
+        }
+    },
+    "GetActionCountStatsByGroupUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[Stats]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "GetActionStatsResourceImpactByGroupUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[Stats]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "GetAspectsByGroupUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "[Aspect!]"
+            }
+        }
+    },
+    "GetAspectByGroupUuid": {
+        "description": "",
+        "fields": {
+            "sli": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            }
+        }
+    },
+    "GetGroupCloudCostStats": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[Stats]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "GetEntitiesByGroupUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "priceIndex": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "unplacementDetails": {
+                "description": "String"
+            },
+            "placedOn": {
+                "description": "String"
+            },
+            "notPlacedOn": {
+                "description": "String"
+            },
+            "unplacedExplanation": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severityBreakdown": {
+                "description": "String"
+            },
+            "remoteId": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "providers": {
+                "description": "[Provider]"
+            },
+            "consumers": {
+                "description": "[Consumer]"
+            },
+            "template": {
+                "description": "Template"
+            },
+            "numRelatedVMs": {
+                "description": "String"
+            },
+            "connectedEntities": {
+                "description": "[ConnectedEntity]"
+            },
+            "aspects": {
+                "description": "[Aspect]"
+            },
+            "tags": {
+                "description": "[Tag]"
+            },
+            "onDemandRateBefore": {
+                "description": "String"
+            },
+            "onDemandRateAfter": {
+                "description": "String"
+            }
+        }
+    },
+    "GetGroupsByUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "GetMembersByGroupUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "GetPoliciesByGroupUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "enabled": {
+                "description": "String"
+            },
+            "capacity": {
+                "description": "String"
+            },
+            "commodityType": {
+                "description": "String"
+            },
+            "mergeType": {
+                "description": "String"
+            },
+            "consumerGroup": {
+                "description": "String"
+            },
+            "providerGroup": {
+                "description": "String"
+            },
+            "mergeGroups": {
+                "description": "[MergeGroup]"
+            }
+        }
+    },
+    "GetSettingsByGroupUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "category": {
+                "description": "String"
+            },
+            "settings": {
+                "description": "[Setting]"
+            }
+        }
+    },
+    "GetSettingsManagerByGroup": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "priceIndex": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "unplacementDetails": {
+                "description": "String"
+            },
+            "placedOn": {
+                "description": "String"
+            },
+            "notPlacedOn": {
+                "description": "String"
+            },
+            "unplacedExplanation": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severityBreakdown": {
+                "description": "String"
+            },
+            "remoteId": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "providers": {
+                "description": "[Provider]"
+            },
+            "consumers": {
+                "description": "[Consumer]"
+            },
+            "template": {
+                "description": "Template"
+            },
+            "numRelatedVMs": {
+                "description": "String"
+            },
+            "connectedEntities": {
+                "description": "[ConnectedEntity]"
+            },
+            "aspects": {
+                "description": "[Aspect]"
+            },
+            "tags": {
+                "description": "[Tag]"
+            },
+            "onDemandRateBefore": {
+                "description": "String"
+            },
+            "onDemandRateAfter": {
+                "description": "String"
+            }
+        }
+    },
+    "GetSettingByGroup": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "valueDisplayName": {
+                "description": "String"
+            },
+            "defaultValue": {
+                "description": "String"
+            },
+            "categories": {
+                "description": "String"
+            },
+            "valueType": {
+                "description": "String"
+            },
+            "valueObjectType": {
+                "description": "String"
+            },
+            "options": {
+                "description": "[Option]"
+            },
+            "min": {
+                "description": "String"
+            },
+            "max": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "range": {
+                "description": "Range"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "activeSettingsPolicies": {
+                "description": "[ActiveSettingPolicy]"
+            },
+            "sourceGroupName": {
+                "description": "String"
+            },
+            "sourceGroupUuid": {
+                "description": "String"
+            }
+        }
+    },
+    "GetGroupSettingByUuidAndName": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "priceIndex": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "unplacementDetails": {
+                "description": "String"
+            },
+            "placedOn": {
+                "description": "String"
+            },
+            "notPlacedOn": {
+                "description": "String"
+            },
+            "unplacedExplanation": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "severityBreakdown": {
+                "description": "String"
+            },
+            "remoteId": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "providers": {
+                "description": "[Provider]"
+            },
+            "consumers": {
+                "description": "[Consumer]"
+            },
+            "template": {
+                "description": "Template"
+            },
+            "numRelatedVMs": {
+                "description": "String"
+            },
+            "connectedEntities": {
+                "description": "[ConnectedEntity]"
+            },
+            "aspects": {
+                "description": "[Aspect]"
+            },
+            "tags": {
+                "description": "[Tag]"
+            },
+            "onDemandRateBefore": {
+                "description": "String"
+            },
+            "onDemandRateAfter": {
+                "description": "String"
+            }
+        }
+    },
+    "GetSettingPoliciesByGroupUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "scopes": {
+                "description": "[Scope]"
+            },
+            "settingsManagers": {
+                "description": "[SettingsManager]"
+            },
+            "schedule": {
+                "description": "Schedule"
+            },
+            "disabled": {
+                "description": "String"
+            },
+            "note": {
+                "description": "String"
+            },
+            "readOnly": {
+                "description": "String"
+            },
+            "default": {
+                "description": "String"
+            }
+        }
+    },
+    "GetStatsByGroupUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[Stats]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "GetStatsByGroupQuery": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[Stats]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "GetSupplyChainByGroupUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "seMap": {
+                "description": "SeMap"
+            }
+        }
+    },
+    "GetTagsByGroupUuid": {
+        "description": "",
+        "fields": {
+            "key": {
+                "description": "String"
+            },
+            "values": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateTagsByGroupUuid": {
+        "description": "",
+        "fields": {
+            "key": {
+                "description": "String"
+            },
+            "values": {
+                "description": "String"
+            }
+        }
+    },
+    "DeleteTagsByGroupUuid": {
+        "description": "",
+        "fields": {
+            "key": {
+                "description": "String"
+            }
+        }
+    },
+    "Links": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Criteria": {
+        "description": "",
+        "fields": {
+            "expVal": {
+                "description": "String"
+            },
+            "expType": {
+                "description": "String"
+            },
+            "filterType": {
+                "description": "String"
+            },
+            "caseSensitive": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "singleLine": {
+                "description": "String"
+            }
+        }
+    },
+    "Provider": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Consumer": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Template": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "ConnectedEntity": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Aspect": {
+        "description": "",
+        "fields": {
+            "sli": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            }
+        }
+    },
+    "Option": {
+        "description": "",
+        "fields": {
+            "label": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            }
+        }
+    },
+    "Range": {
+        "description": "",
+        "fields": {
+            "min": {
+                "description": "String"
+            },
+            "max": {
+                "description": "String"
+            }
+        }
+    },
+    "ActiveSettingPolicy": {
+        "description": "",
+        "fields": {
+            "settingsPolicy": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "numEntities": {
+                "description": "String"
+            }
+        }
+    },
+    "SettingsManager": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "category": {
+                "description": "String"
+            },
+            "settings": {
+                "description": "[Setting]"
+            }
+        }
+    },
+    "Setting": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "valueDisplayName": {
+                "description": "String"
+            },
+            "defaultValue": {
+                "description": "String"
+            },
+            "categories": {
+                "description": "String"
+            },
+            "valueType": {
+                "description": "String"
+            },
+            "valueObjectType": {
+                "description": "String"
+            },
+            "options": {
+                "description": "[Option]"
+            },
+            "min": {
+                "description": "String"
+            },
+            "max": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "range": {
+                "description": "Range"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "activeSettingsPolicies": {
+                "description": "[ActiveSettingPolicy]"
+            },
+            "sourceGroupName": {
+                "description": "String"
+            },
+            "sourceGroupUuid": {
+                "description": "String"
+            }
+        }
+    },
+    "Scope": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "entitiesCount": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "groupType": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "isStatic": {
+                "description": "String"
+            },
+            "logicalOperator": {
+                "description": "String"
+            },
+            "criteriaList": {
+                "description": "[Criteria!]"
+            },
+            "memberUuidList": {
+                "description": "[String]"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stats]"
+            },
+            "temporary": {
+                "description": "String"
+            },
+            "activeEntitiesCount": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "memberTypes": {
+                "description": "String"
+            },
+            "entityTypes": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "groupOrigin": {
+                "description": "String"
+            },
+            "targetType": {
+                "description": "String"
+            },
+            "groupClassName": {
+                "description": "String"
+            }
+        }
+    },
+    "SeMap": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Tag": {
+        "description": "",
+        "fields": {
+            "key": {
+                "description": "String"
+            },
+            "values": {
+                "description": "String"
+            }
+        }
+    },
+    "Schedule": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateGroupInput": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "LinksInput"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "entitiesCount": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "groupType": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "isStatic": {
+                "description": "String"
+            },
+            "logicalOperator": {
+                "description": "String"
+            },
+            "criteriaList": {
+                "description": "[CriteriaInput!]"
+            },
+            "memberUuidList": {
+                "description": "[String]"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[StatsInput]"
+            },
+            "temporary": {
+                "description": "String"
+            },
+            "activeEntitiesCount": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "memberTypes": {
+                "description": "String"
+            },
+            "entityTypes": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "groupOrigin": {
+                "description": "String"
+            },
+            "targetType": {
+                "description": "String"
+            },
+            "groupClassName": {
+                "description": "String"
+            }
+        }
+    },
+    "EditGroupInput": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "LinksInput"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "entitiesCount": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "groupType": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "isStatic": {
+                "description": "String"
+            },
+            "logicalOperator": {
+                "description": "String"
+            },
+            "criteriaList": {
+                "description": "[CriteriaInput!]"
+            },
+            "memberUuidList": {
+                "description": "[String]"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[StatsInput]"
+            },
+            "temporary": {
+                "description": "String"
+            },
+            "activeEntitiesCount": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "memberTypes": {
+                "description": "String"
+            },
+            "entityTypes": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "groupOrigin": {
+                "description": "String"
+            },
+            "targetType": {
+                "description": "String"
+            },
+            "groupClassName": {
+                "description": "String"
+            }
+        }
+    },
+    "PutGroupSettingByUuidAndNameInput": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "LinksInput"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "valueDisplayName": {
+                "description": "String"
+            },
+            "defaultValue": {
+                "description": "String"
+            },
+            "categories": {
+                "description": "String"
+            },
+            "valueType": {
+                "description": "String"
+            },
+            "valueObjectType": {
+                "description": "String"
+            },
+            "options": {
+                "description": "[OptionInput]"
+            },
+            "min": {
+                "description": "String"
+            },
+            "max": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "range": {
+                "description": "Range"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "activeSettingsPolicies": {
+                "description": "[ActiveSettingPolicyInput]"
+            },
+            "sourceGroupName": {
+                "description": "String"
+            },
+            "sourceGroupUuid": {
+                "description": "String"
+            }
+        }
+    },
+    "LinksInput": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "CriteriaInput": {
+        "description": "",
+        "fields": {
+            "expVal": {
+                "description": "String"
+            },
+            "expType": {
+                "description": "String"
+            },
+            "filterType": {
+                "description": "String"
+            },
+            "caseSensitive": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "singleLine": {
+                "description": "String"
+            }
+        }
+    },
+    "OptionInput": {
+        "description": "",
+        "fields": {
+            "label": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            }
+        }
+    },
+    "ActiveSettingPolicyInput": {
+        "description": "",
+        "fields": {
+            "settingsPolicy": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "numEntities": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateTagsByGroupUuidInput": {
+        "description": "",
+        "fields": {
+            "key": {
+                "description": "String"
+            },
+            "values": {
+                "description": "String"
+            }
+        }
+    },
+    "DeleteTagsByGroupUuidInput": {
+        "description": "",
+        "fields": {
+            "key": {
+                "description": "String"
+            }
+        }
+    },
+    "StatsInput": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "LinksInput"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[StatsInput]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    },
+    "Stats": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "date": {
+                "description": "String"
+            },
+            "statistics": {
+                "description": "[Stats]"
+            },
+            "epoch": {
+                "description": "String"
+            }
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "Instana->Concert": {
+        "type_matches": {
+            "Operation A": "Operation 1 (Criticism: ..., Updated Reason: ...)",
+            "Operation B": "Operation 2 (Criticism: ..., Updated Reason: ...)"
+        },
+        "field_matches": {}
+    }
+}

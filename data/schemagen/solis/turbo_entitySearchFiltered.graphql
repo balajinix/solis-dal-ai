@@ -1,0 +1,236 @@
+type Action {
+  actionID: ID!
+  actionImpactID: ID!
+  actionMode: ActionMode!
+  actionSchedule: ActionSchedule!
+  actionState: ActionState!
+  actionType: ActionType!
+  clearTime: DateTime!
+  compoundActions: [CompoundActionsEntry!]!
+  createTime: DateTime!
+  currentEntity: CurrentEntity!
+  currentLocation: CurrentLocation!
+  currentValue: Float!
+  details: String!
+  displayName: String!
+  entityCharacteristics: JSON!
+  executionCharacteristics: ExecutionCharacteristics!
+  externalActionName: String
+  externalActionUrl: String
+  importance: Float!
+  marketID: ID
+  newEntity: NewEntity!
+  newLocation: NewLocation!
+  newValue: Float!
+  policy: JSON!
+  prerequisites: [String!]
+  prioritizedAutomationOpportunities: [String!]
+  relatedActionsCountByType: RelatedActionsCountByType!
+  relatedSettingsPolicies: JSON!
+  reservedInstance: JSON!
+  reservedInstancePlatform: String
+  resizeAttribute: ResizeAttribute!
+  risk: Risk!
+  source: ActionSource!
+  stats: [StatsEntry!]!
+  target: Target!
+  template: Template!
+  updateTime: DateTime!
+  uuid: ID!
+  valueUnits: String!
+  virtualDisks: [VirtualDisksEntry!]!
+}
+
+type ActionMode {
+  // fields for ActionMode
+}
+
+type ActionSchedule {
+  acceptedByUserForMaintenanceWindow: Boolean!
+  displayName: String
+  mode: String
+  nextOccurrence: DateTime!
+  nextOccurrenceTimestamp: Float!
+  timeZoneId: String
+  uuid: ID!
+}
+
+type ActionState {
+  // fields for ActionState
+}
+
+type ActionType {
+  // fields for ActionType
+}
+
+type ExecutionCharacteristics {
+  disruptiveness: String!
+  reversibility: String!
+}
+
+type Risk {
+  description: String
+  importance: Float!
+  reasonCommodities: [String!]
+  severity: Severity!
+  subCategory: String
+}
+
+type Severity {
+  // fields for Severity
+}
+
+type ActionSource {
+  // fields for ActionSource
+}
+
+type CurrentEntity {
+  aspects: JSON
+  className: String!
+  discoveredBy: DiscoveredBy!
+  displayName: String
+  environmentType: String
+  state: String
+  tags: JSON
+  uuid: ID!
+  vendorIds: JSON
+}
+
+type CurrentLocation {
+  className: String!
+  discoveredBy: DiscoveredBy!
+  displayName: String
+  environmentType: String
+  uuid: ID!
+  vendorIds: JSON
+}
+
+type NewEntity {
+  aspects: JSON
+  className: String!
+  discoveredBy: DiscoveredBy!
+  displayName: String
+  environmentType: String
+  state: String
+  tags: JSON
+  uuid: ID!
+  vendorIds: JSON
+}
+
+type NewLocation {
+  className: String!
+  discoveredBy: DiscoveredBy!
+  displayName: String
+  environmentType: String
+  uuid: ID!
+  vendorIds: JSON
+}
+
+type StatsEntry {
+  capacity: Capacity!
+  filters: [FiltersEntry!]!
+  name: String!
+  relatedEntity: RelatedEntity!
+  units: String!
+  value: Int!
+  values: Values!
+}
+
+type Capacity {
+  avg: Float!
+  max: Float!
+  min: Float!
+  total: Float!
+}
+
+type FiltersEntry {
+  displayName: String!
+  type: String!
+  value: String!
+}
+
+type RelatedEntity {
+  className: String!
+  displayName: String!
+  uuid: ID!
+}
+
+type Values {
+  avg: Int!
+  max: Int!
+  min: Int!
+  total: Int!
+}
+
+type Template {
+  className: String!
+  discovered: Boolean!
+  displayName: String
+  enableMatch: Boolean!
+  price: Float!
+  uuid: ID!
+}
+
+type DiscoveredBy {
+  category: String
+  displayName: String
+  isProbeRegistered: Boolean!
+  readonly: Boolean!
+  subType: String
+  type: String!
+  uuid: ID!
+}
+
+type BusinessAccount {
+  className: String!
+  discoveredBy: DiscoveredBy!
+  displayName: String
+  environmentType: String
+  staleness: String
+  state: String
+  tags: JSON
+  uuid: ID!
+  vendorIds: JSON
+}
+
+type Provider {
+  className: String!
+  displayName: String!
+  uuid: ID!
+}
+
+type DataCenter {
+  className: String!
+  displayName: String!
+  uuid: ID!
+}
+
+type VirtualDisksEntry {
+  attachedVMStorageCompatibility: String
+  attachedVirtualMachine: AttachedVirtualMachine!
+  attachmentState: String
+  businessAccount: BusinessAccount!
+  creationTimeStamp: Float!
+  dataCenter: DataCenter!
+  diskRole: String
+  displayName: String
+  encryption: String
+  environmentType: String
+  hourlyBilledOps: Float
+  lastAttachedVm: String
+  lastModified: Float
+  numDaysUnattached: Int
+  provider: Provider!
+  redundancyType: String
+  resourceId: ID
+  snapshotId: ID
+  stats: [StatsEntry!]!
+  tier: String
+  uuid: ID!
+}
+
+type AttachedVirtualMachine {
+  className: String!
+  displayName: String!
+  uuid: ID!
+}

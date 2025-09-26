@@ -1,0 +1,24 @@
+type ConcertVulnerabilitiesExposureHighlightSummary {
+  token: Secret
+  attentionRequired: Boolean
+  exposures: ConcertExposuresInfo
+}
+
+type ConcertExposuresInfo {
+  impactingPublicAccessPoints: Int
+  priority1: Int
+  totalImpactedApplications: Int
+  totalImpactedEnvironments: Int
+  totalImpactedPublicAccessPoints: Int
+  totalUnique: Int
+  withOpenTickets: Int
+  withSolutions: Int
+}
+
+type Secret {
+  // Default JSON type
+}
+
+type Query {
+  concertVulnerabilitiesExposureHighlights: ConcertVulnerabilitiesExposureHighlightSummary
+}

@@ -1,0 +1,421 @@
+{
+    "Deleteactioninstances": {
+        "description": "",
+        "fields": {}
+    },
+    "Getactioninstances": {
+        "description": "",
+        "fields": {}
+    },
+    "Addactioninstance": {
+        "description": "",
+        "fields": {}
+    },
+    "Deleteactioninstance": {
+        "description": "",
+        "fields": {}
+    },
+    "Getactioninstance": {
+        "description": "",
+        "fields": {}
+    },
+    "Getactions": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link]"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "actionImpactID": {
+                "description": "String"
+            },
+            "marketID": {
+                "description": "String"
+            },
+            "createTime": {
+                "description": "String"
+            },
+            "updateTime": {
+                "description": "String"
+            },
+            "clearTime": {
+                "description": "String"
+            },
+            "actionType": {
+                "description": "String"
+            },
+            "actionState": {
+                "description": "String"
+            },
+            "actionMode": {
+                "description": "String"
+            },
+            "userName": {
+                "description": "String"
+            },
+            "details": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "String"
+            },
+            "target": {
+                "description": "String"
+            },
+            "currentEntity": {
+                "description": "String"
+            },
+            "newEntity": {
+                "description": "String"
+            },
+            "currentValue": {
+                "description": "String"
+            },
+            "newValue": {
+                "description": "String"
+            },
+            "valueUnits": {
+                "description": "String"
+            },
+            "resizeAttribute": {
+                "description": "String"
+            },
+            "template": {
+                "description": "String"
+            },
+            "risk": {
+                "description": "String"
+            },
+            "prerequisites": {
+                "description": "String"
+            },
+            "prioritizedAutomationOpportunities": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stat]"
+            },
+            "progress": {
+                "description": "String"
+            },
+            "currentLocation": {
+                "description": "String"
+            },
+            "newLocation": {
+                "description": "String"
+            },
+            "virtualDisks": {
+                "description": "[VirtualDisk]"
+            },
+            "policy": {
+                "description": "Policy"
+            },
+            "relatedSettingsPolicies": {
+                "description": "[RelatedSettingsPolicy]"
+            },
+            "actionSchedule": {
+                "description": "ActionSchedule"
+            },
+            "compoundActions": {
+                "description": "String"
+            },
+            "reservedInstance": {
+                "description": "ReservedInstance"
+            },
+            "reservedInstancePlatform": {
+                "description": "String"
+            },
+            "externalActionName": {
+                "description": "String"
+            },
+            "externalActionUrl": {
+                "description": "String"
+            },
+            "executionStatus": {
+                "description": "ExecutionStatus"
+            },
+            "executionCharacteristics": {
+                "description": "ExecutionCharacteristics"
+            },
+            "entityCharacteristics": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "actionID": {
+                "description": "String"
+            }
+        }
+    },
+    "Link": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Stat": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link]"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "capacity": {
+                "description": "String"
+            },
+            "reserved": {
+                "description": "String"
+            },
+            "relatedEntityType": {
+                "description": "String"
+            },
+            "filters": {
+                "description": "String"
+            },
+            "relatedEntity": {
+                "description": "String"
+            },
+            "numRelatedEntities": {
+                "description": "String"
+            },
+            "units": {
+                "description": "String"
+            },
+            "values": {
+                "description": "[Value]"
+            },
+            "value": {
+                "description": "String"
+            },
+            "commoditySource": {
+                "description": "String"
+            },
+            "histUtilizations": {
+                "description": "String"
+            }
+        }
+    },
+    "Value": {
+        "description": "",
+        "fields": {}
+    },
+    "VirtualDisk": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link]"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "tier": {
+                "description": "String"
+            },
+            "actions": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stat]"
+            },
+            "attachedVirtualMachine": {
+                "description": "String"
+            },
+            "provider": {
+                "description": "String"
+            },
+            "dataCenter": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "lastModified": {
+                "description": "String"
+            },
+            "businessAccount": {
+                "description": "String"
+            },
+            "resourceGroup": {
+                "description": "String"
+            },
+            "creationTime": {
+                "description": "String"
+            },
+            "skuName": {
+                "description": "String"
+            },
+            "snapshotId": {
+                "description": "String"
+            },
+            "encryption": {
+                "description": "String"
+            },
+            "attachmentState": {
+                "description": "String"
+            },
+            "diskRole": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "ephemeral": {
+                "description": "String"
+            },
+            "lastAttachedVm": {
+                "description": "String"
+            },
+            "numDaysUnattached": {
+                "description": "String"
+            },
+            "hourlyBilledOps": {
+                "description": "String"
+            },
+            "creationTimeStamp": {
+                "description": "String"
+            },
+            "attachedVMStorageCompatibility": {
+                "description": "String"
+            },
+            "storageUsageType": {
+                "description": "String"
+            },
+            "resourceId": {
+                "description": "String"
+            },
+            "redundancyType": {
+                "description": "String"
+            }
+        }
+    },
+    "Policy": {
+        "description": "",
+        "fields": {}
+    },
+    "RelatedSettingsPolicy": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link]"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "actionSchedule": {
+                "description": "ActionSchedule"
+            },
+            "compoundActions": {
+                "description": "String"
+            },
+            "reservedInstance": {
+                "description": "ReservedInstance"
+            },
+            "reservedInstancePlatform": {
+                "description": "String"
+            },
+            "externalActionName": {
+                "description": "String"
+            },
+            "externalActionUrl": {
+                "description": "String"
+            },
+            "executionStatus": {
+                "description": "ExecutionStatus"
+            },
+            "executionCharacteristics": {
+                "description": "ExecutionCharacteristics"
+            },
+            "entityCharacteristics": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "actionID": {
+                "description": "String"
+            }
+        }
+    },
+    "ActionSchedule": {
+        "description": "",
+        "fields": {}
+    },
+    "ReservedInstance": {
+        "description": "",
+        "fields": {}
+    },
+    "ExecutionStatus": {
+        "description": "",
+        "fields": {
+            "progress": {
+                "description": "Int"
+            }
+        }
+    },
+    "ExecutionCharacteristics": {
+        "description": "",
+        "fields": {}
+    },
+    "EntityCharacteristics": {
+        "description": "",
+        "fields": {}
+    }
+}

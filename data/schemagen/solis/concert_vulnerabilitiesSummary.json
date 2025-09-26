@@ -1,0 +1,36 @@
+{
+    "Secret": {
+        "description": "",
+        "fields": {
+            "description": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "fields": {
+                "description": "JSON"
+            }
+        }
+    },
+    "concert_VulnerabilitiesSummary": {
+        "description": "",
+        "fields": {
+            "token": {
+                "description": "Secret"
+            },
+            "critical": {
+                "description": "Int"
+            },
+            "high": {
+                "description": "Int"
+            },
+            "low": {
+                "description": "Int"
+            },
+            "medium": {
+                "description": "Int"
+            }
+        }
+    }
+}

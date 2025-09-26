@@ -1,0 +1,276 @@
+{
+    "GetSettings": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Links]"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "category": {
+                "description": "String"
+            },
+            "settings": {
+                "description": "[Setting]"
+            }
+        }
+    },
+    "Setting": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "valueDisplayName": {
+                "description": "String"
+            },
+            "defaultValue": {
+                "description": "String"
+            },
+            "categories": {
+                "description": "String"
+            },
+            "valueType": {
+                "description": "String"
+            },
+            "valueObjectType": {
+                "description": "String"
+            },
+            "options": {
+                "description": "[Option]"
+            },
+            "min": {
+                "description": "String"
+            },
+            "max": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "range": {
+                "description": "Range"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "activeSettingsPolicies": {
+                "description": "[ActiveSettingsPolicy]"
+            },
+            "sourceGroupName": {
+                "description": "String"
+            },
+            "sourceGroupUuid": {
+                "description": "String"
+            }
+        }
+    },
+    "Option": {
+        "description": "",
+        "fields": {
+            "label": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            }
+        }
+    },
+    "Range": {
+        "description": "",
+        "fields": {}
+    },
+    "ActiveSettingsPolicy": {
+        "description": "",
+        "fields": {
+            "settingsPolicy": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "numEntities": {
+                "description": "String"
+            }
+        }
+    },
+    "Links": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Mutation": {
+        "description": "",
+        "fields": {}
+    },
+    "GetSettingByUuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "valueDisplayName": {
+                "description": "String"
+            },
+            "defaultValue": {
+                "description": "String"
+            },
+            "categories": {
+                "description": "String"
+            },
+            "valueType": {
+                "description": "String"
+            },
+            "valueObjectType": {
+                "description": "String"
+            },
+            "options": {
+                "description": "[Option]"
+            },
+            "min": {
+                "description": "String"
+            },
+            "max": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "range": {
+                "description": "Range"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "activeSettingsPolicies": {
+                "description": "[ActiveSettingsPolicy]"
+            },
+            "sourceGroupName": {
+                "description": "String"
+            },
+            "sourceGroupUuid": {
+                "description": "String"
+            }
+        }
+    },
+    "GetSettingByUuidAndName": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "valueDisplayName": {
+                "description": "String"
+            },
+            "defaultValue": {
+                "description": "String"
+            },
+            "categories": {
+                "description": "String"
+            },
+            "valueType": {
+                "description": "String"
+            },
+            "valueObjectType": {
+                "description": "String"
+            },
+            "options": {
+                "description": "[Option]"
+            },
+            "min": {
+                "description": "String"
+            },
+            "max": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "range": {
+                "description": "Range"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "activeSettingsPolicies": {
+                "description": "[ActiveSettingsPolicy]"
+            },
+            "sourceGroupName": {
+                "description": "String"
+            },
+            "sourceGroupUuid": {
+                "description": "String"
+            }
+        }
+    }
+}

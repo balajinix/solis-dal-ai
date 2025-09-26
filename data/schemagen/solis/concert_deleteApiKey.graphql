@@ -1,0 +1,7 @@
+type Mutation {
+  deleteApiKey: Boolean
+}
+
+type AuthorizedQuery {
+  concert_deleteApiKey: Boolean
+}

@@ -1,0 +1,124 @@
+type ApplicationPatchInput {
+  criticality: Int
+  data_impact_risk: Int
+  name: String
+  tags: [EntityTagsInput!]!
+  associations: ApplicationAssociationsInfoPrototypeInput
+  version: String
+  properties: ApplicationReleasePropertiesPrototypeInput
+  sample: Boolean
+  description: String
+}
+
+type ApplicationAssociationsInfoPrototypeInput {
+  environments: [String!]!
+  build_artifacts: [String!]!
+  source_repos: [String!]!
+}
+
+type ApplicationReleasePropertiesPrototypeInput {
+  revenue: Float
+}
+
+type BuildArtifact {
+  associations: BuildArtifactAssociations
+  bom_ref: String
+  cyclonedx_link: String
+  data_impact_risk: Int
+  digest: String
+  file_name: String
+  id: String!
+  image_tag: String
+  last_updated_by: String
+  last_updated_on: Int
+  name: String!
+  purl: String
+  scope: String
+  tags: [TagsPrototype!]!
+  type: ArtifactType!
+  uri: String
+  url: String
+  version: String
+}
+
+type BuildArtifactAssociations {
+  access_points: [AssociationID!]!
+  applications: [Release!]!
+  environments: [AssociationID!]!
+  source_repos: [AssociationID!]!
+}
+
+type Environment {
+  auth_user_role: String
+  description: String
+  id: String!
+  last_updated_by: String!
+  last_updated_on: Int
+  name: String!
+  platform_k8: String
+  purpose: String
+  region: String
+  tags: [TagsPrototype!]
+  type: String
+}
+
+type Release {
+  id: String!
+  version: String
+}
+
+type SourceRepo {
+  associations: RepositoryAssociations
+  branch: String
+  commit_sha: String
+  cyclonedx_link: String
+  id: String!
+  last_updated_by: String!
+  last_updated_on: Int
+  name: String!
+  repo_url: String!
+  tags: [TagsPrototype!]!
+}
+
+type RepositoryAssociations {
+  build_artifacts: [AssociationID!]!
+}
+
+type TagsPrototype {
+  color: String!
+  description: String
+  name: String!
+}
+
+type Application {
+  applicationPatch: ApplicationPatchInput
+  auth_user_role: String
+  business_id: String
+  business_name: String
+  business_units: [String!]!
+  created_on: Int
+  criticality: Int!
+  data_impact_risk: Int!
+  description: String
+  id: String!
+  last_modified_by: String
+  last_updated_by: String
+  last_updated_on: Int
+  latest: Boolean!
+  name: String!
+  properties: ApplicationReleaseProperties!
+  resilience_status: String
+  revenue_per_hour: Float
+  sample: Boolean!
+  status: String
+  tags: [TagsPrototype!]!
+  version: String
+}
+
+type Query {
+  concert_updateApplication(
+    applicationPatch: ApplicationPatchInput!,
+    remove_associations: Boolean,
+    token: Secret!
+  ): Application
+}

@@ -1,0 +1,590 @@
+{
+    "ApplicationConnection": {
+        "description": "",
+        "fields": {
+            "after": {
+                "description": "String!"
+            },
+            "filter": {
+                "description": "ApplicationFilter!"
+            },
+            "first": {
+                "description": "Int!"
+            },
+            "edges": {
+                "description": "[ApplicationEdge!]!"
+            },
+            "pageInfo": {
+                "description": "PageInfo!"
+            }
+        }
+    },
+    "ApplicationFilter": {
+        "description": "",
+        "fields": {
+            "label": {
+                "description": "NameFilter"
+            },
+            "boundaryScope": {
+                "description": "BoundaryScopeFilter!"
+            },
+            "timeFrame": {
+                "description": "TimeFrame!"
+            }
+        }
+    },
+    "NameFilter": {
+        "description": "",
+        "fields": {
+            "eq": {
+                "description": "String!"
+            }
+        }
+    },
+    "BoundaryScopeFilter": {
+        "description": "",
+        "fields": {
+            "eq": {
+                "description": "BoundaryScope!"
+            }
+        }
+    },
+    "TimeFrame": {
+        "description": "",
+        "fields": {
+            "le": {
+                "description": "DateTime!"
+            },
+            "ge": {
+                "description": "DateTime!"
+            }
+        }
+    },
+    "ApplicationEdge": {
+        "description": "",
+        "fields": {
+            "cursor": {
+                "description": "String"
+            },
+            "node": {
+                "description": "ApplicationPerspective!"
+            }
+        }
+    },
+    "ApplicationPerspective": {
+        "description": "",
+        "fields": {
+            "boundaryScope": {
+                "description": "BoundaryScope!"
+            },
+            "entityType": {
+                "description": "EntityType!"
+            },
+            "id": {
+                "description": "ID!"
+            },
+            "label": {
+                "description": "String!"
+            },
+            "services": {
+                "description": "[ApplicationService!]!"
+            },
+            "to": {
+                "description": "String!"
+            },
+            "turbonomicsApplication": {
+                "description": "[turbo_Entity!]"
+            }
+        }
+    },
+    "ApplicationService": {
+        "description": "",
+        "fields": {
+            "filter": {
+                "description": "ApplicationServiceFilter"
+            },
+            "first": {
+                "description": "Int!"
+            },
+            "endpoints": {
+                "description": "[ServiceEndpoint!]!"
+            },
+            "entityType": {
+                "description": "EntityType"
+            }
+        }
+    },
+    "ApplicationServiceFilter": {
+        "description": "",
+        "fields": {
+            "label": {
+                "description": "NameFilter"
+            }
+        }
+    },
+    "ServiceEndpoint": {
+        "description": "",
+        "fields": {
+            "entityType": {
+                "description": "EntityType!"
+            },
+            "id": {
+                "description": "ID!"
+            },
+            "label": {
+                "description": "String!"
+            },
+            "syntheticType": {
+                "description": "SyntheticType"
+            },
+            "technologies": {
+                "description": "[String!]"
+            },
+            "type": {
+                "description": "ServiceType!"
+            }
+        }
+    },
+    "EntityType": {
+        "description": "",
+        "fields": {}
+    },
+    "ServiceType": {
+        "description": "",
+        "fields": {}
+    },
+    "BoundaryScope": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_Entity": {
+        "description": "",
+        "fields": {
+            "ascending": {
+                "description": "Boolean"
+            },
+            "cursor": {
+                "description": "String"
+            },
+            "environment_type": {
+                "description": "turbo_EnvironmentTypes"
+            },
+            "limit": {
+                "description": "Int"
+            },
+            "order_by": {
+                "description": "turbo_SearchOrderBy"
+            },
+            "query_type": {
+                "description": "turbo_QueryType"
+            },
+            "actions": {
+                "description": "[turbo_Action!]"
+            }
+        }
+    },
+    "turbo_Action": {
+        "description": "",
+        "fields": {
+            "ascending": {
+                "description": "Boolean"
+            },
+            "cursor": {
+                "description": "String"
+            },
+            "details": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "entityCharacteristics": {
+                "description": "JSON"
+            },
+            "executionCharacteristics": {
+                "description": "ExecutionCharacteristics"
+            },
+            "externalActionName": {
+                "description": "String"
+            },
+            "externalActionUrl": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "Float"
+            },
+            "marketID": {
+                "description": "ID"
+            },
+            "newEntity": {
+                "description": "turbo_NewEntity"
+            },
+            "newLocation": {
+                "description": "turbo_NewLocation"
+            },
+            "newValue": {
+                "description": "Float"
+            },
+            "policy": {
+                "description": "JSON"
+            },
+            "prerequisites": {
+                "description": "[String]"
+            },
+            "prioritizedAutomationOpportunities": {
+                "description": "[String]"
+            },
+            "relatedActionsCountByType": {
+                "description": "RelatedActionsCountByType"
+            },
+            "relatedSettingsPolicies": {
+                "description": "JSON"
+            },
+            "reservedInstance": {
+                "description": "JSON"
+            },
+            "reservedInstancePlatform": {
+                "description": "String"
+            },
+            "resizeAttribute": {
+                "description": "turbo_ResizeAttribute"
+            },
+            "risk": {
+                "description": "turbo_Risk"
+            },
+            "source": {
+                "description": "turbo_ActionSource"
+            },
+            "stats": {
+                "description": "[turbo_StatsEntry!]"
+            },
+            "target": {
+                "description": "turbo_Target"
+            },
+            "template": {
+                "description": "turbo_Template"
+            },
+            "updateTime": {
+                "description": "DateTime"
+            },
+            "uuid": {
+                "description": "ID"
+            },
+            "valueUnits": {
+                "description": "String"
+            },
+            "virtualDisks": {
+                "description": "[turbo_VirtualDisksEntry!]"
+            },
+            "className": {
+                "description": "String"
+            },
+            "connectedEntities": {
+                "description": "[turbo_ConnectedEntitiesEntry!]"
+            },
+            "consumers": {
+                "description": "[turbo_ConsumersEntry!]"
+            },
+            "costPrice": {
+                "description": "Float"
+            },
+            "discoveredBy": {
+                "description": "turbo_DiscoveredBy"
+            },
+            "environmentType": {
+                "description": "turbo_EnvironmentTypes"
+            },
+            "numRelatedVMs": {
+                "description": "Int"
+            },
+            "providers": {
+                "description": "[turbo_ProvidersEntry!]"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "severityBreakdown": {
+                "description": "turbo_SeverityBreakdown"
+            },
+            "staleness": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "JSON"
+            },
+            "vendorIds": {
+                "description": "JSON"
+            }
+        }
+    },
+    "turbo_NewEntity": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_NewLocation": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_ResizeAttribute": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_Risk": {
+        "description": "",
+        "fields": {
+            "description": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "Float"
+            },
+            "reasonCommodities": {
+                "description": "[String]"
+            },
+            "severity": {
+                "description": "turbo_Severity"
+            },
+            "subCategory": {
+                "description": "String"
+            }
+        }
+    },
+    "turbo_ActionSource": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_Target": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_Template": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_StatsEntry": {
+        "description": "",
+        "fields": {
+            "capacity": {
+                "description": "turbo_Capacity"
+            },
+            "filters": {
+                "description": "[turbo_FiltersEntry!]"
+            },
+            "name": {
+                "description": "String"
+            },
+            "relatedEntity": {
+                "description": "turbo_RelatedEntity"
+            },
+            "units": {
+                "description": "String"
+            },
+            "value": {
+                "description": "Int"
+            },
+            "values": {
+                "description": "turbo_Values"
+            }
+        }
+    },
+    "turbo_FiltersEntry": {
+        "description": "",
+        "fields": {
+            "displayName": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            }
+        }
+    },
+    "turbo_RelatedEntity": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_Values": {
+        "description": "",
+        "fields": {
+            "avg": {
+                "description": "Int"
+            },
+            "max": {
+                "description": "Int"
+            },
+            "min": {
+                "description": "Int"
+            },
+            "total": {
+                "description": "Int"
+            }
+        }
+    },
+    "turbo_Capacity": {
+        "description": "",
+        "fields": {
+            "avg": {
+                "description": "Float"
+            },
+            "max": {
+                "description": "Float"
+            },
+            "min": {
+                "description": "Float"
+            },
+            "total": {
+                "description": "Float"
+            }
+        }
+    },
+    "turbo_EnvironmentTypes": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_SearchOrderBy": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_OrderBy": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_ActionMode": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_ActionSchedule": {
+        "description": "",
+        "fields": {
+            "acceptedByUserForMaintenanceWindow": {
+                "description": "Boolean"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "mode": {
+                "description": "String"
+            },
+            "nextOccurrence": {
+                "description": "DateTime"
+            },
+            "nextOccurrenceTimestamp": {
+                "description": "Float"
+            },
+            "timeZoneId": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID"
+            }
+        }
+    },
+    "turbo_ActionState": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_ActionType": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_DiscoveredBy": {
+        "description": "",
+        "fields": {
+            "category": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "isProbeRegistered": {
+                "description": "Boolean"
+            },
+            "readonly": {
+                "description": "Boolean"
+            },
+            "subType": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID"
+            }
+        }
+    },
+    "turbo_CurrentEntity": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_CurrentLocation": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_ConnectedEntitiesEntry": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_ConsumersEntry": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_BusinessAccount": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_DataCenter": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_Provider": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_Severity": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_RelatedActionsCountByType": {
+        "description": "",
+        "fields": {
+            "BLOCKED_BY": {
+                "description": "Int"
+            },
+            "BLOCKING": {
+                "description": "Int"
+            },
+            "CAUSED_BY": {
+                "description": "Int"
+            },
+            "CAUSING": {
+                "description": "Int"
+            },
+            "NONE": {
+                "description": "Int"
+            }
+        }
+    },
+    "PageInfo": {
+        "description": "",
+        "fields": {
+            "hasNextPage": {
+                "description": "Boolean!"
+            },
+            "hasPreviousPage": {
+                "description": "Boolean!"
+            },
+            "startCursor": {
+                "description": "String"
+            },
+            "endCursor": {
+                "description": "String"
+            }
+        }
+    }
+}

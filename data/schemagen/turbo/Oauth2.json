@@ -1,0 +1,38 @@
+{
+    "Client": {
+        "description": "",
+        "fields": {
+            "clientId": {
+                "description": "String!"
+            },
+            "clientName": {
+                "description": "String!"
+            },
+            "grantTypes": {
+                "description": "String"
+            },
+            "clientAuthenticationMethods": {
+                "description": "String"
+            },
+            "scopes": {
+                "description": "String"
+            },
+            "audience": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "tokenSettings": {
+                "description": "String"
+            },
+            "clientSecret": {
+                "description": "String"
+            }
+        }
+    },
+    "Mutation": {
+        "description": "",
+        "fields": {}
+    }
+}

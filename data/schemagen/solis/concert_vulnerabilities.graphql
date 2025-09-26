@@ -1,0 +1,115 @@
+type ConcertVulnerabilityCollection {
+  filter: String
+  pageNumber: Int
+  pageSize: Int
+  search: String
+  severity: String
+  showAssociations: String
+  sortBy: String
+  sortDirection: concert_SortDirection
+  cves: [ConcertVulnerability]
+}
+
+type ConcertVulnerability {
+  accessPointCount: Int
+  aliases: [String]
+  applicationCount: Int
+  associations: ConcertVulnerabilityAssociations
+  comment: String
+  componentId: String
+  componentType: concert_ComponentType
+  customScore: Float
+  cve: String
+  cvss: Float
+  deprioritizedFindings: Int
+  description: String
+  exceptionsRequested: Int
+  exceptionsRequestedCount: String
+  findings: [ConcertVulnerabilityAssociationComponent]
+  hasExceptionsRequested: Boolean
+  hasOpenTickets: Boolean
+  hasUnassessedFindings: Boolean
+  highestFindingPriority: String
+  highestFindingRiskScore: Int
+  openTickets: Int
+  osvResponseMessage: String
+  packageName: String
+  packageType: String
+  packageVersion: String
+  priority1Findings: Int
+  priority2Findings: Int
+  priority3Findings: Int
+  relatedCves: [String]
+  severity: String
+  state: concert_AssessmentState
+  totalFindings: Int
+  unassessedFindings: Int
+  vector: String
+  vulnerabilityFindingsId: String
+  wxDetails: String
+  wxRecommendation: String
+}
+
+type ConcertVulnerabilityAssociations {
+  buildArtifacts: [ConcertAssociatedBuildArtifacts]
+}
+
+type ConcertAssociatedBuildArtifacts {
+  digest: String
+  id: String
+  name: String
+  tag: String
+  type: String
+}
+
+type concert_ComponentType {
+  // Define fields here if needed
+}
+
+type concert_SortDirection {
+  // Define fields here if needed
+}
+
+type concert_AssessmentState {
+  // Define fields here if needed
+}
+
+type concert_SourceEntityType {
+  // Define fields here if needed
+}
+
+type concert_AssessmentCustomDetails {
+  comments: String
+  complexity: String
+  effort: String
+  guidance: String
+}
+
+type concert_IssueLink {
+  assignees: [String!]!
+  hasIssueUpdated: Boolean
+  issueId: String!
+  labels: [String!]!
+  system: String!
+  systemStatus: String!
+  url: String!
+}
+
+type concert_HistoryDetails {
+  comment: String
+  state: String
+  timestamp: Int
+  updatedBy: String
+}
+
+type concert_Issue {
+  comment: String
+  fixedOn: Int
+  id: String
+  idType: String
+  issueLink: concert_IssueLink
+  lastUpdatedBy: String
+  lastUpdatedOn: Int
+  openedOn: Int
+  status: String
+}

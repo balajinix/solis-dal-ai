@@ -1,0 +1,532 @@
+{
+    "GetSchedule": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "startDate": {
+                "description": "String!"
+            },
+            "endDate": {
+                "description": "String!"
+            },
+            "startTime": {
+                "description": "String!"
+            },
+            "endTime": {
+                "description": "String!"
+            },
+            "recurrence": {
+                "description": "String"
+            },
+            "timeZone": {
+                "description": "String"
+            },
+            "nextOccurrence": {
+                "description": "String"
+            },
+            "nextOccurrenceTimestamp": {
+                "description": "String"
+            },
+            "remaingTimeActiveInMs": {
+                "description": "String"
+            }
+        }
+    },
+    "AddSchedule": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "startDate": {
+                "description": "String!"
+            },
+            "endDate": {
+                "description": "String!"
+            },
+            "startTime": {
+                "description": "String!"
+            },
+            "endTime": {
+                "description": "String!"
+            },
+            "recurrence": {
+                "description": "String"
+            },
+            "timeZone": {
+                "description": "String"
+            },
+            "nextOccurrence": {
+                "description": "String"
+            },
+            "nextOccurrenceTimestamp": {
+                "description": "String"
+            },
+            "remaingTimeActiveInMs": {
+                "description": "String"
+            }
+        }
+    },
+    "EditSchedule": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "startDate": {
+                "description": "String"
+            },
+            "endDate": {
+                "description": "String"
+            },
+            "startTime": {
+                "description": "String"
+            },
+            "endTime": {
+                "description": "String"
+            },
+            "recurrence": {
+                "description": "String"
+            },
+            "timeZone": {
+                "description": "String"
+            },
+            "nextOccurrence": {
+                "description": "String"
+            },
+            "nextOccurrenceTimestamp": {
+                "description": "String"
+            },
+            "remaingTimeActiveInMs": {
+                "description": "String"
+            }
+        }
+    },
+    "DeleteSchedule": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "GetActionsToBeExecutedInSchedule": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "actionImpactID": {
+                "description": "String"
+            },
+            "marketID": {
+                "description": "String"
+            },
+            "createTime": {
+                "description": "String"
+            },
+            "updateTime": {
+                "description": "String"
+            },
+            "clearTime": {
+                "description": "String"
+            },
+            "actionType": {
+                "description": "String"
+            },
+            "actionState": {
+                "description": "String"
+            },
+            "actionMode": {
+                "description": "String"
+            },
+            "userName": {
+                "description": "String"
+            },
+            "details": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "String"
+            },
+            "target": {
+                "description": "Target"
+            },
+            "currentEntity": {
+                "description": "Entity"
+            },
+            "newEntity": {
+                "description": "Entity"
+            },
+            "currentValue": {
+                "description": "String"
+            },
+            "newValue": {
+                "description": "String"
+            },
+            "valueUnits": {
+                "description": "String"
+            },
+            "resizeAttribute": {
+                "description": "String"
+            },
+            "template": {
+                "description": "Template"
+            },
+            "risk": {
+                "description": "Risk"
+            },
+            "prerequisites": {
+                "description": "String"
+            },
+            "prioritizedAutomationOpportunities": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "[Stat!]!"
+            },
+            "progress": {
+                "description": "String"
+            },
+            "currentLocation": {
+                "description": "Location"
+            },
+            "newLocation": {
+                "description": "Location"
+            },
+            "virtualDisks": {
+                "description": "[VirtualDisk!]!"
+            },
+            "policy": {
+                "description": "Policy"
+            },
+            "relatedSettingsPolicies": {
+                "description": "[RelatedSettingsPolicy!]!"
+            },
+            "actionSchedule": {
+                "description": "Schedule"
+            },
+            "compoundActions": {
+                "description": "String"
+            },
+            "reservedInstance": {
+                "description": "ReservedInstance"
+            },
+            "reservedInstancePlatform": {
+                "description": "String"
+            },
+            "externalActionName": {
+                "description": "String"
+            },
+            "externalActionUrl": {
+                "description": "String"
+            },
+            "executionStatus": {
+                "description": "ExecutionStatus"
+            },
+            "executionCharacteristics": {
+                "description": "ExecutionCharacteristics"
+            },
+            "entityCharacteristics": {
+                "description": "String"
+            },
+            "source": {
+                "description": "String"
+            },
+            "actionID": {
+                "description": "String"
+            }
+        }
+    },
+    "GetPoliciesUsingTheSchedule": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String!"
+            },
+            "scopes": {
+                "description": "[Scope!]!"
+            },
+            "settingsManagers": {
+                "description": "[SettingsManager!]!"
+            },
+            "schedule": {
+                "description": "Schedule"
+            },
+            "disabled": {
+                "description": "String"
+            },
+            "note": {
+                "description": "String"
+            },
+            "readOnly": {
+                "description": "Boolean"
+            },
+            "default": {
+                "description": "String"
+            }
+        }
+    },
+    "Link": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String!"
+            },
+            "href": {
+                "description": "String!"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Target": {
+        "description": "",
+        "fields": {}
+    },
+    "Entity": {
+        "description": "",
+        "fields": {}
+    },
+    "Template": {
+        "description": "",
+        "fields": {}
+    },
+    "Risk": {
+        "description": "",
+        "fields": {}
+    },
+    "Schedule": {
+        "description": "",
+        "fields": {}
+    },
+    "Policy": {
+        "description": "",
+        "fields": {}
+    },
+    "RelatedSettingsPolicy": {
+        "description": "",
+        "fields": {}
+    },
+    "Scope": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "membersCount": {
+                "description": "String"
+            },
+            "entitiesCount": {
+                "description": "String"
+            },
+            "costPrice": {
+                "description": "String"
+            },
+            "groupType": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "scope": {
+                "description": "String"
+            },
+            "isStatic": {
+                "description": "Boolean"
+            },
+            "logicalOperator": {
+                "description": "String"
+            },
+            "criteriaList": {
+                "description": "String"
+            },
+            "memberUuidList": {
+                "description": "String"
+            },
+            "realtimeMarketReference": {
+                "description": "String"
+            },
+            "stats": {
+                "description": "String"
+            },
+            "temporary": {
+                "description": "Boolean"
+            },
+            "activeEntitiesCount": {
+                "description": "String"
+            },
+            "cloudType": {
+                "description": "String"
+            },
+            "source": {
+                "description": "Target"
+            },
+            "memberTypes": {
+                "description": "String"
+            },
+            "entityTypes": {
+                "description": "String"
+            },
+            "aspects": {
+                "description": "String"
+            },
+            "vendorIds": {
+                "description": "String"
+            },
+            "groupOrigin": {
+                "description": "String"
+            },
+            "targetType": {
+                "description": "String"
+            },
+            "groupClassName": {
+                "description": "String"
+            }
+        }
+    },
+    "SettingsManager": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "category": {
+                "description": "String"
+            },
+            "settings": {
+                "description": "[Setting!]!"
+            }
+        }
+    },
+    "Setting": {
+        "description": "",
+        "fields": {}
+    },
+    "ExecutionStatus": {
+        "description": "",
+        "fields": {
+            "progress": {
+                "description": "String"
+            }
+        }
+    },
+    "ExecutionCharacteristics": {
+        "description": "",
+        "fields": {}
+    },
+    "Stat": {
+        "description": "",
+        "fields": {}
+    },
+    "VirtualDisk": {
+        "description": "",
+        "fields": {}
+    },
+    "ReservedInstance": {
+        "description": "",
+        "fields": {}
+    }
+}

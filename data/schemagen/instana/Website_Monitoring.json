@@ -1,0 +1,355 @@
+{
+    "GetBeaconGroup": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String!"
+            },
+            "updatedAt": {
+                "description": "String!"
+            }
+        }
+    },
+    "GetBeacon": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String!"
+            },
+            "updatedAt": {
+                "description": "String!"
+            },
+            "beaconGroupId": {
+                "description": "ID!"
+            }
+        }
+    },
+    "GetWebsiteTagCatalog": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String!"
+            },
+            "updatedAt": {
+                "description": "String!"
+            }
+        }
+    },
+    "GetWebsiteCatalogMetrics": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "websiteId": {
+                "description": "ID!"
+            },
+            "pageViews": {
+                "description": "Int!"
+            },
+            "uniqueVisitors": {
+                "description": "Int!"
+            },
+            "bounceRate": {
+                "description": "Float!"
+            },
+            "averageSessionDuration": {
+                "description": "Float!"
+            },
+            "createdAt": {
+                "description": "String!"
+            },
+            "updatedAt": {
+                "description": "String!"
+            }
+        }
+    },
+    "GetWebsiteTag": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String!"
+            },
+            "updatedAt": {
+                "description": "String!"
+            },
+            "websiteId": {
+                "description": "ID!"
+            }
+        }
+    },
+    "GetWebsite": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "domain": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String!"
+            },
+            "updatedAt": {
+                "description": "String!"
+            },
+            "geoLocationConfiguration": {
+                "description": "GetWebsiteGeoLocationConfiguration"
+            },
+            "iPMaskingConfiguration": {
+                "description": "GetWebsiteIpMaskingConfiguration"
+            },
+            "geomappingRules": {
+                "description": "[GetWebsiteGeomappingRule!]!"
+            },
+            "sourceMapUploadConfiguration": {
+                "description": "GetWebsiteSourceMapUploadConfiguration"
+            },
+            "tags": {
+                "description": "[GetWebsiteTag!]!"
+            },
+            "metrics": {
+                "description": "[GetWebsiteCatalogMetrics!]!"
+            }
+        }
+    },
+    "GetWebsiteGeoLocationConfiguration": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "countryCode": {
+                "description": "String!"
+            },
+            "city": {
+                "description": "String"
+            },
+            "region": {
+                "description": "String"
+            },
+            "latitude": {
+                "description": "Float!"
+            },
+            "longitude": {
+                "description": "Float!"
+            }
+        }
+    },
+    "GetWebsiteGeomappingRule": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "source": {
+                "description": "String!"
+            },
+            "target": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String!"
+            },
+            "updatedAt": {
+                "description": "String!"
+            }
+        }
+    },
+    "GetWebsiteIpMaskingConfiguration": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "enabled": {
+                "description": "Boolean!"
+            },
+            "mask": {
+                "description": "String"
+            }
+        }
+    },
+    "GetWebsiteSourceMapUploadConfiguration": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "enabled": {
+                "description": "Boolean!"
+            },
+            "uploadUrl": {
+                "description": "String!"
+            }
+        }
+    },
+    "GetBeaconMetrics": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "websiteId": {
+                "description": "ID!"
+            },
+            "beaconId": {
+                "description": "ID!"
+            },
+            "pageViews": {
+                "description": "Int!"
+            },
+            "uniqueVisitors": {
+                "description": "Int!"
+            },
+            "bounceRate": {
+                "description": "Float!"
+            },
+            "averageSessionDuration": {
+                "description": "Float!"
+            },
+            "createdAt": {
+                "description": "String!"
+            },
+            "updatedAt": {
+                "description": "String!"
+            }
+        }
+    },
+    "GetPageLoad": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "websiteId": {
+                "description": "ID!"
+            },
+            "beaconId": {
+                "description": "ID!"
+            },
+            "startTime": {
+                "description": "Float!"
+            },
+            "firstContentfulPaint": {
+                "description": "Float!"
+            },
+            "firstInputDelay": {
+                "description": "Float!"
+            },
+            "largestContentfulPaint": {
+                "description": "Float!"
+            },
+            "cumulativeLayoutShift": {
+                "description": "Float!"
+            },
+            "totalBlockingTime": {
+                "description": "Float!"
+            },
+            "speedIndex": {
+                "description": "Float!"
+            },
+            "createdAt": {
+                "description": "String!"
+            },
+            "updatedAt": {
+                "description": "String!"
+            }
+        }
+    },
+    "GetBeaconMetricsV2": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "websiteId": {
+                "description": "ID!"
+            },
+            "beaconId": {
+                "description": "ID!"
+            },
+            "pageViews": {
+                "description": "Int!"
+            },
+            "uniqueVisitors": {
+                "description": "Int!"
+            },
+            "bounceRate": {
+                "description": "Float!"
+            },
+            "averageSessionDuration": {
+                "description": "Float!"
+            },
+            "startTime": {
+                "description": "Float!"
+            },
+            "firstContentfulPaint": {
+                "description": "Float!"
+            },
+            "firstInputDelay": {
+                "description": "Float!"
+            },
+            "largestContentfulPaint": {
+                "description": "Float!"
+            },
+            "cumulativeLayoutShift": {
+                "description": "Float!"
+            },
+            "totalBlockingTime": {
+                "description": "Float!"
+            },
+            "speedIndex": {
+                "description": "Float!"
+            },
+            "createdAt": {
+                "description": "String!"
+            },
+            "updatedAt": {
+                "description": "String!"
+            }
+        }
+    }
+}

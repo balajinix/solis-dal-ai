@@ -1,0 +1,55 @@
+{
+    "ConcertVulnerabilitiesCveHighlightSummary": {
+        "description": "",
+        "fields": {
+            "token": {
+                "description": "Secret"
+            },
+            "attentionRequired": {
+                "description": "Boolean"
+            },
+            "cves": {
+                "description": "ConcertCvesInfo"
+            }
+        }
+    },
+    "ConcertCvesInfo": {
+        "description": "",
+        "fields": {
+            "impactingPublicAccessPoints": {
+                "description": "Int"
+            },
+            "priority1": {
+                "description": "Int"
+            },
+            "totalFindings": {
+                "description": "Int"
+            },
+            "totalImpactedApplications": {
+                "description": "Int"
+            },
+            "totalImpactedEnvironments": {
+                "description": "Int"
+            },
+            "totalImpactedPublicAccessPoints": {
+                "description": "Int"
+            },
+            "totalUnique": {
+                "description": "Int"
+            },
+            "withExceptionsRequested": {
+                "description": "Int"
+            },
+            "withOpenTickets": {
+                "description": "Int"
+            },
+            "withUnassessedFindings": {
+                "description": "Int"
+            }
+        }
+    },
+    "Secret": {
+        "description": "",
+        "fields": {}
+    }
+}

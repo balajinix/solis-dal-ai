@@ -1,0 +1,4 @@
+  {
+    "endpoint": "api/instana",
+    "configuration": "./configurations"
+  }

@@ -1,0 +1,385 @@
+{
+    "Use Instana Probe to get Instana entities and convert them into Turbo entities.": [
+        {
+            "step": 1,
+            "description": "Get Instana Applications",
+            "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/applications",
+            "payload": {
+                "applicationBoundaryScope": "ALL",
+                "pagination": {
+                    "page": 1,
+                    "pageSize": 200
+                },
+                "timeFrame": {
+                    "windowSize": 600000,
+                    "to": 1741339500000
+                },
+                "metrics": [
+                    {
+                        "metric": "calls",
+                        "aggregation": "SUM"
+                    },
+                    {
+                        "metric": "latency",
+                        "aggregation": "SUM"
+                    }
+                ]
+            }
+        },
+        {
+            "step": 3,
+            "description": "Get snapshot metrics for each supported plugin",
+            "rest_example": "POST https://poc-turbonomic.instana.io/api/infrastructure-monitoring/analyze/entities",
+            "payload": {
+                "type": "host",
+                "pagination": {
+                    "retrievalSize": 200
+                },
+                "metrics": [
+                    {
+                        "metric": "cpu.used",
+                        "aggregation": "MEAN",
+                        "granularity": 120000
+                    },
+                    {
+                        "metric": "memory.used",
+                        "aggregation": "MEAN",
+                        "granularity": 120000
+                    }
+                ],
+                "timeFrame": {
+                    "windowSize": 600000,
+                    "to": 1741339320000
+                },
+                "tagFilterExpression": {
+                    "type": "TAG_FILTER",
+                    "entity": "NOT_APPLICABLE",
+                    "name": "label",
+                    "operator": "NOT_EMPTY",
+                    "value": ""
+                }
+            }
+        },
+        {
+            "step": 4,
+            "description": "Get SLI",
+            "rest_example": "GET https://poc-turbonomic.instana.io/api/settings/v2/sli"
+        },
+        {
+            "step": 5,
+            "description": "Get Services for each Instana Application (Prerequisite: Applications)",
+            "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/services?includeSnapshotIds=true",
+            "payload": {
+                "applicationBoundaryScope": "ALL",
+                "pagination": {
+                    "page": 1,
+                    "pageSize": 200
+                },
+                "timeFrame": {
+                    "windowSize": 600000,
+                    "to": 1741339440000
+                },
+                "metrics": [
+                    {
+                        "metric": "calls",
+                        "aggregation": "SUM"
+                    },
+                    {
+                        "metric": "latency",
+                        "aggregation": "SUM"
+                    }
+                ],
+                "applicationId": "xfbzwMBqQVq6yJZMx1uxJQ"
+            }
+        },
+        {
+            "step": 6,
+            "description": "Get Endpoints for each Instana Application (Prerequisite: Applications)",
+            "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/endpoints",
+            "payload": {
+                "applicationBoundaryScope": "ALL",
+                "pagination": {
+                    "page": 1,
+                    "pageSize": 200
+                },
+                "timeFrame": {
+                    "windowSize": 600000,
+                    "to": 1741339440000
+                },
+                "metrics": [
+                    {
+                        "metric": "calls",
+                        "aggregation": "SUM"
+                    },
+                    {
+                        "metric": "latency",
+                        "aggregation": "SUM"
+                    }
+                ],
+                "applicationId": "NorTmaIZRrWcvlMcyUPA"
+            }
+        },
+        {
+            "step": 7,
+            "description": "Get Process Calls for each Instana Application (Prerequisite: Applications and Snapshots)",
+            "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/analyze/call-groups",
+            "payload": {
+                "group": {
+                    "groupbyTag": "process.snapshotId",
+                    "groupbyTagEntity": "DESTINATION"
+                },
+                "metrics": [
+                    {
+                        "metric": "calls",
+                        "aggregation": "SUM"
+                    },
+                    {
+                        "metric": "latency",
+                        "aggregation": "SUM"
+                    }
+                ],
+                "pagination": {
+                    "offset": 0,
+                    "retrievalSize": 200,
+                    "ingestionTime": 0
+                },
+                "tagFilterExpression": {
+                    "type": "EXPRESSION",
+                    "logicalOperator": "AND",
+                    "elements": [
+                        {
+                            "type": "TAG_FILTER",
+                            "entity": "DESTINATION",
+                            "name": "application.id",
+                            "operator": "EQUALS",
+                            "value": "0aHzQMLPRyujahhLgPeizg"
+                        },
+                        {
+                            "type": "EXPRESSION",
+                            "logicalOperator": "OR",
+                            "elements": [
+                                {
+                                    "type": "TAG_FILTER",
+                                    "entity": "DESTINATION",
+                                    "name": "process.snapshotId",
+                                    "operator": "EQUALS",
+                                    "value": "h08vPgBJajCFrJkA-5a4zHS_e9I"
+                                },
+                                {
+                                    "type": "TAG_FILTER",
+                                    "entity": "DESTINATION",
+                                    "name": "process.snapshotId",
+                                    "operator": "EQUALS",
+                                    "value": "2X6bMR-aFe6z-SoJozB7-2bmmgU"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "Tell me which active vulnerabilities related to container images my applications run time may have?": [
+        {
+            "step": 1,
+            "description": "Get vulnerabilities related to container images",
+            "rest_example": "GET https://ibmdemo-instanaibm.instana.io/core/api/v1/vulnerability/cves"
+        }
+    ],
+    "Get snapshot metrics for each supported plugin": [
+	{
+            "step": 1,
+            "description": "Get snapshot metrics for each supported plugin",
+            "rest_example": "POST https://poc-turbonomic.instana.io/api/infrastructure-monitoring/analyze/entities",
+            "payload": {
+                "type": "host",
+                "pagination": {
+                    "retrievalSize": 200
+                },
+                "metrics": [
+                    {
+                        "metric": "cpu.used",
+                        "aggregation": "MEAN",
+                        "granularity": 120000
+                    },
+                    {
+                        "metric": "memory.used",
+                        "aggregation": "MEAN",
+                        "granularity": 120000
+                    }
+                ],
+                "timeFrame": {
+                    "windowSize": 600000,
+                    "to": 1741339320000
+                },
+                "tagFilterExpression": {
+                    "type": "TAG_FILTER",
+                    "entity": "NOT_APPLICABLE",
+                    "name": "label",
+                    "operator": "NOT_EMPTY",
+                    "value": ""
+                }
+            }
+	}
+    ],
+    "Get Instana Applications": [
+        {
+            "step": 1,
+            "description": "Get Instana Applications",
+            "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/applications",
+            "payload": {
+                "applicationBoundaryScope": "ALL",
+                "pagination": {
+                    "page": 1,
+                    "pageSize": 200
+                },
+                "timeFrame": {
+                    "windowSize": 600000,
+                    "to": 1741339500000
+                },
+                "metrics": [
+                    {
+                        "metric": "calls",
+                        "aggregation": "SUM"
+                    },
+                    {
+                        "metric": "latency",
+                        "aggregation": "SUM"
+                    }
+                ]
+            }
+        }
+    ],
+    "Show all active CVEs": [],
+    "Show all applications and calls affected by a particular CVE": [],
+    "Show all vulnerabilities for a specific entity/container": [],
+    "Get Endpoints for each Instana Application (Prerequisite: Applications)": [
+        {
+            "step": 6,
+            "description": "Get Endpoints for each Instana Application (Prerequisite: Applications)",
+            "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/endpoints",
+            "payload": {
+                "applicationBoundaryScope": "ALL",
+                "pagination": {
+                    "page": 1,
+                    "pageSize": 200
+                },
+                "timeFrame": {
+                    "windowSize": 600000,
+                    "to": 1741339440000
+                },
+                "metrics": [
+                    {
+                        "metric": "calls",
+                        "aggregation": "SUM"
+                    },
+                    {
+                        "metric": "latency",
+                        "aggregation": "SUM"
+                    }
+                ],
+                "applicationId": "NorTmaIZRrWcvlMcyUPA"
+            }
+        }
+    ],
+    "Show all vulnerabilities for a specific application.": [],
+    "Show all entities/containers affected by CVEs (All Detections)": [],
+    "Get Services for each Instana Application (Prerequisite: Applications)": [
+        {
+            "step": 5,
+            "description": "Get Services for each Instana Application (Prerequisite: Applications)",
+            "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/metrics/services?includeSnapshotIds=true",
+            "payload": {
+                "applicationBoundaryScope": "ALL",
+                "pagination": {
+                    "page": 1,
+                    "pageSize": 200
+                },
+                "timeFrame": {
+                    "windowSize": 600000,
+                    "to": 1741339440000
+                },
+                "metrics": [
+                    {
+                        "metric": "calls",
+                        "aggregation": "SUM"
+                    },
+                    {
+                        "metric": "latency",
+                        "aggregation": "SUM"
+                    }
+                ],
+                "applicationId": "xfbzwMBqQVq6yJZMx1uxJQ"
+            }
+        }
+    ],
+    "Get SLI": [
+        {
+            "step": 1,
+            "description": "Get SLI",
+            "rest_example": "GET https://poc-turbonomic.instana.io/api/settings/v2/sli"
+        }
+    ],
+    "Get Process Calls for each Instana Application (Prerequisite: Applications and Snapshots)": [
+        {
+            "step": 1,
+            "description": "Get Process Calls for each Instana Application (Prerequisite: Applications and Snapshots)",
+            "rest_example": "POST https://poc-turbonomic.instana.io/api/application-monitoring/analyze/call-groups",
+            "payload": {
+                "group": {
+                    "groupbyTag": "process.snapshotId",
+                    "groupbyTagEntity": "DESTINATION"
+                },
+                "metrics": [
+                    {
+                        "metric": "calls",
+                        "aggregation": "SUM"
+                    },
+                    {
+                        "metric": "latency",
+                        "aggregation": "SUM"
+                    }
+                ],
+                "pagination": {
+                    "offset": 0,
+                    "retrievalSize": 200,
+                    "ingestionTime": 0
+                },
+                "tagFilterExpression": {
+                    "type": "EXPRESSION",
+                    "logicalOperator": "AND",
+                    "elements": [
+                        {
+                            "type": "TAG_FILTER",
+                            "entity": "DESTINATION",
+                            "name": "application.id",
+                            "operator": "EQUALS",
+                            "value": "0aHzQMLPRyujahhLgPeizg"
+                        },
+                        {
+                            "type": "EXPRESSION",
+                            "logicalOperator": "OR",
+                            "elements": [
+                                {
+                                    "type": "TAG_FILTER",
+                                    "entity": "DESTINATION",
+                                    "name": "process.snapshotId",
+                                    "operator": "EQUALS",
+                                    "value": "h08vPgBJajCFrJkA-5a4zHS_e9I"
+                                },
+                                {
+                                    "type": "TAG_FILTER",
+                                    "entity": "DESTINATION",
+                                    "name": "process.snapshotId",
+                                    "operator": "EQUALS",
+                                    "value": "2X6bMR-aFe6z-SoJozB7-2bmmgU"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "Show all entities/containers affected by a particular CVE": []
+}

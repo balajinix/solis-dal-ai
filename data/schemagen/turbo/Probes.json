@@ -1,0 +1,363 @@
+{
+    "GetallprobesConnection": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "total": {
+                "description": "Int"
+            },
+            "pageInfo": {
+                "description": "PageInfo"
+            },
+            "edges": {
+                "description": "[GetallprobesEdge]"
+            }
+        }
+    },
+    "GetallprobesEdge": {
+        "description": "",
+        "fields": {
+            "node": {
+                "description": "Getallprobes"
+            },
+            "cursor": {
+                "description": "String"
+            }
+        }
+    },
+    "Getallprobes": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "category": {
+                "description": "String"
+            },
+            "isProbeRegistered": {
+                "description": "String"
+            },
+            "uiCategory": {
+                "description": "String"
+            },
+            "identifyingFields": {
+                "description": "String"
+            },
+            "inputFields": {
+                "description": "[InputField]"
+            },
+            "lastValidated": {
+                "description": "String"
+            },
+            "status": {
+                "description": "String"
+            },
+            "derivedTargets": {
+                "description": "String"
+            },
+            "patchedTargets": {
+                "description": "[PatchedTarget]"
+            },
+            "parentTargets": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "subType": {
+                "description": "String"
+            },
+            "readonly": {
+                "description": "String"
+            },
+            "healthSummary": {
+                "description": "String"
+            }
+        }
+    },
+    "Links": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "PatchedTarget": {
+        "description": "",
+        "fields": {
+            "probeType": {
+                "description": "String"
+            },
+            "patchedFields": {
+                "description": "String"
+            }
+        }
+    },
+    "InputField": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            },
+            "defaultValue": {
+                "description": "String"
+            },
+            "isMandatory": {
+                "description": "String"
+            },
+            "isSecret": {
+                "description": "String"
+            },
+            "isMultiline": {
+                "description": "String"
+            },
+            "isTargetDisplayName": {
+                "description": "String"
+            },
+            "valueType": {
+                "description": "String"
+            },
+            "specificValueType": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "verificationRegex": {
+                "description": "String"
+            },
+            "groupProperties": {
+                "description": "String"
+            },
+            "allowedValues": {
+                "description": "String"
+            },
+            "dependencyKey": {
+                "description": "String"
+            },
+            "dependencyValue": {
+                "description": "String"
+            }
+        }
+    },
+    "Getprobe": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "className": {
+                "description": "String"
+            },
+            "id": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "category": {
+                "description": "String"
+            },
+            "error": {
+                "description": "String"
+            }
+        }
+    },
+    "Getallprobespecificprobeproperties": {
+        "description": "",
+        "fields": {
+            "name": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            }
+        }
+    },
+    "Putallprobespecificproperties": {
+        "description": "",
+        "fields": {
+            "name": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            }
+        }
+    },
+    "Getprobespecificprobeproperty": {
+        "description": "",
+        "fields": {
+            "probeId": {
+                "description": "String"
+            },
+            "targetId": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            }
+        }
+    },
+    "Putprobespecificproperty": {
+        "description": "",
+        "fields": {
+            "probeId": {
+                "description": "String"
+            },
+            "targetId": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            }
+        }
+    },
+    "Deleteprobespecificproperty": {
+        "description": "",
+        "fields": {
+            "probeId": {
+                "description": "String"
+            },
+            "targetId": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Getalltargetspecificprobeproperties": {
+        "description": "",
+        "fields": {
+            "name": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            }
+        }
+    },
+    "Putalltargetspecificproperties": {
+        "description": "",
+        "fields": {
+            "name": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            }
+        }
+    },
+    "Gettargetspecificprobeproperty": {
+        "description": "",
+        "fields": {
+            "probeId": {
+                "description": "String"
+            },
+            "targetId": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            }
+        }
+    },
+    "Puttargetspecificproperty": {
+        "description": "",
+        "fields": {
+            "probeId": {
+                "description": "String"
+            },
+            "targetId": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            }
+        }
+    },
+    "Deletetargetspecificproperty": {
+        "description": "",
+        "fields": {
+            "probeId": {
+                "description": "String"
+            },
+            "targetId": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    }
+}

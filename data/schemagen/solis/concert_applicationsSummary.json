@@ -1,0 +1,25 @@
+{
+    "ConcertAppComponentCount": {
+        "description": "",
+        "fields": {
+            "application_id": {
+                "description": "String!"
+            },
+            "token": {
+                "description": "Secret!"
+            },
+            "environments": {
+                "description": "Int!"
+            },
+            "images": {
+                "description": "Int!"
+            },
+            "libraries": {
+                "description": "Int!"
+            },
+            "source_repos": {
+                "description": "Int!"
+            }
+        }
+    }
+}

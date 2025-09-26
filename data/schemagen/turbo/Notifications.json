@@ -1,0 +1,194 @@
+{
+    "GetNotificationsResponse": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "logActionTime": {
+                "description": "String"
+            },
+            "targetSE": {
+                "description": "String"
+            },
+            "targetUuid": {
+                "description": "String"
+            },
+            "currentSE": {
+                "description": "String"
+            },
+            "currentSEUuid": {
+                "description": "String"
+            },
+            "newSE": {
+                "description": "String"
+            },
+            "newSEUuid": {
+                "description": "String"
+            },
+            "category": {
+                "description": "String"
+            },
+            "subCategory": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "shortDescription": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "count": {
+                "description": "String"
+            },
+            "total": {
+                "description": "String"
+            },
+            "user": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "String"
+            },
+            "reasonCommodities": {
+                "description": "[String!]"
+            },
+            "reasonCommodityRelationType": {
+                "description": "String"
+            },
+            "logDBId": {
+                "description": "String"
+            }
+        }
+    },
+    "Link": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String!"
+            },
+            "href": {
+                "description": "String!"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "GetNotificationByUuidResponse": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "[Link!]!"
+            },
+            "uuid": {
+                "description": "String!"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "logActionTime": {
+                "description": "String"
+            },
+            "targetSE": {
+                "description": "String"
+            },
+            "targetUuid": {
+                "description": "String"
+            },
+            "currentSE": {
+                "description": "String"
+            },
+            "currentSEUuid": {
+                "description": "String"
+            },
+            "newSE": {
+                "description": "String"
+            },
+            "newSEUuid": {
+                "description": "String"
+            },
+            "category": {
+                "description": "String"
+            },
+            "subCategory": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "shortDescription": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "severity": {
+                "description": "String"
+            },
+            "count": {
+                "description": "String"
+            },
+            "total": {
+                "description": "String"
+            },
+            "user": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "String"
+            },
+            "reasonCommodities": {
+                "description": "[String!]"
+            },
+            "reasonCommodityRelationType": {
+                "description": "String"
+            },
+            "logDBId": {
+                "description": "String"
+            }
+        }
+    }
+}

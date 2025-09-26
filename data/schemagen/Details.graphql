@@ -1,0 +1,73 @@
+```graphql
+"""
+The GetActionDetailsByUuids type represents the response structure for fetching action details by UUIDs.
+"""
+type GetActionDetailsByUuids {
+  """
+  A list of action details corresponding to the provided UUIDs.
+  """
+  actionDetails: [ActionDetail!]!
+}
+
+"""
+The ActionDetail type represents detailed information about a specific action.
+"""
+type ActionDetail {
+  """
+  The unique identifier for the action.
+  """
+  id: ID!
+
+  """
+  The name of the action.
+  """
+  name: String!
+
+  """
+  The description of the action.
+  """
+  description: String
+
+  """
+  The creation timestamp of the action.
+  """
+  createdAt: String
+
+  """
+  The last update timestamp of the action.
+  """
+  updatedAt: String
+
+  """
+  The UUID of the associated entity.
+  """
+  entityUuid: String!
+}
+```
+
+```graphql
+type Query {
+  """
+  Fetch a list of action details by multiple actionUuids.
+
+  Arguments:
+    uuids (String!): A list of action UUIDs to fetch details for.
+
+  @rest(
+    method: "GET",
+    url: "/api/Getactiondetailsbyuuids",
+    configuration: "default_config"
+  )
+  """
+  getActionDetailsByUuids(uuids: [String!]!): GetActionDetailsByUuids!
+}
+```
+
+Explanation:
+
+1. The field name `getActionDetailsByUuids` is clear and descriptive, reflecting the purpose of fetching action details by UUIDs.
+2. The argument `uuids` is typed as `[String!]!` to represent a non-nullable list of strings, which aligns with the REST endpoint's requirement for multiple UUIDs.
+3. The `@rest` directive is used to specify the HTTP method, URL, and configuration for the REST endpoint.
+4. The docstring provides a detailed explanation of the field's purpose, including the argument it accepts and its expected usage.
+
+This query field maps directly to the provided REST endpoint, allowing the GraphQL API to fetch action details by UUIDs in a type-safe manner.

@@ -1,0 +1,64 @@
+{
+    "Secret": {
+        "description": "",
+        "fields": {
+            "description": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "fields": {
+                "description": "JSON"
+            }
+        }
+    },
+    "concert_MostVulnerableApplication": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            },
+            "priority_1_findings": {
+                "description": "Int"
+            },
+            "priority_2_findings": {
+                "description": "Int"
+            },
+            "priority_3_findings": {
+                "description": "Int"
+            }
+        }
+    },
+    "concert_IDNamePair": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "concert_MostVulnerableApplicationCollection": {
+        "description": "",
+        "fields": {
+            "token": {
+                "description": "Secret"
+            },
+            "applications": {
+                "description": "[concert_MostVulnerableApplication]"
+            },
+            "most_priority_1_findings": {
+                "description": "concert_IDNamePair"
+            },
+            "most_total_findings": {
+                "description": "concert_IDNamePair"
+            }
+        }
+    }
+}

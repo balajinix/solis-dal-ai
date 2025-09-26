@@ -1,0 +1,276 @@
+{
+    "instana_entities_request_Input": {
+        "description": "",
+        "fields": {
+            "missingPlaceholder": {
+                "description": "String"
+            },
+            "order": {
+                "description": "instana_mutationInput_entities_input_order_Input"
+            },
+            "pagination": {
+                "description": "instana_mutationInput_entities_input_pagination_Input!"
+            },
+            "tagFilterExpression": {
+                "description": "instana_tagFilterExpressionElement_Input!"
+            },
+            "tags": {
+                "description": "[String]"
+            },
+            "timeFrame": {
+                "description": "instana_mutationInput_entities_input_timeFrame_Input!"
+            },
+            "type": {
+                "description": "String"
+            },
+            "metrics": {
+                "description": "[instana_mutationInput_entities_input_metrics_items_Input]"
+            }
+        }
+    },
+    "instana_mutation_entities_adjustedTimeframe": {
+        "description": "",
+        "fields": {
+            "to": {
+                "description": "instana_BigInt!"
+            },
+            "windowSize": {
+                "description": "instana_BigInt"
+            }
+        }
+    },
+    "instana_mutation_entities_items_items": {
+        "description": "",
+        "fields": {
+            "entityHealthInfo": {
+                "description": "instana_mutation_entities_items_items_entityHealthInfo"
+            },
+            "label": {
+                "description": "String"
+            },
+            "metrics": {
+                "description": "JSON"
+            },
+            "plugin": {
+                "description": "String"
+            },
+            "snapshotId": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "JSON"
+            },
+            "time": {
+                "description": "instana_BigInt"
+            }
+        }
+    },
+    "instana_mutation_entities_items_items_entityHealthInfo": {
+        "description": "",
+        "fields": {
+            "maxSeverity": {
+                "description": "instana_NonNegativeFloat"
+            },
+            "openIssues": {
+                "description": "[instana_mutation_manuallyCloseEvent_openIssues_items]!"
+            }
+        }
+    },
+    "instana_mutation_manuallyCloseEvent_openIssues_items": {
+        "description": "",
+        "fields": {
+            "end": {
+                "description": "instana_BigInt"
+            },
+            "endpointServiceId": {
+                "description": "instana_mutation_manuallyCloseEvent_endpointServiceId"
+            },
+            "entityId": {
+                "description": "instana_mutation_manuallyCloseEvent_entityId!"
+            },
+            "entityType": {
+                "description": "instana_mutation_manuallyCloseEvent_entityType"
+            },
+            "id": {
+                "description": "instana_mutation_manuallyCloseEvent_id!"
+            },
+            "metadata": {
+                "description": "JSON"
+            },
+            "metricAccessId": {
+                "description": "instana_mutation_manuallyCloseEvent_metricAccessId"
+            },
+            "plugin": {
+                "description": "instana_mutation_manuallyCloseEvent_plugin!"
+            },
+            "problem": {
+                "description": "instana_mutation_manuallyCloseEvent_problem"
+            },
+            "rca": {
+                "description": "JSON"
+            },
+            "start": {
+                "description": "instana_BigInt"
+            },
+            "state": {
+                "description": "instana_mutation_manuallyCloseEvent_state!"
+            },
+            "type": {
+                "description": "instana_mutation_manuallyCloseEvent_type!"
+            }
+        }
+    },
+    "instana_mutation_manuallyCloseEvent_problem": {
+        "description": "",
+        "fields": {
+            "fixSuggestion": {
+                "description": "instana_mutation_manuallyCloseEvent_problem_fixSuggestion"
+            },
+            "id": {
+                "description": "instana_mutation_manuallyCloseEvent_problem_id!"
+            },
+            "problemText": {
+                "description": "instana_mutation_manuallyCloseEvent_problem_problemText"
+            },
+            "severity": {
+                "description": "Int"
+            }
+        }
+    },
+    "instana_mutation_manuallyCloseEvent_problem_fixSuggestion": {
+        "description": "",
+        "fields": {}
+    },
+    "instana_mutation_manuallyCloseEvent_state": {
+        "description": "",
+        "fields": {}
+    },
+    "instana_mutation_manuallyCloseEvent_type": {
+        "description": "",
+        "fields": {}
+    },
+    "instana_tagFilterExpressionElement_Input": {
+        "description": "",
+        "fields": {
+            "operator": {
+                "description": "instana_tagOperator_Input"
+            },
+            "key": {
+                "description": "String"
+            },
+            "value": {
+                "description": "JSON"
+            },
+            "elements": {
+                "description": "[instana_tagFilterExpressionElement_Input!]"
+            },
+            "logicalOperator": {
+                "description": "instana_LogicalOperator"
+            },
+            "type": {
+                "description": "instana_tagFilterElementType_Input!"
+            },
+            "entity": {
+                "description": "instana_groupbyTagEntity"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "instana_tagOperator_Input": {
+        "description": "",
+        "fields": {}
+    },
+    "instana_LogicalOperator": {
+        "description": "",
+        "fields": {}
+    },
+    "instana_tagFilterElementType_Input": {
+        "description": "",
+        "fields": {}
+    },
+    "instana_groupbyTagEntity": {
+        "description": "",
+        "fields": {}
+    },
+    "instana_mutationInput_entities_input_order_Input": {
+        "description": "",
+        "fields": {
+            "collation": {
+                "description": "String"
+            },
+            "direction": {
+                "description": "instana_queryInput_getCallGroup_input_order_direction!"
+            },
+            "by": {
+                "description": "String!"
+            }
+        }
+    },
+    "instana_mutationInput_entities_input_pagination_Input": {
+        "description": "",
+        "fields": {
+            "cursor": {
+                "description": "JSON"
+            },
+            "retrievalSize": {
+                "description": "Int"
+            }
+        }
+    },
+    "instana_mutationInput_entities_input_timeFrame_Input": {
+        "description": "",
+        "fields": {
+            "to": {
+                "description": "instana_BigInt"
+            },
+            "windowSize": {
+                "description": "instana_BigInt"
+            }
+        }
+    },
+    "instana_mutationInput_entities_input_metrics_items_Input": {
+        "description": "",
+        "fields": {
+            "required": {
+                "description": "Boolean"
+            },
+            "aggregation": {
+                "description": "instana_mutationInput_entities_input_metrics_items_aggregation!"
+            },
+            "crossSeriesAggregation": {
+                "description": "instana_mutationInput_entities_input_metrics_items_crossSeriesAggregation"
+            },
+            "granularity": {
+                "description": "instana_BigInt"
+            },
+            "metric": {
+                "description": "String!"
+            },
+            "regex": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "instana_mutationInput_entities_input_metrics_items_aggregation": {
+        "description": "",
+        "fields": {}
+    },
+    "instana_mutationInput_entities_input_metrics_items_crossSeriesAggregation": {
+        "description": "",
+        "fields": {}
+    },
+    "instana_NonNegativeFloat": {
+        "description": "",
+        "fields": {}
+    },
+    "instana_BigInt": {
+        "description": "",
+        "fields": {}
+    },
+    "instana_queryInput_getCallGroup_input_order_direction": {
+        "description": "",
+        "fields": {}
+    }
+}

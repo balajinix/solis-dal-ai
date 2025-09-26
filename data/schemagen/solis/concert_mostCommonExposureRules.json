@@ -1,0 +1,31 @@
+{
+    "Secret": {
+        "description": "",
+        "fields": {}
+    },
+    "concert_MostCommonExposureRule": {
+        "description": "",
+        "fields": {
+            "frequency": {
+                "description": "Int!"
+            },
+            "priority": {
+                "description": "String!"
+            },
+            "rule_name": {
+                "description": "String!"
+            }
+        }
+    },
+    "concert_MostCommonExposureRules": {
+        "description": "",
+        "fields": {
+            "token": {
+                "description": "Secret!"
+            },
+            "exposure_rules": {
+                "description": "[concert_MostCommonExposureRule!]!"
+            }
+        }
+    }
+}

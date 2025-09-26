@@ -1,0 +1,7 @@
+schema
+  @sdl(
+    files: ["markets-actions.graphql"]
+    visibility: { expose: true, types: "Query|Mutation", fields: "[^_].*" }
+  ) {
+  query: Query
+}

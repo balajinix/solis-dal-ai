@@ -1,0 +1,364 @@
+{
+    "GetMobileAppBeaconGroupsQuery": {
+        "description": "",
+        "fields": {
+            "beaconGroups": {
+                "description": "[BeaconGroup]"
+            }
+        }
+    },
+    "GetMobileAppBeaconsQuery": {
+        "description": "",
+        "fields": {
+            "beacons": {
+                "description": "[Beacon]"
+            }
+        }
+    },
+    "GetMobileAppTagCatalogQuery": {
+        "description": "",
+        "fields": {
+            "tagCatalog": {
+                "description": "[Tag]"
+            }
+        }
+    },
+    "GetMobileAppMetricCatalogQuery": {
+        "description": "",
+        "fields": {
+            "metricCatalog": {
+                "description": "[Metric]"
+            }
+        }
+    },
+    "GetAllMobileAppCatalogTagsQuery": {
+        "description": "",
+        "fields": {
+            "tags": {
+                "description": "[Tag]"
+            }
+        }
+    },
+    "GetMobileAppConfigQuery": {
+        "description": "",
+        "fields": {
+            "config": {
+                "description": "MobileAppConfig"
+            }
+        }
+    },
+    "PostMobileAppConfigMutation": {
+        "description": "",
+        "fields": {
+            "createOrUpdateConfig": {
+                "description": "MobileAppConfig"
+            }
+        }
+    },
+    "DeleteMobileAppConfigMutation": {
+        "description": "",
+        "fields": {
+            "deleteConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "RenameMobileAppConfigMutation": {
+        "description": "",
+        "fields": {
+            "renameConfig": {
+                "description": "MobileAppConfig"
+            }
+        }
+    },
+    "GetMobileAppGeolocationConfigurationQuery": {
+        "description": "",
+        "fields": {
+            "geolocationConfig": {
+                "description": "GeolocationConfig"
+            }
+        }
+    },
+    "UpdateMobileAppGeolocationConfigurationMutation": {
+        "description": "",
+        "fields": {
+            "updateGeolocationConfig": {
+                "description": "GeolocationConfig"
+            }
+        }
+    },
+    "GetMobileAppGeomappingRulesQuery": {
+        "description": "",
+        "fields": {
+            "geomappingRules": {
+                "description": "[GeomappingRule]"
+            }
+        }
+    },
+    "SetMobileAppGeomappingRulesMutation": {
+        "description": "",
+        "fields": {
+            "setGeomappingRules": {
+                "description": "[GeomappingRule]"
+            }
+        }
+    },
+    "GetMobileAppIPMaskingConfigurationQuery": {
+        "description": "",
+        "fields": {
+            "ipMaskingConfig": {
+                "description": "IPMaskingConfig"
+            }
+        }
+    },
+    "UpdateMobileAppIPMaskingConfigurationMutation": {
+        "description": "",
+        "fields": {
+            "updateIPMaskingConfig": {
+                "description": "IPMaskingConfig"
+            }
+        }
+    },
+    "GetMobileAppBeaconMetricsQuery": {
+        "description": "",
+        "fields": {
+            "beaconMetrics": {
+                "description": "[BeaconMetric]"
+            }
+        }
+    },
+    "GetMobileAppBeaconMetricsV2Query": {
+        "description": "",
+        "fields": {
+            "beaconMetricsV2": {
+                "description": "[BeaconMetricV2]"
+            }
+        }
+    },
+    "GetSessionQuery": {
+        "description": "",
+        "fields": {
+            "session": {
+                "description": "Session"
+            }
+        }
+    },
+    "MobileAppConfig": {
+        "description": "",
+        "fields": {
+            "data": {
+                "description": "String"
+            }
+        }
+    },
+    "BeaconGroup": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "beacons": {
+                "description": "[Beacon]"
+            }
+        }
+    },
+    "Beacon": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "type": {
+                "description": "BeaconType!"
+            },
+            "location": {
+                "description": "Location"
+            },
+            "tags": {
+                "description": "[Tag]"
+            }
+        }
+    },
+    "Tag": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            }
+        }
+    },
+    "Metric": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "type": {
+                "description": "MetricType!"
+            }
+        }
+    },
+    "GeolocationConfig": {
+        "description": "",
+        "fields": {
+            "enabled": {
+                "description": "Boolean!"
+            },
+            "accuracy": {
+                "description": "Int"
+            },
+            "timeout": {
+                "description": "Int"
+            }
+        }
+    },
+    "GeomappingRule": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "type": {
+                "description": "GeomappingRuleType!"
+            },
+            "config": {
+                "description": "GeomappingRuleConfig"
+            }
+        }
+    },
+    "IPMaskingConfig": {
+        "description": "",
+        "fields": {
+            "enabled": {
+                "description": "Boolean!"
+            },
+            "maskingType": {
+                "description": "IPMaskingType!"
+            },
+            "maskingValue": {
+                "description": "String"
+            }
+        }
+    },
+    "BeaconMetric": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "type": {
+                "description": "BeaconMetricType!"
+            },
+            "value": {
+                "description": "Float"
+            }
+        }
+    },
+    "BeaconMetricV2": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "type": {
+                "description": "BeaconMetricTypeV2!"
+            },
+            "value": {
+                "description": "Float"
+            }
+        }
+    },
+    "Session": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "startTime": {
+                "description": "String!"
+            },
+            "endTime": {
+                "description": "String"
+            },
+            "user": {
+                "description": "User"
+            },
+            "beacons": {
+                "description": "[Beacon]"
+            },
+            "metrics": {
+                "description": "[Metric]"
+            }
+        }
+    },
+    "User": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "email": {
+                "description": "String"
+            },
+            "roles": {
+                "description": "[Role]"
+            }
+        }
+    },
+    "Location": {
+        "description": "",
+        "fields": {
+            "latitude": {
+                "description": "Float!"
+            },
+            "longitude": {
+                "description": "Float!"
+            }
+        }
+    }
+}

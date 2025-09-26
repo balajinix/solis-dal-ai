@@ -1,0 +1,4 @@
+{
+  "endpoint": "api/solis",
+  "configuration": "./configurations"
+}

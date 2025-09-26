@@ -1,0 +1,185 @@
+extend type Query {
+  applicationMetrics(
+    first: Int! = 10
+    after: String! = ""
+    filter: ApplicationFilter!
+  ): ApplicationConnection
+    @sequence(
+      steps: [
+        { query: "_instana_am_postbody" }
+        {
+          query: "_instana_applicationMetrics"
+          arguments: [
+            { name: "first", argument: "first" }
+            { name: "after", argument: "after" }
+            { name: "_input", field: "§0" }
+          ]
+        }
+      ]
+    )
+
+  _instana_am_postbody(filter: ApplicationFilter!): JSON
+    @value(
+      script: {
+        language: JSONATA
+        src: """
+        {
+          "applicationBoundaryScope": filter.boundaryScope.eq,
+          "contextScope": "NONE",
+          "metrics": [
+            {
+              "aggregation": "mean",
+              "metric": "latency"
+            }
+          ],
+          "order": {
+            "by": "latency.mean",
+            "direction": "DESC"
+          },
+          "timeFrame": {
+            "to": $string($toMillis(filter.timeFrame.le)),
+            "windowSize": $string($toMillis(filter.timeFrame.le) - $toMillis(filter.timeFrame.ge))
+          }
+        }
+        """
+      }
+    )
+  _instana_applicationMetrics(
+    first: Int! = 10
+    after: String! = ""
+    _input: JSON! # """ # If enabled, fill the missing data points in the metric result with timestamp and value 0. # """ # fillTimeSeries: Boolean
+  ): ApplicationConnection
+    @rest(
+      endpoint: "https://$hostname;/api/application-monitoring/metrics/applications?fillTimeSeries=true"
+      method: POST
+      postbody: """
+      {
+        "applicationBoundaryScope": "{{.Get "_input.applicationBoundaryScope" }}",
+        "contextScope": "{{.Get "_input.contextScope" }}",
+        "metrics": {{.GetJSON "_input.metrics" }},
+        "order": {{.GetJSON "_input.order" }},
+        "pagination": {  "pageSize": {{(.Get "first") }}, "page": {{(.Get "after") }} },
+        "timeFrame": {{.GetJSON "_input.timeFrame" }}
+      }
+      """
+      headers: [{ name: "authorization", value: "apitoken $apitoken;" }]
+      resultroot: "items[].application"
+      pagination: {
+        type: PAGE_NUMBER
+        # total hits seems to be edge count, not pages.
+        setters: [{ field: "total", path: "totalHits" }]
+      }
+      configuration: "instana-guard"
+    )
+}
+
+extend type Query {
+  applications(
+    first: Int! = 10
+    after: String! = ""
+    filter: ApplicationFilter!
+  ): ApplicationConnection
+    @sequence(
+      steps: [
+        {
+          query: "_timeframe"
+          arguments: { name: "frame", argument: "filter.timeFrame" }
+        }
+        {
+          query: "_instana_getApplications"
+          arguments: [
+            { name: "first", argument: "first" }
+            { name: "after", argument: "after" }
+            { name: "nameFilter", argument: "filter.label.eq" }
+            {
+              name: "applicationBoundaryScope"
+              argument: "filter.boundaryScope.eq"
+            }
+          ]
+        }
+      ]
+    )
+  """
+  https://instana.github.io/openapi/#operation/getApplications
+  """
+  _instana_getApplications(
+    first: Int! = 10
+    after: String! = ""
+    nameFilter: String
+    to: String!
+    windowSize: String!
+    applicationBoundaryScope: BoundaryScope!
+  ): ApplicationConnection
+    @rest(
+      endpoint: "https://$hostname;/api/application-monitoring/applications?page=$after;&pageSize=$first;&to=$to;&windowSize=$windowSize;&applicationBoundaryScope=$applicationBoundaryScope;"
+      method: GET
+      headers: [{ name: "authorization", value: "apitoken $apitoken;" }]
+      # resultroot: "items[]"
+      pagination: {
+        type: PAGE_NUMBER
+        # total hits seems to be edge count, not pages.
+        setters: [{ field: "total", path: "totalHits" }]
+      }
+      setters: [
+        { field: "to", path: "adjustedTimeframe.to" }
+        { field: "windowSize", path: "adjustedTimeframe.windowSize" }
+        { field: "id", path: "items[].id" }
+        { field: "label", path: "items[].label" }
+        { field: "entityType", path: "items[].entityType" }
+        { field: "boundaryScope", path: "items[].boundaryScope" }
+      ]
+      configuration: "instana"
+    )
+}
+
+input ApplicationFilter {
+  label: NameFilter
+  boundaryScope: BoundaryScopeFilter! = { eq: ALL }
+  timeFrame: TimeFrame!
+}
+
+input BoundaryScopeFilter {
+  eq: BoundaryScope!
+}
+
+"""
+Filter for application scope, i.e: INBOUND or ALL
+"""
+enum BoundaryScope {
+  ALL
+  INBOUND
+}
+
+"""
+Application Perspectives.
+""" # originally query_getTrace_rootSpan_destination_applications_items
+type ApplicationPerspective implements Entity {
+  """
+  Here, `ALL` Application Boundary Scope is considered.
+  """
+  boundaryScope: BoundaryScope!
+  entityType: EntityType
+
+  """
+  Unique ID of the Application Perspective. Eg: `Av62RoIKQv-A3n6DbMQh9g`.
+  """
+  id: ID!
+
+  """
+  Name of the Application Perspective. Eg: `app1`.
+  """
+  label: String!
+
+  to: String!
+  windowSize: String!
+}
+
+type ApplicationConnection {
+  edges: [ApplicationEdge]
+  pageInfo: PageInfo!
+}
+
+type ApplicationEdge {
+  node: ApplicationPerspective
+  cursor: String
+}

@@ -1,0 +1,345 @@
+{
+    "Getworkflows": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "actionType": {
+                "description": "String"
+            },
+            "parameters": {
+                "description": "[Parameter]"
+            },
+            "discoveredBy": {
+                "description": "String"
+            },
+            "scriptPath": {
+                "description": "String"
+            },
+            "actionPhase": {
+                "description": "String"
+            },
+            "timeLimitSeconds": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "typeSpecificDetails": {
+                "description": "String"
+            },
+            "creationTime": {
+                "description": "String"
+            },
+            "lastModifiedTime": {
+                "description": "String"
+            }
+        }
+    },
+    "Addworkflow": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "actionType": {
+                "description": "String"
+            },
+            "parameters": {
+                "description": "[Parameter]"
+            },
+            "discoveredBy": {
+                "description": "String"
+            },
+            "scriptPath": {
+                "description": "String"
+            },
+            "actionPhase": {
+                "description": "String"
+            },
+            "timeLimitSeconds": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "typeSpecificDetails": {
+                "description": "String"
+            },
+            "creationTime": {
+                "description": "String"
+            },
+            "lastModifiedTime": {
+                "description": "String"
+            }
+        }
+    },
+    "Getworkflowbyuuid": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "actionType": {
+                "description": "String"
+            },
+            "parameters": {
+                "description": "[Parameter]"
+            },
+            "discoveredBy": {
+                "description": "String"
+            },
+            "scriptPath": {
+                "description": "String"
+            },
+            "actionPhase": {
+                "description": "String"
+            },
+            "timeLimitSeconds": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "typeSpecificDetails": {
+                "description": "String"
+            },
+            "creationTime": {
+                "description": "String"
+            },
+            "lastModifiedTime": {
+                "description": "String"
+            }
+        }
+    },
+    "Editworkflow": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "entityType": {
+                "description": "String"
+            },
+            "actionType": {
+                "description": "String"
+            },
+            "parameters": {
+                "description": "[Parameter]"
+            },
+            "discoveredBy": {
+                "description": "String"
+            },
+            "scriptPath": {
+                "description": "String"
+            },
+            "actionPhase": {
+                "description": "String"
+            },
+            "timeLimitSeconds": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "typeSpecificDetails": {
+                "description": "String"
+            },
+            "creationTime": {
+                "description": "String"
+            },
+            "lastModifiedTime": {
+                "description": "String"
+            }
+        }
+    },
+    "Performoperation": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "succeeded": {
+                "description": "Boolean!"
+            },
+            "details": {
+                "description": "String"
+            }
+        }
+    },
+    "Getworkflowspolicies": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            }
+        }
+    },
+    "Links": {
+        "description": "",
+        "fields": {
+            "rel": {
+                "description": "String"
+            },
+            "href": {
+                "description": "String"
+            },
+            "hreflang": {
+                "description": "String"
+            },
+            "media": {
+                "description": "String"
+            },
+            "title": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "deprecation": {
+                "description": "String"
+            },
+            "profile": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String"
+            }
+        }
+    },
+    "Parameter": {
+        "description": "",
+        "fields": {
+            "links": {
+                "description": "Links"
+            },
+            "uuid": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String!"
+            },
+            "className": {
+                "description": "String"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "value": {
+                "description": "String"
+            },
+            "defaultValue": {
+                "description": "String"
+            },
+            "isMandatory": {
+                "description": "Boolean"
+            },
+            "isSecret": {
+                "description": "Boolean"
+            },
+            "isMultiline": {
+                "description": "Boolean"
+            },
+            "isTargetDisplayName": {
+                "description": "Boolean"
+            },
+            "valueType": {
+                "description": "String"
+            },
+            "specificValueType": {
+                "description": "String"
+            },
+            "description": {
+                "description": "String"
+            },
+            "verificationRegex": {
+                "description": "String"
+            },
+            "groupProperties": {
+                "description": "String"
+            },
+            "allowedValues": {
+                "description": "String"
+            },
+            "dependencyKey": {
+                "description": "String"
+            },
+            "dependencyValue": {
+                "description": "String"
+            }
+        }
+    }
+}

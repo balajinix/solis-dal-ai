@@ -1,0 +1,107 @@
+{
+    "Getsli": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "location": {
+                "description": "String"
+            },
+            "depth": {
+                "description": "Int"
+            },
+            "drilledDate": {
+                "description": "String"
+            },
+            "completedDate": {
+                "description": "String"
+            },
+            "productionStatus": {
+                "description": "String"
+            },
+            "currentProductionRate": {
+                "description": "Float"
+            },
+            "totalProductionVolume": {
+                "description": "Float"
+            },
+            "reserves": {
+                "description": "Float"
+            },
+            "reservoirs": {
+                "description": "[Reservoir!]!"
+            },
+            "wellbores": {
+                "description": "[Wellbore!]!"
+            }
+        }
+    },
+    "Reservoir": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "formationType": {
+                "description": "String"
+            },
+            "initialPressure": {
+                "description": "Float"
+            },
+            "currentPressure": {
+                "description": "Float"
+            },
+            "temperature": {
+                "description": "Float"
+            },
+            "fluidType": {
+                "description": "String"
+            },
+            "waterCut": {
+                "description": "Float"
+            },
+            "oilSaturation": {
+                "description": "Float"
+            },
+            "gasSaturation": {
+                "description": "Float"
+            },
+            "wells": {
+                "description": "[Getsli!]!"
+            }
+        }
+    },
+    "Wellbore": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "length": {
+                "description": "Int"
+            },
+            "deviationSurvey": {
+                "description": "String"
+            },
+            "inclination": {
+                "description": "Float"
+            },
+            "azimuth": {
+                "description": "Float"
+            },
+            "well": {
+                "description": "Getsli!"
+            }
+        }
+    }
+}

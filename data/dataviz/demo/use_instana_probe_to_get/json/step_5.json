@@ -1,0 +1,10 @@
+{
+  "items": [],
+  "page": 1,
+  "pageSize": 200,
+  "totalHits": 0,
+  "adjustedTimeframe": {
+    "windowSize": 600000,
+    "to": 1741339440000
+  }
+}

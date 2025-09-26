@@ -1,0 +1,11 @@
+schema
+  @sdl(
+    files: ["main/index.graphql"]
+    visibility: { expose: true, types: "Query", fields: "getCallGroup" }
+  ) {
+  query: Query
+  mutation: Mutation
+}
+
+extend schema @sdl(files: ["applications/atom.graphql"])
+extend schema @sdl(files: ["infrastructure/atom.graphql"])

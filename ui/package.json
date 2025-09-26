@@ -1,0 +1,24 @@
+{
+  "name": "solis",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "react-app",
+    "backend"
+  ],
+  "scripts": {
+    "start": "concurrently \"yarn workspace backend start\" \"yarn workspace react-app start\"",
+    "dev": "concurrently \"yarn workspace backend dev\" \"yarn workspace react-app start\"",
+    "build": "yarn workspace react-app build"
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "concurrently": "^6.2.0",
+    "dotenv": "^16.0.3"
+  },
+  "description": "IBM Solis Data Access Layer Demo",
+  "main": "index.js",
+  "author": "John Walczyk",
+  "license": "MIT",
+  "dependencies": {}
+}

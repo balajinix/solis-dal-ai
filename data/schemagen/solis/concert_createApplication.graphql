@@ -1,0 +1,139 @@
+type ApplicationPrototypeInput {
+  criticality: Int
+  tags: [EntityTagsInput!]
+  properties: ApplicationReleasePropertiesPrototypeInput
+  associations: ApplicationAssociationsInfoPrototypeInput
+  dataImpactRisk: Int
+  description: String
+  name: String!
+  version: String
+  sample: Boolean
+  associations: ApplicationAssociationsInfo
+  buildArtifacts: [BuildArtifact!]!
+  environments: [AppEnvironment!]!
+  releases: [Release!]!
+  sourceRepos: [SourceRepo!]!
+}
+
+type Secret {
+  token: String
+}
+
+type ApplicationAssociationsInfoPrototypeInput {
+  environments: [String!]!
+  buildArtifacts: [String!]!
+  sourceRepos: [String!]!
+}
+
+type ApplicationReleasePropertiesPrototypeInput {
+  revenue: Float
+}
+
+type BuildArtifact {
+  associations: BuildArtifactAssociations
+  bomRef: String
+  cyclonedxLink: String
+  dataImpactRisk: Int
+  digest: String
+  fileName: String
+  id: String!
+  imageTag: String
+  lastUpdatedBy: String
+  lastUpdatedOn: Int
+  name: String!
+  purl: String
+  scope: String
+  tags: [TagsPrototype!]!
+  type: ArtifactType!
+  uri: String
+  url: String
+  version: String
+}
+
+type BuildArtifactAssociations {
+  accessPoints: [AssociationID!]!
+  applications: [Release!]!
+  environments: [AssociationID!]!
+  sourceRepos: [AssociationID!]!
+}
+
+type AppEnvironment {
+  authUserRole: String
+  description: String
+  id: String!
+  lastUpdatedBy: String!
+  lastUpdatedOn: Int
+  name: String!
+  platformK8: String
+  purpose: String
+  region: String
+  tags: [TagsPrototype!]
+  type: String
+}
+
+type Release {
+  id: String!
+  version: String
+}
+
+type SourceRepo {
+  associations: RepositoryAssociations
+  branch: String
+  commitSha: String
+  cyclonedxLink: String
+  id: String!
+  lastUpdatedBy: String!
+  lastUpdatedOn: Int
+  name: String!
+  repoUrl: String!
+  tags: [TagsPrototype!]!
+}
+
+type RepositoryAssociations {
+  buildArtifacts: [AssociationID!]!
+}
+
+type TagsPrototype {
+  color: String!
+  description: String
+  name: String!
+}
+
+type ArtifactType {
+  type: String!
+}
+
+type Application {
+  application: ApplicationPrototypeInput
+  token: Secret
+  associations: ApplicationAssociationsInfo
+  buildArtifacts: [BuildArtifact!]!
+  environments: [AppEnvironment!]!
+  releases: [Release!]!
+  sourceRepos: [SourceRepo!]!
+  authUserRole: String
+  businessId: String
+  businessName: String
+  businessUnits: [String!]!
+  createdOn: Int
+  criticality: Int!
+  dataImpactRisk: Int!
+  description: String
+  id: String!
+  lastModifiedBy: String
+  lastUpdatedBy: String
+  lastUpdatedOn: Int
+  latest: Boolean!
+  name: String!
+  properties: ApplicationReleaseProperties
+  resilienceStatus: String
+  revenuePerHour: Float
+  sample: Boolean!
+  status: String
+  tags: [TagsPrototype!]!
+  version: String
+}
+
+type Query {
+  concert_createApplication(input: ApplicationPrototypeInput!): Application
+}

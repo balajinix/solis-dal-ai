@@ -1,0 +1,53 @@
+type instana_callGroup_200_response {
+  adjustedTimeframe: instana_callGroup_adjustedTimeframe
+  "Determine if additional data is available when a new query is made using the cursor from the last item in the `items` list."
+  canLoadMore: Boolean
+  """
+  Represents an array of call group item containing several attributes that describe its properties.
+  The item includes fields such as cursor, metrics, name, and timestamp, which provide detailed information about the item.
+  """
+  items: [instana_callGroup_items_items]!
+  "The total number of items that match a given filter"
+  totalHits: instana_BigInt
+  "For calls and EUM beacons, one row can represent multiple real items (batched call, sample multiplicity)"
+  totalRepresentedItemCount: instana_BigInt
+  "For calls and EUM beacons, only a subset is retained for historic data. Each retained row can represent multiple real items due to batching."
+  totalRetainedItemCount: instana_BigInt
+}
+
+type instana_callGroup_adjustedTimeframe {
+  "end of timeframe expressed as the Unix epoch time in milliseconds. Eg: `ISO 8601` standard time `2024-06-27T05:05:55.615Z` can be represented as `1719464755615` in Unix epoch time in milliseconds."
+  to: instana_BigInt!
+  "windowSize in milliseconds"
+  windowSize: instana_BigInt
+}
+
+type instana_callGroup_items_items {
+  cursor: JSON!
+  """
+  Grouped metric details like `errors.mean`, `calls.sum`.
+  It is usually a array of key-value pair. Format of key is `metric.aggregation.granularity`, for example: `latency.p75.360`.
+  Format of value is `[earliest timestamp, value of key]`, for example: `[1725602720000, 0.013141001434936938]`.
+  """
+  metrics: JSON!
+  "Name of the group."
+  name: String!
+  "Earliest timestamp of the call from the group"
+  timestamp: instana_BigInt
+}
+
+type Query {
+  instana_callGroup(
+    fillTimeSeries: Boolean
+    input: instana_callGroup_request
+  ): instana_callGroup_200_response
+    @graphql(
+      endpoint: "https://watzen.us-east-a.ibm.stepzen.net/solis-dal/federated-all/graphql"
+      headers: [
+        {
+          name: "authorization"
+          value: "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NDM2MDcyMzMsImV4cCI6MTc1MTQ5MTIzM30.8ltkpyvXktHBFf5zVuslZ1s0WH1znqluUnOEmRdV1Xs"
+        }
+      ]
+    )
+}

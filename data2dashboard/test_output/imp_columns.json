@@ -1,0 +1,1 @@
+["timestamp", "timestamp_readable", "application_id", "application_label", "calls_per_second", "calls_sum", "erroneousCalls_per_second", "latency_mean", "latency_max"]

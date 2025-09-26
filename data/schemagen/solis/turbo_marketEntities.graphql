@@ -1,0 +1,287 @@
+type turbo_Entity {
+  ascending: Boolean
+  cursor: Int
+  limit: Int
+  market_uuid: ID!
+  order_by: turbo_OrderBy
+  actions: [turbo_Action]
+  className: String
+  connectedEntities: [turbo_ConnectedEntitiesEntry]
+  consumers: [turbo_ConsumersEntry]
+  costPrice: Float
+  discoveredBy: turbo_DiscoveredBy
+  displayName: String!
+  environmentType: turbo_EnvironmentTypes
+  numRelatedVMs: Int
+  providers: [turbo_ProvidersEntry]
+  severity: String
+  severityBreakdown: turbo_SeverityBreakdown
+  staleness: String
+  state: String
+  tags: JSON
+  template: turbo_Template
+  uuid: ID!
+  vendorIds: JSON
+}
+
+type turbo_Action {
+  ascending: Boolean
+  cursor: String
+  limit: Int
+  order_by: turbo_OrderBy
+  actionID: ID
+  actionImpactID: ID
+  actionMode: turbo_ActionMode
+  actionSchedule: turbo_ActionSchedule
+  actionState: turbo_ActionState
+  actionType: turbo_ActionType
+  clearTime: DateTime
+  compoundActions: [turbo_CompoundActionsEntry]
+  createTime: DateTime
+  currentEntity: turbo_CurrentEntity
+  currentLocation: turbo_CurrentLocation
+  currentValue: Float
+  details: String
+  displayName: String!
+  entityCharacteristics: JSON
+  executionCharacteristics: turbo_ExecutionCharacteristics
+  externalActionName: String
+  externalActionUrl: String
+  importance: Float
+  marketID: ID
+  newEntity: turbo_NewEntity
+  newLocation: turbo_NewLocation
+  newValue: Float
+  policy: JSON
+  prerequisites: [String]
+  prioritizedAutomationOpportunities: [String]
+  relatedActionsCountByType: turbo_RelatedActionsCountByType
+  relatedSettingsPolicies: JSON
+  reservedInstance: JSON
+  reservedInstancePlatform: String
+  resizeAttribute: turbo_ResizeAttribute
+  risk: turbo_Risk
+  source: turbo_ActionSource
+  stats: [turbo_StatsEntry]
+  target: turbo_Target
+  template: turbo_Template
+  updateTime: DateTime
+  uuid: ID
+  valueUnits: String
+  virtualDisks: [turbo_VirtualDisksEntry]
+}
+
+type turbo_OrderBy {
+  // Define fields for turbo_OrderBy type
+}
+
+type turbo_ActionMode {
+  // Define fields for turbo_ActionMode type
+}
+
+type turbo_ActionSchedule {
+  acceptedByUserForMaintenanceWindow: Boolean
+  displayName: String
+  mode: String
+  nextOccurrence: DateTime
+  nextOccurrenceTimestamp: Float
+  timeZoneId: String
+  uuid: ID
+}
+
+type turbo_ActionState {
+  // Define fields for turbo_ActionState type
+}
+
+type turbo_ActionType {
+  // Define fields for turbo_ActionType type
+}
+
+type turbo_ResizeAttribute {
+  // Define fields for turbo_ResizeAttribute type
+}
+
+type turbo_Risk {
+  description: String
+  importance: Float
+  reasonCommodities: [String]
+  severity: turbo_Severity
+  subCategory: String
+}
+
+type turbo_Severity {
+  // Define fields for turbo_Severity type
+}
+
+type turbo_ExecutionCharacteristics {
+  disruptiveness: String
+  reversibility: String
+}
+
+type turbo_CurrentEntity {
+  aspects: JSON
+  className: String
+  discoveredBy: turbo_DiscoveredBy
+  displayName: String
+  environmentType: String
+  state: String
+  tags: JSON
+  uuid: ID
+  vendorIds: JSON
+}
+
+type turbo_CurrentLocation {
+  className: String
+  discoveredBy: turbo_DiscoveredBy
+  displayName: String
+  environmentType: String
+  uuid: ID
+  vendorIds: JSON
+}
+
+type turbo_NewEntity {
+  aspects: JSON
+  className: String
+  discoveredBy: turbo_DiscoveredBy
+  displayName: String
+  environmentType: String
+  state: String
+  tags: JSON
+  uuid: ID
+  vendorIds: JSON
+}
+
+type turbo_NewLocation {
+  className: String
+  discoveredBy: turbo_DiscoveredBy
+  displayName: String
+  environmentType: String
+  uuid: ID
+  vendorIds: JSON
+}
+
+type turbo_StatsEntry {
+  capacity: turbo_Capacity
+  filters: [turbo_FiltersEntry]
+  name: String
+  relatedEntity: turbo_RelatedEntity
+  units: String
+  value: Int
+  values: turbo_Values
+}
+
+type turbo_Capacity {
+  avg: Float
+  max: Float
+  min: Float
+  total: Float
+}
+
+type turbo_FiltersEntry {
+  displayName: String
+  type: String
+  value: String
+}
+
+type turbo_Values {
+  avg: Int
+  max: Int
+  min: Int
+  total: Int
+}
+
+type turbo_RelatedEntity {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type turbo_DiscoveredBy {
+  category: String
+  displayName: String
+  isProbeRegistered: Boolean
+  readonly: Boolean
+  subType: String
+  type: String
+  uuid: ID
+}
+
+type turbo_ProvidersEntry {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type turbo_ConsumersEntry {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type turbo_Template {
+  className: String
+  discovered: Boolean
+  displayName: String
+  enableMatch: Boolean
+  price: Float
+  uuid: ID
+}
+
+type turbo_DataCenter {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type turbo_AttachedVirtualMachine {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type turbo_BusinessAccount {
+  className: String
+  discoveredBy: turbo_DiscoveredBy
+  displayName: String
+  environmentType: String
+  staleness: String
+  state: String
+  tags: JSON
+  uuid: ID
+  vendorIds: JSON
+}
+
+type turbo_Provider {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type turbo_EnvironmentTypes {
+  // Define values for turbo_EnvironmentTypes type
+}
+
+type turbo_SeverityBreakdown {
+  CRITICAL: Int
+  MAJOR: Int
+  MINOR: Int
+  NORMAL: Int
+}
+
+type turbo_RelatedActionsCountByType {
+  BLOCKED_BY: Int
+  BLOCKING: Int
+  CAUSED_BY: Int
+  CAUSING: Int
+  NONE: Int
+}
+
+type turbo_FederatedQuery {
+  description: String
+  path: [String]
+  fields: turbo_Entity
+}
+
+type Query {
+  turbo_marketEntities(ascending: Boolean, cursor: Int, limit: Int, market_uuid: ID!, order_by: turbo_OrderBy, actions: [turbo_Action]): [turbo_Entity]
+}

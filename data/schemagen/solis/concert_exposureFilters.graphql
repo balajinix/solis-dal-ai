@@ -1,0 +1,14 @@
+type ConcertExposureFilters {
+  token: Secret
+  exposure_type: [String]
+  has_open_ticket: [Boolean]
+  has_solution: [Boolean]
+  impacts_public_access_point: [Boolean]
+  scan_type: [String]
+  severity: [String]
+  status: [String]
+}
+
+type Query {
+  concert_exposureFilters: ConcertExposureFilters
+}

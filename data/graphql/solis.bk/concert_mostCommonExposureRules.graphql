@@ -1,0 +1,18 @@
+type Secret {
+  # Authorization token
+}
+
+type concert_MostCommonExposureRule {
+  frequency: Int!
+  priority: String!
+  rule_name: String!
+}
+
+type concert_MostCommonExposureRules {
+  token: Secret!
+  exposure_rules: [concert_MostCommonExposureRule!]!
+}
+
+type Query {
+  concert_mostCommonExposureRules: concert_MostCommonExposureRules!
+}

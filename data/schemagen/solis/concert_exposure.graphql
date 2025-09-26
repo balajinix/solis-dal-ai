@@ -1,0 +1,118 @@
+type ConcertExposures {
+  filter: String
+  findings_id: String!
+  token: Secret
+  additional_data: String
+  assessment_id: String
+  assessment_status: String
+  associations: ConcertExposureAssociationsDetails
+  count: Int
+  created_on: Int
+  cwe_id: String
+  description: String
+  exposure_object_attr1: String
+  exposure_object_attr2: String
+  exposure_object_attr3: String
+  exposure_object_id: String
+  exposure_path: String
+  exposure_type: String
+  id: String
+  is_archived: Boolean
+  issues: [concert_Issue]
+  last_updated_by: String
+  last_updated_on: Int
+  other_info: String
+  priority: String
+  rule_id: String
+  rule_name: String
+  scan_type: String
+  score: Float
+  severity: String
+  solution: String
+  status: String
+  tool_names: [String]
+  tool_version: String
+  wasc_id: String
+}
+
+type ConcertExposureAssociationsDetails {
+  access_points: [String]
+  applications: [String]
+  environments: [String]
+  source_repos: [String]
+}
+
+type concert_Issue {
+  comment: String
+  fixed_on: Int
+  id: String
+  id_type: String
+  issue_link: concert_IssueLink
+  last_updated_by: String
+  last_updated_on: Int
+  opened_on: Int
+  status: String
+}
+
+type concert_IssueLink {
+  assignees: [String!]!
+  has_issue_updated: Boolean
+  issue_id: String!
+  labels: [String!]!
+  system: String!
+  system_status: String!
+  url: String!
+}
+
+type Query {
+  concert_exposure(
+    filter: String
+    findings_id: String!
+    token: Secret
+    additional_data: String
+    assessment_id: String
+    assessment_status: String
+    associations: ConcertExposureAssociationsDetails
+    count: Int
+    created_on: Int
+    cwe_id: String
+    description: String
+    exposure_object_attr1: String
+    exposure_object_attr2: String
+    exposure_object_attr3: String
+    exposure_object_id: String
+    exposure_path: String
+    exposure_type: String
+    id: String
+    is_archived: Boolean
+    issues: [concert_Issue]
+    last_updated_by: String
+    last_updated_on: Int
+    other_info: String
+    priority: String
+    rule_id: String
+    rule_name: String
+    scan_type: String
+    score: Float
+    severity: String
+    solution: String
+    status: String
+    tool_names: [String]
+    tool_version: String
+    wasc_id: String
+  ): ConcertExposures
+}
+
+type Secret {
+  value: String
+}
+
+type GraphQLEndpoint {
+  endpoint: String!
+  headers: [Header!]!
+}
+
+type Header {
+  name: String!
+  value: String!
+}

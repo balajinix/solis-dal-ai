@@ -1,0 +1,36 @@
+type Query {
+  instanaTopology(includeData: Boolean, edges: [instanaQueryTopologyEdgesItems], nodes: [instanaQueryTopologyNodesItems]): instanaTopologyResponse
+}
+
+type instanaTopologyResponse {
+  includeData: Boolean
+  edges: [instanaQueryTopologyEdgesItems]
+  nodes: [instanaQueryTopologyNodesItems]
+}
+
+type instanaQueryTopologyEdgesItems {
+  destination: String!
+  relation: instanaQueryTopologyEdgesItemsRelation
+  source: String!
+}
+
+type instanaQueryTopologyEdgesItemsRelation {
+  # Define fields for relation type here
+}
+
+type instanaQueryTopologyNodesItems {
+  data: JSON!
+  entityId: instanaQueryTopologyNodesItemsEntityId!
+  id: String!
+  label: String
+  plugin: String
+}
+
+type instanaQueryTopologyNodesItemsEntityId {
+  host: String!
+  pluginId: String!
+  steadyId: String!
+}
+
+
+Note: The `instanaQueryTopologyEdgesItemsRelation` type is left undefined as the provided information does not specify its fields. You may need to add fields based on additional context or documentation.

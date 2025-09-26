@@ -1,0 +1,14 @@
+type ConcertVulnerabilitiesAssessmentSummary {
+  token: Secret
+  closed: Int
+  exceptionApproved: Int
+  exceptionRequested: Int
+  falsePositive: Int
+  fixInProgress: Int
+  inProgress: Int
+  unAssessed: Int
+}
+
+type Query {
+  concertVulnerabilitiesAssessmentSummary: ConcertVulnerabilitiesAssessmentSummary
+}

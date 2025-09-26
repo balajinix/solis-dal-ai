@@ -1,0 +1,60 @@
+{
+    "CustomDashboard": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "Mutation": {
+        "description": "",
+        "fields": {}
+    },
+    "ShareableApiToken": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "token": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "customDashboard": {
+                "description": "CustomDashboard!"
+            }
+        }
+    },
+    "ShareableUser": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "email": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "customDashboard": {
+                "description": "CustomDashboard!"
+            }
+        }
+    }
+}

@@ -1,0 +1,975 @@
+{
+    "turbo_Action": {
+        "description": "",
+        "fields": {
+            "ascending": {
+                "description": "Boolean"
+            },
+            "cursor": {
+                "description": "String"
+            },
+            "detail_level": {
+                "description": "turbo_DetailLevel"
+            },
+            "environment_type": {
+                "description": "turbo_EnvironmentTypes"
+            },
+            "limit": {
+                "description": "Int"
+            },
+            "market_uuid": {
+                "description": "ID!"
+            },
+            "order_by": {
+                "description": "turbo_OrderBy"
+            },
+            "actionID": {
+                "description": "ID"
+            },
+            "actionImpactID": {
+                "description": "ID"
+            },
+            "actionMode": {
+                "description": "turbo_ActionMode"
+            },
+            "actionSchedule": {
+                "description": "turbo_ActionSchedule"
+            },
+            "actionState": {
+                "description": "turbo_ActionState"
+            },
+            "actionType": {
+                "description": "turbo_ActionType"
+            },
+            "clearTime": {
+                "description": "DateTime"
+            },
+            "compoundActions": {
+                "description": "[turbo_CompoundActionsEntry]"
+            },
+            "createTime": {
+                "description": "DateTime"
+            },
+            "currentEntity": {
+                "description": "turbo_CurrentEntity"
+            },
+            "currentLocation": {
+                "description": "turbo_CurrentLocation"
+            },
+            "currentValue": {
+                "description": "Float"
+            },
+            "details": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "entityCharacteristics": {
+                "description": "JSON"
+            },
+            "executionCharacteristics": {
+                "description": "turbo_ExecutionCharacteristics"
+            },
+            "externalActionName": {
+                "description": "String"
+            },
+            "externalActionUrl": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "Float"
+            },
+            "marketID": {
+                "description": "ID"
+            },
+            "newEntity": {
+                "description": "turbo_NewEntity"
+            },
+            "newLocation": {
+                "description": "turbo_NewLocation"
+            },
+            "newValue": {
+                "description": "Float"
+            },
+            "policy": {
+                "description": "JSON"
+            },
+            "prerequisites": {
+                "description": "[String]"
+            },
+            "prioritizedAutomationOpportunities": {
+                "description": "[String]"
+            },
+            "relatedActionsCountByType": {
+                "description": "turbo_RelatedActionsCountByType"
+            },
+            "relatedSettingsPolicies": {
+                "description": "JSON"
+            },
+            "reservedInstance": {
+                "description": "JSON"
+            },
+            "reservedInstancePlatform": {
+                "description": "String"
+            },
+            "resizeAttribute": {
+                "description": "turbo_ResizeAttribute"
+            },
+            "risk": {
+                "description": "turbo_Risk"
+            },
+            "source": {
+                "description": "turbo_ActionSource"
+            },
+            "stats": {
+                "description": "[turbo_StatsEntry]"
+            },
+            "target": {
+                "description": "turbo_Target"
+            },
+            "template": {
+                "description": "turbo_Template"
+            },
+            "updateTime": {
+                "description": "DateTime"
+            },
+            "uuid": {
+                "description": "ID"
+            },
+            "valueUnits": {
+                "description": "String"
+            },
+            "virtualDisks": {
+                "description": "[turbo_VirtualDisksEntry]"
+            }
+        }
+    },
+    "turbo_ActionSchedule": {
+        "description": "",
+        "fields": {
+            "acceptedByUserForMaintenanceWindow": {
+                "description": "Boolean"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "mode": {
+                "description": "String"
+            },
+            "nextOccurrence": {
+                "description": "DateTime"
+            },
+            "nextOccurrenceTimestamp": {
+                "description": "Float"
+            },
+            "timeZoneId": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID"
+            }
+        }
+    },
+    "turbo_ActionState": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_ActionType": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_ActionMode": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_BusinessAccount": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "turbo_DiscoveredBy"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "staleness": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "JSON"
+            },
+            "uuid": {
+                "description": "ID"
+            },
+            "vendorIds": {
+                "description": "JSON"
+            }
+        }
+    },
+    "turbo_Capacity": {
+        "description": "",
+        "fields": {
+            "avg": {
+                "description": "Float"
+            },
+            "max": {
+                "description": "Float"
+            },
+            "min": {
+                "description": "Float"
+            },
+            "total": {
+                "description": "Float"
+            }
+        }
+    },
+    "turbo_ConnectedEntitiesEntry": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "turbo_DiscoveredBy"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "JSON"
+            },
+            "uuid": {
+                "description": "ID"
+            },
+            "vendorIds": {
+                "description": "JSON"
+            }
+        }
+    },
+    "turbo_CurrentEntity": {
+        "description": "",
+        "fields": {
+            "aspects": {
+                "description": "JSON"
+            },
+            "className": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "turbo_DiscoveredBy"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "JSON"
+            },
+            "uuid": {
+                "description": "ID"
+            },
+            "vendorIds": {
+                "description": "JSON"
+            }
+        }
+    },
+    "turbo_CurrentLocation": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "turbo_DiscoveredBy"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID"
+            },
+            "vendorIds": {
+                "description": "JSON"
+            }
+        }
+    },
+    "turbo_DiscoveredBy": {
+        "description": "",
+        "fields": {
+            "category": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "isProbeRegistered": {
+                "description": "Boolean"
+            },
+            "readonly": {
+                "description": "Boolean"
+            },
+            "subType": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID"
+            }
+        }
+    },
+    "turbo_ExecutionCharacteristics": {
+        "description": "",
+        "fields": {
+            "disruptiveness": {
+                "description": "String"
+            },
+            "reversibility": {
+                "description": "String"
+            }
+        }
+    },
+    "turbo_FiltersEntry": {
+        "description": "",
+        "fields": {
+            "displayName": {
+                "description": "String"
+            },
+            "type": {
+                "description": "String"
+            },
+            "value": {
+                "description": "String"
+            }
+        }
+    },
+    "turbo_RelatedEntity": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID"
+            }
+        }
+    },
+    "turbo_RelatedActionsCountByType": {
+        "description": "",
+        "fields": {
+            "BLOCKED_BY": {
+                "description": "Int"
+            },
+            "BLOCKING": {
+                "description": "Int"
+            },
+            "CAUSED_BY": {
+                "description": "Int"
+            },
+            "CAUSING": {
+                "description": "Int"
+            },
+            "NONE": {
+                "description": "Int"
+            }
+        }
+    },
+    "turbo_ResizeAttribute": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_Risk": {
+        "description": "",
+        "fields": {
+            "description": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "Float"
+            },
+            "reasonCommodities": {
+                "description": "[String]"
+            },
+            "severity": {
+                "description": "turbo_Severity"
+            },
+            "subCategory": {
+                "description": "String"
+            }
+        }
+    },
+    "turbo_Severity": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_StatsEntry": {
+        "description": "",
+        "fields": {
+            "capacity": {
+                "description": "turbo_Capacity"
+            },
+            "filters": {
+                "description": "[turbo_FiltersEntry]"
+            },
+            "name": {
+                "description": "String"
+            },
+            "relatedEntity": {
+                "description": "turbo_RelatedEntity"
+            },
+            "units": {
+                "description": "String"
+            },
+            "value": {
+                "description": "Int"
+            },
+            "values": {
+                "description": "turbo_Values"
+            }
+        }
+    },
+    "turbo_Target": {
+        "description": "",
+        "fields": {
+            "aspects": {
+                "description": "JSON"
+            },
+            "className": {
+                "description": "String"
+            },
+            "connectedEntities": {
+                "description": "[turbo_ConnectedEntitiesEntry]"
+            },
+            "discoveredBy": {
+                "description": "turbo_DiscoveredBy"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "JSON"
+            },
+            "uuid": {
+                "description": "ID"
+            },
+            "vendorIds": {
+                "description": "JSON"
+            }
+        }
+    },
+    "turbo_Template": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String"
+            },
+            "discovered": {
+                "description": "Boolean"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "enableMatch": {
+                "description": "Boolean"
+            },
+            "price": {
+                "description": "Float"
+            },
+            "uuid": {
+                "description": "ID"
+            }
+        }
+    },
+    "turbo_Values": {
+        "description": "",
+        "fields": {
+            "avg": {
+                "description": "Int"
+            },
+            "max": {
+                "description": "Int"
+            },
+            "min": {
+                "description": "Int"
+            },
+            "total": {
+                "description": "Int"
+            }
+        }
+    },
+    "turbo_VirtualDisksEntry": {
+        "description": "",
+        "fields": {
+            "attachedVMStorageCompatibility": {
+                "description": "String"
+            },
+            "attachedVirtualMachine": {
+                "description": "turbo_AttachedVirtualMachine"
+            },
+            "attachmentState": {
+                "description": "String"
+            },
+            "businessAccount": {
+                "description": "turbo_BusinessAccount"
+            },
+            "creationTimeStamp": {
+                "description": "Float"
+            },
+            "dataCenter": {
+                "description": "turbo_DataCenter"
+            },
+            "diskRole": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "encryption": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "hourlyBilledOps": {
+                "description": "Float"
+            },
+            "lastAttachedVm": {
+                "description": "String"
+            },
+            "lastModified": {
+                "description": "Float"
+            },
+            "numDaysUnattached": {
+                "description": "Int"
+            },
+            "provider": {
+                "description": "turbo_Provider"
+            },
+            "redundancyType": {
+                "description": "String"
+            },
+            "resourceId": {
+                "description": "ID"
+            },
+            "snapshotId": {
+                "description": "ID"
+            },
+            "stats": {
+                "description": "[turbo_StatsEntry]"
+            },
+            "tier": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID"
+            }
+        }
+    },
+    "turbo_AttachedVirtualMachine": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID"
+            }
+        }
+    },
+    "turbo_DataCenter": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID"
+            }
+        }
+    },
+    "turbo_Provider": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID"
+            }
+        }
+    },
+    "turbo_DetailLevel": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_EnvironmentTypes": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_OrderBy": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_ActionSource": {
+        "description": "",
+        "fields": {}
+    },
+    "turbo_CompoundActionsEntry": {
+        "description": "",
+        "fields": {
+            "actionMode": {
+                "description": "String"
+            },
+            "actionState": {
+                "description": "String"
+            },
+            "actionType": {
+                "description": "String"
+            },
+            "currentEntity": {
+                "description": "turbo_CurrentEntity"
+            },
+            "currentLocation": {
+                "description": "turbo_CurrentLocation"
+            },
+            "currentValue": {
+                "description": "Float"
+            },
+            "details": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "entityCharacteristics": {
+                "description": "JSON"
+            },
+            "executionCharacteristics": {
+                "description": "turbo_ExecutionCharacteristics"
+            },
+            "externalActionName": {
+                "description": "String"
+            },
+            "externalActionUrl": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "Float"
+            },
+            "marketID": {
+                "description": "ID"
+            },
+            "newEntity": {
+                "description": "turbo_NewEntity"
+            },
+            "newLocation": {
+                "description": "turbo_NewLocation"
+            },
+            "newValue": {
+                "description": "Float"
+            },
+            "policy": {
+                "description": "JSON"
+            },
+            "prerequisites": {
+                "description": "[String]"
+            },
+            "prioritizedAutomationOpportunities": {
+                "description": "[String]"
+            },
+            "relatedActionsCountByType": {
+                "description": "turbo_RelatedActionsCountByType"
+            },
+            "relatedSettingsPolicies": {
+                "description": "JSON"
+            },
+            "reservedInstance": {
+                "description": "JSON"
+            },
+            "reservedInstancePlatform": {
+                "description": "String"
+            },
+            "resizeAttribute": {
+                "description": "turbo_ResizeAttribute"
+            },
+            "risk": {
+                "description": "turbo_Risk"
+            },
+            "source": {
+                "description": "turbo_ActionSource"
+            },
+            "stats": {
+                "description": "[turbo_StatsEntry]"
+            },
+            "target": {
+                "description": "turbo_Target"
+            },
+            "template": {
+                "description": "turbo_Template"
+            },
+            "updateTime": {
+                "description": "DateTime"
+            },
+            "uuid": {
+                "description": "ID"
+            },
+            "valueUnits": {
+                "description": "String"
+            },
+            "virtualDisks": {
+                "description": "[turbo_VirtualDisksEntry]"
+            }
+        }
+    },
+    "turbo_NewEntity": {
+        "description": "",
+        "fields": {
+            "aspects": {
+                "description": "JSON"
+            },
+            "className": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "turbo_DiscoveredBy"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "state": {
+                "description": "String"
+            },
+            "tags": {
+                "description": "JSON"
+            },
+            "uuid": {
+                "description": "ID"
+            },
+            "vendorIds": {
+                "description": "JSON"
+            }
+        }
+    },
+    "turbo_NewLocation": {
+        "description": "",
+        "fields": {
+            "className": {
+                "description": "String"
+            },
+            "discoveredBy": {
+                "description": "turbo_DiscoveredBy"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "environmentType": {
+                "description": "String"
+            },
+            "uuid": {
+                "description": "ID"
+            },
+            "vendorIds": {
+                "description": "JSON"
+            }
+        }
+    },
+    "turbo_turbo_Action": {
+        "description": "",
+        "fields": {
+            "ascending": {
+                "description": "Boolean"
+            },
+            "cursor": {
+                "description": "String"
+            },
+            "detail_level": {
+                "description": "turbo_DetailLevel"
+            },
+            "environment_type": {
+                "description": "turbo_EnvironmentTypes"
+            },
+            "limit": {
+                "description": "Int"
+            },
+            "market_uuid": {
+                "description": "ID!"
+            },
+            "order_by": {
+                "description": "turbo_OrderBy"
+            },
+            "actionID": {
+                "description": "ID"
+            },
+            "actionImpactID": {
+                "description": "ID"
+            },
+            "actionMode": {
+                "description": "turbo_ActionMode"
+            },
+            "actionSchedule": {
+                "description": "turbo_ActionSchedule"
+            },
+            "actionState": {
+                "description": "turbo_ActionState"
+            },
+            "actionType": {
+                "description": "turbo_ActionType"
+            },
+            "clearTime": {
+                "description": "DateTime"
+            },
+            "compoundActions": {
+                "description": "[turbo_CompoundActionsEntry]"
+            },
+            "createTime": {
+                "description": "DateTime"
+            },
+            "currentEntity": {
+                "description": "turbo_CurrentEntity"
+            },
+            "currentLocation": {
+                "description": "turbo_CurrentLocation"
+            },
+            "currentValue": {
+                "description": "Float"
+            },
+            "details": {
+                "description": "String"
+            },
+            "displayName": {
+                "description": "String"
+            },
+            "entityCharacteristics": {
+                "description": "JSON"
+            },
+            "executionCharacteristics": {
+                "description": "turbo_ExecutionCharacteristics"
+            },
+            "externalActionName": {
+                "description": "String"
+            },
+            "externalActionUrl": {
+                "description": "String"
+            },
+            "importance": {
+                "description": "Float"
+            },
+            "marketID": {
+                "description": "ID"
+            },
+            "newEntity": {
+                "description": "turbo_NewEntity"
+            },
+            "newLocation": {
+                "description": "turbo_NewLocation"
+            },
+            "newValue": {
+                "description": "Float"
+            },
+            "policy": {
+                "description": "JSON"
+            },
+            "prerequisites": {
+                "description": "[String]"
+            },
+            "prioritizedAutomationOpportunities": {
+                "description": "[String]"
+            },
+            "relatedActionsCountByType": {
+                "description": "turbo_RelatedActionsCountByType"
+            },
+            "relatedSettingsPolicies": {
+                "description": "JSON"
+            },
+            "reservedInstance": {
+                "description": "JSON"
+            },
+            "reservedInstancePlatform": {
+                "description": "String"
+            },
+            "resizeAttribute": {
+                "description": "turbo_ResizeAttribute"
+            },
+            "risk": {
+                "description": "turbo_Risk"
+            },
+            "source": {
+                "description": "turbo_ActionSource"
+            },
+            "stats": {
+                "description": "[turbo_StatsEntry]"
+            },
+            "target": {
+                "description": "turbo_Target"
+            },
+            "template": {
+                "description": "turbo_Template"
+            },
+            "updateTime": {
+                "description": "DateTime"
+            },
+            "uuid": {
+                "description": "ID"
+            },
+            "valueUnits": {
+                "description": "String"
+            },
+            "virtualDisks": {
+                "description": "[turbo_VirtualDisksEntry]"
+            }
+        }
+    },
+    "Mutation": {
+        "description": "",
+        "fields": {}
+    },
+    "Subscription": {
+        "description": "",
+        "fields": {}
+    }
+}

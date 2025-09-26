@@ -1,0 +1,14 @@
+type concert_SuccessResponse {
+  code: String
+  domain: String
+  grant_id: String
+  instance_id: String!
+  scope_collection_type: String
+  scope_id: String
+  message: String
+  message_code: String
+}
+
+type Query {
+  concert_exchangeToken: concert_SuccessResponse
+}

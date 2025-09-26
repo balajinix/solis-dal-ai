@@ -1,0 +1,140 @@
+{
+    "SearchEntity": {
+        "description": "",
+        "fields": {
+            "oid": {
+                "description": "String!"
+            },
+            "values": {
+                "description": "[SearchEntityValues!]!"
+            }
+        }
+    },
+    "SearchEntityValues": {
+        "description": "",
+        "fields": {
+            "valueType": {
+                "description": "String!"
+            },
+            "field": {
+                "description": "String!"
+            }
+        }
+    },
+    "CountEntity": {
+        "description": "",
+        "fields": {
+            "count": {
+                "description": "String!"
+            },
+            "groupBys": {
+                "description": "[CountEntityGroupBy!]!"
+            }
+        }
+    },
+    "CountEntityGroupBy": {
+        "description": "",
+        "fields": {
+            "valueType": {
+                "description": "String!"
+            },
+            "field": {
+                "description": "String!"
+            }
+        }
+    },
+    "EntityField": {
+        "description": "",
+        "fields": {
+            "valueType": {
+                "description": "String!"
+            },
+            "field": {
+                "description": "String!"
+            },
+            "allowableValues": {
+                "description": "String"
+            }
+        }
+    },
+    "SearchGroup": {
+        "description": "",
+        "fields": {
+            "oid": {
+                "description": "String!"
+            },
+            "values": {
+                "description": "[SearchGroupValues!]!"
+            }
+        }
+    },
+    "SearchGroupValues": {
+        "description": "",
+        "fields": {
+            "valueType": {
+                "description": "String!"
+            },
+            "field": {
+                "description": "String!"
+            }
+        }
+    },
+    "CountGroup": {
+        "description": "",
+        "fields": {
+            "count": {
+                "description": "String!"
+            },
+            "groupBys": {
+                "description": "[CountGroupGroupBy!]!"
+            }
+        }
+    },
+    "CountGroupGroupBy": {
+        "description": "",
+        "fields": {
+            "valueType": {
+                "description": "String!"
+            },
+            "field": {
+                "description": "String!"
+            }
+        }
+    },
+    "GroupField": {
+        "description": "",
+        "fields": {
+            "valueType": {
+                "description": "String!"
+            },
+            "field": {
+                "description": "String!"
+            },
+            "allowableValues": {
+                "description": "String"
+            }
+        }
+    },
+    "SearchAll": {
+        "description": "",
+        "fields": {
+            "oid": {
+                "description": "String!"
+            },
+            "values": {
+                "description": "[SearchAllValues!]!"
+            }
+        }
+    },
+    "SearchAllValues": {
+        "description": "",
+        "fields": {
+            "valueType": {
+                "description": "String!"
+            },
+            "field": {
+                "description": "String!"
+            }
+        }
+    }
+}

@@ -1,0 +1,1403 @@
+{
+    "GetEvents": {
+        "description": "",
+        "fields": {
+            "events": {
+                "description": "[Event]"
+            }
+        }
+    },
+    "Event": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "GetEventsByIds": {
+        "description": "",
+        "fields": {
+            "eventsByIds": {
+                "description": "[Event]"
+            }
+        }
+    },
+    "AgentMonitoringEvents": {
+        "description": "",
+        "fields": {
+            "agentMonitoringEvents": {
+                "description": "[AgentMonitoringEvent]"
+            }
+        }
+    },
+    "AgentMonitoringEvent": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "agentId": {
+                "description": "ID!"
+            },
+            "eventName": {
+                "description": "String!"
+            },
+            "eventData": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "KubernetesInfoEvents": {
+        "description": "",
+        "fields": {
+            "kubernetesInfoEvents": {
+                "description": "[KubernetesInfoEvent]"
+            }
+        }
+    },
+    "KubernetesInfoEvent": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "kubernetesClusterId": {
+                "description": "ID!"
+            },
+            "eventName": {
+                "description": "String!"
+            },
+            "eventData": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "GetAlertingChannels": {
+        "description": "",
+        "fields": {
+            "alertingChannels": {
+                "description": "[AlertingChannel]"
+            }
+        }
+    },
+    "AlertingChannel": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "type": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "GetAlertingChannel": {
+        "description": "",
+        "fields": {
+            "alertingChannel": {
+                "description": "AlertingChannel"
+            }
+        }
+    },
+    "PutAlertingChannel": {
+        "description": "",
+        "fields": {
+            "putAlertingChannel": {
+                "description": "AlertingChannel"
+            }
+        }
+    },
+    "GetAlerts": {
+        "description": "",
+        "fields": {
+            "alerts": {
+                "description": "[Alert]"
+            }
+        }
+    },
+    "Alert": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "alertId": {
+                "description": "ID!"
+            },
+            "alertName": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "GetAlert": {
+        "description": "",
+        "fields": {
+            "alert": {
+                "description": "Alert"
+            }
+        }
+    },
+    "PutAlert": {
+        "description": "",
+        "fields": {
+            "putAlert": {
+                "description": "Alert"
+            }
+        }
+    },
+    "FindActiveApplicationAlertConfigs": {
+        "description": "",
+        "fields": {
+            "activeApplicationAlertConfigs": {
+                "description": "[ApplicationAlertConfig]"
+            }
+        }
+    },
+    "ApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "alertConfigType": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "createApplicationAlertConfig": {
+                "description": "ApplicationAlertConfig"
+            }
+        }
+    },
+    "DeleteApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "deleteApplicationAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "applicationAlertConfig": {
+                "description": "ApplicationAlertConfig"
+            }
+        }
+    },
+    "UpdateApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "updateApplicationAlertConfig": {
+                "description": "ApplicationAlertConfig"
+            }
+        }
+    },
+    "DisableApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "disableApplicationAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "EnableApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "enableApplicationAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "RestoreApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "restoreApplicationAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "UpdateApplicationHistoricBaseline": {
+        "description": "",
+        "fields": {
+            "updateApplicationHistoricBaseline": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindApplicationAlertConfigVersions": {
+        "description": "",
+        "fields": {
+            "applicationAlertConfigVersions": {
+                "description": "[ApplicationAlertConfigVersion]"
+            }
+        }
+    },
+    "ApplicationAlertConfigVersion": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "applicationAlertConfigId": {
+                "description": "ID!"
+            },
+            "version": {
+                "description": "Int!"
+            },
+            "data": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            }
+        }
+    },
+    "DeleteCustomPayloadConfiguration": {
+        "description": "",
+        "fields": {
+            "deleteCustomPayloadConfiguration": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "GetCustomPayloadConfigurations": {
+        "description": "",
+        "fields": {
+            "customPayloadConfigurations": {
+                "description": "[CustomPayloadConfiguration]"
+            }
+        }
+    },
+    "UpsertCustomPayloadConfiguration": {
+        "description": "",
+        "fields": {
+            "upsertCustomPayloadConfiguration": {
+                "description": "CustomPayloadConfiguration"
+            }
+        }
+    },
+    "CustomPayloadConfiguration": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "payload": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "GetCustomPayloadTagCatalog": {
+        "description": "",
+        "fields": {
+            "customPayloadTagCatalog": {
+                "description": "[CustomPayloadTag]"
+            }
+        }
+    },
+    "CustomPayloadTag": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "tagName": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            }
+        }
+    },
+    "GetBuiltInEventSpecifications": {
+        "description": "",
+        "fields": {
+            "builtInEventSpecifications": {
+                "description": "[BuiltInEventSpecification]"
+            }
+        }
+    },
+    "BuiltInEventSpecification": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "eventDataSchema": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "DeleteBuiltInEventSpecification": {
+        "description": "",
+        "fields": {
+            "deleteBuiltInEventSpecification": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "GetBuiltInEventSpecification": {
+        "description": "",
+        "fields": {
+            "builtInEventSpecification": {
+                "description": "BuiltInEventSpecification"
+            }
+        }
+    },
+    "DisableBuiltInEventSpecification": {
+        "description": "",
+        "fields": {
+            "disableBuiltInEventSpecification": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "EnableBuiltInEventSpecification": {
+        "description": "",
+        "fields": {
+            "enableBuiltInEventSpecification": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "GetCustomEventSpecifications": {
+        "description": "",
+        "fields": {
+            "customEventSpecifications": {
+                "description": "[CustomEventSpecification]"
+            }
+        }
+    },
+    "CustomEventSpecification": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "eventDataSchema": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "PostCustomEventSpecification": {
+        "description": "",
+        "fields": {
+            "postCustomEventSpecification": {
+                "description": "CustomEventSpecification"
+            }
+        }
+    },
+    "GetSystemRules": {
+        "description": "",
+        "fields": {
+            "systemRules": {
+                "description": "[SystemRule]"
+            }
+        }
+    },
+    "DeleteCustomEventSpecification": {
+        "description": "",
+        "fields": {
+            "deleteCustomEventSpecification": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "GetCustomEventSpecification": {
+        "description": "",
+        "fields": {
+            "customEventSpecification": {
+                "description": "CustomEventSpecification"
+            }
+        }
+    },
+    "PutCustomEventSpecification": {
+        "description": "",
+        "fields": {
+            "putCustomEventSpecification": {
+                "description": "CustomEventSpecification"
+            }
+        }
+    },
+    "DisableCustomEventSpecification": {
+        "description": "",
+        "fields": {
+            "disableCustomEventSpecification": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "EnableCustomEventSpecification": {
+        "description": "",
+        "fields": {
+            "enableCustomEventSpecification": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "GetEventSpecificationInfos": {
+        "description": "",
+        "fields": {
+            "eventSpecificationInfos": {
+                "description": "[EventSpecificationInfo]"
+            }
+        }
+    },
+    "EventSpecificationInfo": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "eventSpecificationId": {
+                "description": "ID!"
+            },
+            "info": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "GetEventSpecificationInfosByIds": {
+        "description": "",
+        "fields": {
+            "eventSpecificationInfosByIds": {
+                "description": "[EventSpecificationInfo]"
+            }
+        }
+    },
+    "FindActiveGlobalApplicationAlertConfigs": {
+        "description": "",
+        "fields": {
+            "activeGlobalApplicationAlertConfigs": {
+                "description": "[GlobalApplicationAlertConfig]"
+            }
+        }
+    },
+    "GlobalApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "alertConfigType": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateGlobalApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "createGlobalApplicationAlertConfig": {
+                "description": "GlobalApplicationAlertConfig"
+            }
+        }
+    },
+    "DeleteGlobalApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "deleteGlobalApplicationAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindGlobalApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "globalApplicationAlertConfig": {
+                "description": "GlobalApplicationAlertConfig"
+            }
+        }
+    },
+    "UpdateGlobalApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "updateGlobalApplicationAlertConfig": {
+                "description": "GlobalApplicationAlertConfig"
+            }
+        }
+    },
+    "DisableGlobalApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "disableGlobalApplicationAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "EnableGlobalApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "enableGlobalApplicationAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "RestoreGlobalApplicationAlertConfig": {
+        "description": "",
+        "fields": {
+            "restoreGlobalApplicationAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindGlobalApplicationAlertConfigVersions": {
+        "description": "",
+        "fields": {
+            "globalApplicationAlertConfigVersions": {
+                "description": "[GlobalApplicationAlertConfigVersion]"
+            }
+        }
+    },
+    "GlobalApplicationAlertConfigVersion": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "globalApplicationAlertConfigId": {
+                "description": "ID!"
+            },
+            "version": {
+                "description": "Int!"
+            },
+            "data": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            }
+        }
+    },
+    "FindActiveLogAlertConfigs": {
+        "description": "",
+        "fields": {
+            "activeLogAlertConfigs": {
+                "description": "[LogAlertConfig]"
+            }
+        }
+    },
+    "LogAlertConfig": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "alertConfigType": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateLogAlertConfig": {
+        "description": "",
+        "fields": {
+            "createLogAlertConfig": {
+                "description": "LogAlertConfig"
+            }
+        }
+    },
+    "DeleteLogAlertConfig": {
+        "description": "",
+        "fields": {
+            "deleteLogAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindLogAlertConfig": {
+        "description": "",
+        "fields": {
+            "logAlertConfig": {
+                "description": "LogAlertConfig"
+            }
+        }
+    },
+    "UpdateLogAlertConfig": {
+        "description": "",
+        "fields": {
+            "updateLogAlertConfig": {
+                "description": "LogAlertConfig"
+            }
+        }
+    },
+    "DisableLogAlertConfig": {
+        "description": "",
+        "fields": {
+            "disableLogAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "EnableLogAlertConfig": {
+        "description": "",
+        "fields": {
+            "enableLogAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "RestoreLogAlertConfig": {
+        "description": "",
+        "fields": {
+            "restoreLogAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindLogAlertConfigVersions": {
+        "description": "",
+        "fields": {
+            "logAlertConfigVersions": {
+                "description": "[LogAlertConfigVersion]"
+            }
+        }
+    },
+    "LogAlertConfigVersion": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "logAlertConfigId": {
+                "description": "ID!"
+            },
+            "version": {
+                "description": "Int!"
+            },
+            "data": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            }
+        }
+    },
+    "FindActiveServiceLevelAlertConfigs": {
+        "description": "",
+        "fields": {
+            "activeServiceLevelAlertConfigs": {
+                "description": "[ServiceLevelAlertConfig]"
+            }
+        }
+    },
+    "ServiceLevelAlertConfig": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "alertConfigType": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateServiceLevelAlertConfig": {
+        "description": "",
+        "fields": {
+            "createServiceLevelAlertConfig": {
+                "description": "ServiceLevelAlertConfig"
+            }
+        }
+    },
+    "DeleteServiceLevelAlertConfig": {
+        "description": "",
+        "fields": {
+            "deleteServiceLevelAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindServiceLevelAlertConfig": {
+        "description": "",
+        "fields": {
+            "serviceLevelAlertConfig": {
+                "description": "ServiceLevelAlertConfig"
+            }
+        }
+    },
+    "UpdateServiceLevelAlertConfig": {
+        "description": "",
+        "fields": {
+            "updateServiceLevelAlertConfig": {
+                "description": "ServiceLevelAlertConfig"
+            }
+        }
+    },
+    "DisableServiceLevelAlertConfig": {
+        "description": "",
+        "fields": {
+            "disableServiceLevelAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "EnableServiceLevelAlertConfig": {
+        "description": "",
+        "fields": {
+            "enableServiceLevelAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "RestoreServiceLevelAlertConfig": {
+        "description": "",
+        "fields": {
+            "restoreServiceLevelAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindServiceLevelAlertConfigVersions": {
+        "description": "",
+        "fields": {
+            "serviceLevelAlertConfigVersions": {
+                "description": "[ServiceLevelAlertConfigVersion]"
+            }
+        }
+    },
+    "ServiceLevelAlertConfigVersion": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "serviceLevelAlertConfigId": {
+                "description": "ID!"
+            },
+            "version": {
+                "description": "Int!"
+            },
+            "data": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            }
+        }
+    },
+    "FindActiveSyntheticAlertConfigs": {
+        "description": "",
+        "fields": {
+            "activeSyntheticAlertConfigs": {
+                "description": "[SyntheticAlertConfig]"
+            }
+        }
+    },
+    "SyntheticAlertConfig": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "alertConfigType": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateSyntheticAlertConfig": {
+        "description": "",
+        "fields": {
+            "createSyntheticAlertConfig": {
+                "description": "SyntheticAlertConfig"
+            }
+        }
+    },
+    "DeleteSyntheticAlertConfig": {
+        "description": "",
+        "fields": {
+            "deleteSyntheticAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindSyntheticAlertConfig": {
+        "description": "",
+        "fields": {
+            "syntheticAlertConfig": {
+                "description": "SyntheticAlertConfig"
+            }
+        }
+    },
+    "UpdateSyntheticAlertConfig": {
+        "description": "",
+        "fields": {
+            "updateSyntheticAlertConfig": {
+                "description": "SyntheticAlertConfig"
+            }
+        }
+    },
+    "DisableSyntheticAlertConfig": {
+        "description": "",
+        "fields": {
+            "disableSyntheticAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "EnableSyntheticAlertConfig": {
+        "description": "",
+        "fields": {
+            "enableSyntheticAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "RestoreSyntheticAlertConfig": {
+        "description": "",
+        "fields": {
+            "restoreSyntheticAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindSyntheticAlertConfigVersions": {
+        "description": "",
+        "fields": {
+            "syntheticAlertConfigVersions": {
+                "description": "[SyntheticAlertConfigVersion]"
+            }
+        }
+    },
+    "SyntheticAlertConfigVersion": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "syntheticAlertConfigId": {
+                "description": "ID!"
+            },
+            "version": {
+                "description": "Int!"
+            },
+            "data": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            }
+        }
+    },
+    "FindActiveInfraAlertConfigs": {
+        "description": "",
+        "fields": {
+            "activeInfraAlertConfigs": {
+                "description": "[InfraAlertConfig]"
+            }
+        }
+    },
+    "InfraAlertConfig": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "alertConfigType": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateInfraAlertConfig": {
+        "description": "",
+        "fields": {
+            "createInfraAlertConfig": {
+                "description": "InfraAlertConfig"
+            }
+        }
+    },
+    "DeleteInfraAlertConfig": {
+        "description": "",
+        "fields": {
+            "deleteInfraAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindInfraAlertConfig": {
+        "description": "",
+        "fields": {
+            "infraAlertConfig": {
+                "description": "InfraAlertConfig"
+            }
+        }
+    },
+    "UpdateInfraAlertConfig": {
+        "description": "",
+        "fields": {
+            "updateInfraAlertConfig": {
+                "description": "InfraAlertConfig"
+            }
+        }
+    },
+    "DisableInfraAlertConfig": {
+        "description": "",
+        "fields": {
+            "disableInfraAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "EnableInfraAlertConfig": {
+        "description": "",
+        "fields": {
+            "enableInfraAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "RestoreInfraAlertConfig": {
+        "description": "",
+        "fields": {
+            "restoreInfraAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindInfraAlertConfigVersions": {
+        "description": "",
+        "fields": {
+            "infraAlertConfigVersions": {
+                "description": "[InfraAlertConfigVersion]"
+            }
+        }
+    },
+    "InfraAlertConfigVersion": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "infraAlertConfigId": {
+                "description": "ID!"
+            },
+            "version": {
+                "description": "Int!"
+            },
+            "data": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            }
+        }
+    },
+    "ManuallyCloseEvent": {
+        "description": "",
+        "fields": {
+            "manuallyCloseEvent": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindActiveMobileAppAlertConfigs": {
+        "description": "",
+        "fields": {
+            "activeMobileAppAlertConfigs": {
+                "description": "[MobileAppAlertConfig]"
+            }
+        }
+    },
+    "MobileAppAlertConfig": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "alertConfigType": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateMobileAppAlertConfig": {
+        "description": "",
+        "fields": {
+            "createMobileAppAlertConfig": {
+                "description": "MobileAppAlertConfig"
+            }
+        }
+    },
+    "DeleteMobileAppAlertConfig": {
+        "description": "",
+        "fields": {
+            "deleteMobileAppAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindMobileAppAlertConfig": {
+        "description": "",
+        "fields": {
+            "mobileAppAlertConfig": {
+                "description": "MobileAppAlertConfig"
+            }
+        }
+    },
+    "UpdateMobileAppAlertConfig": {
+        "description": "",
+        "fields": {
+            "updateMobileAppAlertConfig": {
+                "description": "MobileAppAlertConfig"
+            }
+        }
+    },
+    "DisableMobileAppAlertConfig": {
+        "description": "",
+        "fields": {
+            "disableMobileAppAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "EnableMobileAppAlertConfig": {
+        "description": "",
+        "fields": {
+            "enableMobileAppAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "RestoreMobileAppAlertConfig": {
+        "description": "",
+        "fields": {
+            "restoreMobileAppAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "UpdateMobileAppHistoricBaseline": {
+        "description": "",
+        "fields": {
+            "updateMobileAppHistoricBaseline": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindMobileAppAlertConfigVersions": {
+        "description": "",
+        "fields": {
+            "mobileAppAlertConfigVersions": {
+                "description": "[MobileAppAlertConfigVersion]"
+            }
+        }
+    },
+    "MobileAppAlertConfigVersion": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "mobileAppAlertConfigId": {
+                "description": "ID!"
+            },
+            "version": {
+                "description": "Int!"
+            },
+            "data": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            }
+        }
+    },
+    "FindActiveWebsiteAlertConfigs": {
+        "description": "",
+        "fields": {
+            "activeWebsiteAlertConfigs": {
+                "description": "[WebsiteAlertConfig]"
+            }
+        }
+    },
+    "WebsiteAlertConfig": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "name": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "alertConfigType": {
+                "description": "String!"
+            },
+            "createdAt": {
+                "description": "String"
+            },
+            "updatedAt": {
+                "description": "String"
+            }
+        }
+    },
+    "CreateWebsiteAlertConfig": {
+        "description": "",
+        "fields": {
+            "createWebsiteAlertConfig": {
+                "description": "WebsiteAlertConfig"
+            }
+        }
+    },
+    "DeleteWebsiteAlertConfig": {
+        "description": "",
+        "fields": {
+            "deleteWebsiteAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindWebsiteAlertConfig": {
+        "description": "",
+        "fields": {
+            "websiteAlertConfig": {
+                "description": "WebsiteAlertConfig"
+            }
+        }
+    },
+    "UpdateWebsiteAlertConfig": {
+        "description": "",
+        "fields": {
+            "updateWebsiteAlertConfig": {
+                "description": "WebsiteAlertConfig"
+            }
+        }
+    },
+    "DisableWebsiteAlertConfig": {
+        "description": "",
+        "fields": {
+            "disableWebsiteAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "EnableWebsiteAlertConfig": {
+        "description": "",
+        "fields": {
+            "enableWebsiteAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "RestoreWebsiteAlertConfig": {
+        "description": "",
+        "fields": {
+            "restoreWebsiteAlertConfig": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "UpdateWebsiteHistoricBaseline": {
+        "description": "",
+        "fields": {
+            "updateWebsiteHistoricBaseline": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "FindWebsiteAlertConfigVersions": {
+        "description": "",
+        "fields": {
+            "websiteAlertConfigVersions": {
+                "description": "[WebsiteAlertConfigVersion]"
+            }
+        }
+    },
+    "WebsiteAlertConfigVersion": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "websiteAlertConfigId": {
+                "description": "ID!"
+            },
+            "version": {
+                "description": "Int!"
+            },
+            "data": {
+                "description": "String"
+            },
+            "createdAt": {
+                "description": "String"
+            }
+        }
+    },
+    "GetEvent": {
+        "description": "",
+        "fields": {
+            "event": {
+                "description": "Event"
+            }
+        }
+    }
+}

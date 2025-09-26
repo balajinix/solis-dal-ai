@@ -1,0 +1,16 @@
+{
+    "DeploymentInfo": {
+        "description": "",
+        "fields": {
+            "clientId": {
+                "description": "String!"
+            },
+            "clientSvcAccount": {
+                "description": "String!"
+            },
+            "oidcProviderUrl": {
+                "description": "String!"
+            }
+        }
+    }
+}

@@ -1,0 +1,740 @@
+enum instana_BoundaryScope {
+  ""
+  ALL
+  ""
+  INBOUND
+}
+
+input instana_BoundaryScopeFilter {
+  eq: instana_BoundaryScope!
+}
+
+input instana_ApplicationFilter {
+  label: instana_NameFilter
+  boundaryScope: instana_BoundaryScopeFilter! = { eq: ALL }
+  timeFrame: instana_TimeFrame!
+}
+
+input instana_NameFilter {
+  eq: String!
+}
+
+input instana_ApplicationServiceFilter {
+  label: instana_NameFilter
+}
+
+type instana_ApplicationPerspective implements instana_Entity {
+  "Here, `ALL` Application Boundary Scope is considered."
+  boundaryScope: instana_BoundaryScope!
+  entityType: instana_EntityType
+  "Unique ID of the Application Perspective. Eg: `Av62RoIKQv-A3n6DbMQh9g`."
+  id: ID!
+  "Name of the Application Perspective. Eg: `app1`."
+  label: String!
+  "Services."
+  services(
+    filter: instana_ApplicationServiceFilter
+    first: Int! = 10
+  ): [instana_ApplicationService]
+  to: String!
+  "lists turbonomics applications who name matches the instana application label"
+  turbonomicsApplication(
+    ascending: Boolean
+    cursor: String
+    environment_type: turbo_EnvironmentTypes = HYBRID
+    limit: Int
+    order_by: turbo_SearchOrderBy
+    query_type: turbo_QueryType = EXACT
+  ): [turbo_Entity]
+  windowSize: String!
+}
+
+type instana_ApplicationEdge {
+  cursor: String
+  node: instana_ApplicationPerspective
+}
+
+type instana_ApplicationConnection {
+  edges: [instana_ApplicationEdge]
+  pageInfo: PageInfo!
+}
+
+enum instana_EntityType {
+  ""
+  ENDPOINT
+  ""
+  APPLICATION
+  ""
+  SERVICE
+}
+
+type instana_ApplicationService implements instana_Entity {
+  "Endpoints."
+  endpoints: [instana_ServiceEndpoint]
+  entityType: instana_EntityType
+  "Unique ID of the Service. Eg: 3feb3dcd206c166ef2b41c707e0cd38d7cd325aa"
+  id: ID!
+  "Name of the Service. Eg: payment."
+  label: String!
+  "List of technologies: Eg: `[\"springbootApplicationContainer\"]`"
+  technologies: [String]
+  "Types of endpoints the service consists of."
+  types: [instana_ServiceType]
+}
+
+type instana_ServiceEndpoint implements instana_Entity {
+  entityType: instana_EntityType
+  "Unique ID of the endpoint."
+  id: ID!
+  "Name of the endpoint. Eg: payment."
+  label: String!
+  syntheticType: instana_SyntheticType
+  "List of technologies: Eg: `[\"springbootApplicationContainer\"]`"
+  technologies: [String]!
+  "Types of the endpoint."
+  type: instana_ServiceType!
+}
+
+enum instana_SyntheticType {
+  ""
+  SYNTHETIC
+  ""
+  MIXED
+  ""
+  NON_SYNTHETIC
+}
+
+enum instana_ServiceType {
+  ""
+  BATCH
+  ""
+  HTTP
+  ""
+  SHELL
+  ""
+  SDK
+  ""
+  DATABASE
+  ""
+  RPC
+  ""
+  PAGE
+  ""
+  PAGE_RESOURCE
+  ""
+  UNDEFINED
+  ""
+  GRAPHQL
+  ""
+  OPENTELEMETRY
+  ""
+  INTERNAL
+  ""
+  MESSAGING
+  ""
+  EVENT
+}
+
+type instana_Entity__Mock implements instana_Entity {
+  entityType: instana_EntityType
+  "Unique ID of the entity."
+  id: ID!
+  "Name of the entity."
+  label: String!
+}
+
+enum turbo_EnvironmentTypes {
+  ""
+  UNKNOWN
+  ""
+  HYBRID
+  ""
+  CLOUD
+  ""
+  ONPREM
+}
+
+type turbo_Action {
+  "actionID"
+  actionID: ID
+  "ID for the action, which will persist across restarts\""
+  actionImpactID: ID
+  actionMode: turbo_ActionMode
+  actionSchedule: turbo_ActionSchedule
+  actionState: turbo_ActionState
+  actionType: turbo_ActionType
+  clearTime: DateTime
+  "compound move actions"
+  compoundActions: [turbo_CompoundActionsEntry]
+  createTime: DateTime
+  """
+  Current entity
+  e.g. the current host that a VM resides on for a VM move action
+  """
+  currentEntity: turbo_CurrentEntity
+  "The region (DataCenter) where the current service entity is located, for cloud migration actions"
+  currentLocation: turbo_CurrentLocation
+  currentValue: Float
+  "describing the action"
+  details: String
+  """
+  A user readable name of the api object.
+  Cannot be blank.
+  The UTF-8 encoding must be at most 255 bytes."
+  """
+  displayName: String
+  "Characteristics of the execution of the Action. Include disruptiveness and reversibility."
+  entityCharacteristics: JSON
+  "Characteristics of the execution of the Action. Include disruptiveness and reversibility."
+  executionCharacteristics: turbo_ExecutionCharacteristics
+  "name under which this action appears in third-party software or external approval backend"
+  externalActionName: String
+  "URL to third-party software showing this action. Suitable for external action approval"
+  externalActionUrl: String
+  importance: Float
+  "Market ID associated with the requested items"
+  marketID: ID
+  "Destination entity, such as the host that a VM will move to for a VM move action"
+  newEntity: turbo_NewEntity
+  "The region, represented as a DataCenter entity, where the target service entity will be located for cloud migration actions"
+  newLocation: turbo_NewLocation
+  newValue: Float
+  "policy associated with the action"
+  policy: JSON
+  """
+  Description(s) of any prerequisite(s) that must occur before execution is possible.
+  If this field is populated, the action would otherwise be executable but has been blocked by this prerequisite, and is displayed accordingly.
+  If this field is not populated, no prerequisite has caused the action mode to be modified, and the action is displayed as normal.
+  """
+  prerequisites: [String]
+  "generated using the Prioritze Automationsetting, indicating that it is possible to have more savings if these opportunities are satisfied"
+  prioritizedAutomationOpportunities: [String]
+  relatedActionsCountByType: turbo_RelatedActionsCountByType
+  "The related settings policies associated with the action"
+  relatedSettingsPolicies: JSON
+  "The Reserved Instance associated with the action"
+  reservedInstance: JSON
+  "The platform of the recommended RI if the action has a supersaving"
+  reservedInstancePlatform: String
+  resizeAttribute: turbo_ResizeAttribute
+  "Cause of the action"
+  risk: turbo_Risk
+  source: turbo_ActionSource
+  "Collected monitoring statistics"
+  stats: [turbo_StatsEntry]
+  "Target entity for an action. For example, the VM in a Resize Action, or the host for a VM move"
+  target: turbo_Target
+  template: turbo_Template
+  updateTime: DateTime
+  uuid: ID
+  valueUnits: String
+  "\"Virtual Disk used for the action, for example in a storage move"
+  virtualDisks: [turbo_VirtualDisksEntry]
+}
+
+enum turbo_DetailLevel {
+  ""
+  EXECUTION
+  ""
+  STANDARD
+}
+
+enum turbo_OrderBy {
+  ""
+  EXECUTION_ERROR
+  ""
+  SEVERITY
+  ""
+  DISRUPTIVENESS
+  ""
+  FILE_SIZE
+  ""
+  RISK
+  ""
+  IDLE_TIME
+  ""
+  DATE_EXECUTED
+  ""
+  CREATION_DATE
+  ""
+  REVERSIBILITY
+  ""
+  IMPORTANCE
+  ""
+  NAME
+  ""
+  RISK_CATEGORY
+  ""
+  SAVINGS
+}
+
+type turbo_Entity {
+  "allow entity to access its actions"
+  actions(
+    ascending: Boolean
+    cursor: String
+    limit: Int
+    order_by: turbo_OrderBy
+  ): [turbo_Action]
+  className: String
+  "Limited list of connected entities relevant to the service entity. This will not contain all connected entities."
+  connectedEntities: [turbo_ConnectedEntitiesEntry]
+  "List of Consumers"
+  consumers: [turbo_ConsumersEntry]
+  "Cost price per Hour"
+  costPrice: Float
+  "Target that discovered the entity"
+  discoveredBy: turbo_DiscoveredBy
+  """
+  A user readable name of the api object.
+  Cannot be blank.
+  The UTF-8 encoding must be at most 255 bytes.
+  """
+  displayName: String
+  """
+  Environment type
+  Values : HYBRID, CLOUD, ONPREM
+  """
+  environmentType: turbo_EnvironmentTypes
+  numRelatedVMs: Int
+  "List of Providers"
+  providers: [turbo_ProvidersEntry]
+  """
+  Highest severity of the Actions related to this entity
+  UNKNOWN, NORMAL, MINOR, MAJOR, CRITICAL
+  mixed case in response
+  """
+  severity: String
+  "severity and count. E.g. {CRITICAL: 1, NORMAL: 10}"
+  severityBreakdown: turbo_SeverityBreakdown
+  staleness: String
+  state: String
+  "\"Tags are the metadata defined in name/value pairs. Each name can have multiple values."
+  tags: JSON
+  "Related Template"
+  template: turbo_Template
+  uuid: ID
+  "Mapping of target identifier to vendor-provided identity of this entity on the remote target"
+  vendorIds: JSON
+}
+
+enum turbo_GroupOrigin {
+  "SYSTEM groups are those created internally"
+  SYSTEM
+  "DISCOVERED groups are groups discovered by managed targets."
+  DISCOVERED
+  "USER groups are groups created within the product"
+  USER
+}
+
+enum turbo_QueryType {
+  ""
+  CONTAINS
+  ""
+  REGEX
+  ""
+  EXACT
+}
+
+enum turbo_SearchOrderBy {
+  ""
+  UTILIZATION
+  ""
+  SEVERITY
+  ""
+  COST
+  ""
+  NAME
+}
+
+type turbo_ConnectedEntitiesEntry {
+  className: String
+  discoveredBy: turbo_DiscoveredBy
+  displayName: String
+  environmentType: String
+  state: String
+  tags: JSON
+  uuid: ID
+  vendorIds: JSON
+}
+
+type turbo_DiscoveredBy {
+  category: String
+  displayName: String
+  isProbeRegistered: Boolean
+  readonly: Boolean
+  subType: String
+  type: String
+  uuid: ID
+}
+
+type turbo_BusinessAccount {
+  className: String
+  discoveredBy: turbo_DiscoveredBy
+  displayName: String
+  environmentType: String
+  staleness: String
+  state: String
+  tags: JSON
+  uuid: ID
+  """
+  possibly transform as vendorIds is a JSON dict indexed by keyword.
+      "vendorIds": {
+        "Turbonomic Sales": "https://www.googleapis.com/compute/v1/projects/turbonomic-sales/zones/us-central1-c/disks/disk-translator-translate-6ml7q",
+        "turbonomic-qe-115558894891411855705": "gcp::REGION::us-central1"
+
+      },
+  """
+  vendorIds: JSON
+}
+
+type turbo_VirtualDisksEntry {
+  attachedVMStorageCompatibility: String
+  attachedVirtualMachine: turbo_AttachedVirtualMachine
+  attachmentState: String
+  businessAccount: turbo_BusinessAccount
+  creationTimeStamp: Float
+  dataCenter: turbo_DataCenter
+  diskRole: String
+  displayName: String
+  encryption: String
+  environmentType: String
+  hourlyBilledOps: Float
+  lastAttachedVm: String
+  lastModified: Float
+  numDaysUnattached: Int
+  provider: turbo_Provider
+  redundancyType: String
+  resourceId: ID
+  snapshotId: ID
+  stats: [turbo_StatsEntry]
+  tier: String
+  uuid: ID
+}
+
+type turbo_AttachedVirtualMachine {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type turbo_DataCenter {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type turbo_Provider {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type turbo_StatsEntry {
+  capacity: turbo_Capacity
+  filters: [turbo_FiltersEntry]
+  name: String
+  relatedEntity: turbo_RelatedEntity
+  units: String
+  value: Int
+  values: turbo_Values
+}
+
+type turbo_Capacity {
+  avg: Float
+  max: Float
+  min: Float
+  total: Float
+}
+
+type turbo_FiltersEntry {
+  displayName: String
+  type: String
+  value: String
+}
+
+type turbo_RelatedEntity {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type turbo_Values {
+  avg: Int
+  max: Int
+  min: Int
+  total: Int
+}
+
+type turbo_CurrentEntity {
+  aspects: JSON
+  className: String
+  discoveredBy: turbo_DiscoveredBy
+  displayName: String
+  environmentType: String
+  state: String
+  tags: JSON
+  uuid: ID
+  vendorIds: JSON
+}
+
+type turbo_CompoundActionsEntry {
+  actionMode: String
+  actionState: String
+  actionType: String
+  currentEntity: turbo_CurrentEntity
+  currentLocation: turbo_CurrentLocation
+  currentValue: Float
+  details: String
+  displayName: String
+  newEntity: turbo_NewEntity
+  newLocation: turbo_NewLocation
+  newValue: Float
+  resizeAttribute: String
+  risk: turbo_Risk
+  target: turbo_Target
+  valueUnits: String
+}
+
+type turbo_CurrentLocation {
+  className: String
+  discoveredBy: turbo_DiscoveredBy
+  displayName: String
+  environmentType: String
+  uuid: ID
+  vendorIds: JSON
+}
+
+type turbo_NewEntity {
+  aspects: JSON
+  className: String
+  discoveredBy: turbo_DiscoveredBy
+  displayName: String
+  environmentType: String
+  state: String
+  tags: JSON
+  uuid: ID
+  vendorIds: JSON
+}
+
+type turbo_NewLocation {
+  className: String
+  discoveredBy: turbo_DiscoveredBy
+  displayName: String
+  environmentType: String
+  uuid: ID
+  vendorIds: JSON
+}
+
+type turbo_Risk {
+  description: String
+  importance: Float
+  reasonCommodities: [String]
+  severity: turbo_Severity
+  subCategory: String
+}
+
+enum turbo_Severity {
+  ""
+  UNKNOWN
+  ""
+  NORMAL
+  ""
+  MINOR
+  ""
+  MAJOR
+  ""
+  CRITICAL
+}
+
+type turbo_Target {
+  aspects: JSON
+  className: String
+  connectedEntities: [turbo_ConnectedEntitiesEntry]
+  discoveredBy: turbo_DiscoveredBy
+  displayName: String
+  environmentType: String
+  state: String
+  tags: JSON
+  uuid: ID
+  vendorIds: JSON
+}
+
+type turbo_ConsumersEntry {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type turbo_ProvidersEntry {
+  className: String
+  displayName: String
+  uuid: ID
+}
+
+type turbo_SeverityBreakdown {
+  CRITICAL: Int
+  MAJOR: Int
+  MINOR: Int
+  NORMAL: Int
+}
+
+type turbo_Template {
+  className: String
+  discovered: Boolean
+  displayName: String
+  enableMatch: Boolean
+  price: Float
+  uuid: ID
+}
+
+input turbo_TagValueFilterInput {
+  caseSensitive: Boolean
+  values: [String!]
+  operator: turbo_filterOperator
+}
+
+enum turbo_filterOperator {
+  ""
+  EQ
+  ""
+  NEQ
+}
+
+enum turbo_ActionMode {
+  ""
+  RECOMMEND
+  ""
+  EXTERNAL_APPROVAL
+  ""
+  MANUAL
+  ""
+  AUTOMATIC
+  ""
+  COLLECTION
+  ""
+  DISABLED
+}
+
+type turbo_ActionSchedule {
+  acceptedByUserForMaintenanceWindow: Boolean
+  displayName: String
+  mode: String
+  nextOccurrence: DateTime
+  nextOccurrenceTimestamp: Float
+  timeZoneId: String
+  uuid: ID
+}
+
+enum turbo_ActionState {
+  ""
+  QUEUED
+  ""
+  IN_PROGRESS_NON_CRITICAL
+  ""
+  CLEARED
+  ""
+  PRE_IN_PROGRESS
+  ""
+  SUCCEEDED
+  ""
+  ACCOUNTING
+  ""
+  IN_PROGRESS
+  ""
+  REJECTED
+  ""
+  POST_IN_PROGRESS
+  ""
+  ACCEPTED
+  ""
+  DISABLED
+  ""
+  FAILED
+  ""
+  READY
+  ""
+  FAILING
+  ""
+  BEFORE_EXEC
+}
+
+enum turbo_ActionType {
+  ""
+  DELETE
+  ""
+  START
+  ""
+  SCALE
+  ""
+  ALLOCATE
+  ""
+  PROVISION
+  ""
+  RIGHT_SIZE
+  ""
+  SUSPEND
+  ""
+  RECONFIGURE
+  ""
+  RESIZE
+  ""
+  BUY_RI
+  ""
+  MOVE
+}
+
+type turbo_ExecutionCharacteristics {
+  disruptiveness: String
+  reversibility: String
+}
+
+type turbo_RelatedActionsCountByType {
+  BLOCKED_BY: Int
+  BLOCKING: Int
+  CAUSED_BY: Int
+  CAUSING: Int
+  NONE: Int
+}
+
+enum turbo_ResizeAttribute {
+  ""
+  CAPACITY
+  ""
+  LIMIT
+  ""
+  RESERVATION
+}
+
+enum turbo_ActionSource {
+  ""
+  CLOUD_OPTIMIZER
+  ""
+  MARKET
+  ""
+  PARKING
+  ""
+  BUY_RI
+}
+
+input instana_TimeFrame {
+  le: DateTime!
+  ge: DateTime!
+}
+
+type Query {
+  instana_applications(
+    after: String! = ""
+    filter: instana_ApplicationFilter!
+    first: Int! = 10
+  ): instana_ApplicationConnection
+    @graphql(
+      endpoint: "https://watzen.us-east-a.ibm.stepzen.net/solis-dal/federated-all/graphql"
+      headers: [
+        {
+          name: "authorization"
+          value: "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NDM2MDcyMzMsImV4cCI6MTc1MTQ5MTIzM30.8ltkpyvXktHBFf5zVuslZ1s0WH1znqluUnOEmRdV1Xs"
+        }
+      ]
+    )
+}

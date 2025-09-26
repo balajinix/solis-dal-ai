@@ -1,0 +1,49 @@
+{
+    "concert_PackageVulnerability": {
+        "description": "",
+        "fields": {
+            "avgScore": {
+                "description": "Float"
+            },
+            "cve": {
+                "description": "String"
+            },
+            "findingsId": {
+                "description": "String"
+            },
+            "fixedVersion": {
+                "description": "String"
+            },
+            "packageName": {
+                "description": "String"
+            },
+            "packageVersion": {
+                "description": "String"
+            },
+            "riskScore": {
+                "description": "Int"
+            }
+        }
+    },
+    "concert_PackageVulnerabilityCollection": {
+        "description": "",
+        "fields": {
+            "pageNumber": {
+                "description": "Int"
+            },
+            "pageSize": {
+                "description": "Int"
+            },
+            "token": {
+                "description": "Secret"
+            },
+            "packageVulnerabilities": {
+                "description": "[concert_PackageVulnerability]"
+            }
+        }
+    },
+    "Secret": {
+        "description": "",
+        "fields": {}
+    }
+}

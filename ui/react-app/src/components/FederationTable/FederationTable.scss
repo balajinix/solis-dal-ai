@@ -1,0 +1,68 @@
+.federation-table {
+  margin: 1rem 0;
+  
+  &.application-hierarchy {
+    // Expand button styling
+    .expand-button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      margin-right: 8px;
+      color: #0f62fe;
+      
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+    
+    // Row level styling
+    .row-level-0 {
+      background-color: #f4f4f4;
+      
+      td {
+        font-weight: 600;
+      }
+    }
+    
+    .row-level-1 {
+      background-color: #fafafa;
+    }
+    
+    .row-level-2 {
+      background-color: #ffffff;
+      
+      td {
+        font-size: 0.875rem;
+      }
+    }
+    
+    // Tag styling
+    .tech-tag {
+      margin-right: 4px;
+      margin-bottom: 4px;
+    }
+    
+    // Details and performance column styling
+    .details-column, .performance-column {
+      div {
+        line-height: 1.5;
+        margin-bottom: 2px;
+        
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+    
+    // Remove separator styles (no longer needed)
+    .separator {
+      margin: 0 8px;
+      color: #8d8d8d;
+      display: none; // Hide any remaining separators
+    }
+  }
+}

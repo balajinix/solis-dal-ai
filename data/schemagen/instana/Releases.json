@@ -1,0 +1,54 @@
+{
+    "Release": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "title": {
+                "description": "String!"
+            },
+            "description": {
+                "description": "String"
+            },
+            "releaseDate": {
+                "description": "String"
+            },
+            "posts": {
+                "description": "[Post]"
+            },
+            "deletionStatus": {
+                "description": "String"
+            },
+            "getAllReleases": {
+                "description": "[Release]"
+            },
+            "putRelease": {
+                "description": "Release"
+            },
+            "getRelease": {
+                "description": "Release"
+            },
+            "deleteRelease": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "Post": {
+        "description": "",
+        "fields": {
+            "id": {
+                "description": "ID!"
+            },
+            "title": {
+                "description": "String!"
+            },
+            "content": {
+                "description": "String"
+            },
+            "release": {
+                "description": "Release"
+            }
+        }
+    }
+}

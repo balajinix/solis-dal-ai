@@ -1,0 +1,146 @@
+[      
+    "concert_applications": {
+        "applications": [
+          {
+            "auth_user_role": "viewer",
+            "business_id": null,
+            "business_name": "IBM",
+            "business_units": [
+              "Software"
+            ],
+            "created_on": null,
+            "criticality": 5,
+            "data_impact_risk": 5,
+            "name": "bravoapp",
+            "latest": true,
+            "last_updated_on": 1730815655,
+            "last_updated_by": "jorgego@us.ibm.com",
+            "last_modified_by": null,
+            "id": "0ad775c0-e55c-452c-bd80-6453627d4bf1",
+            "description": null,
+            "properties": {
+              "revenue": null
+            },
+            "resilience_status": "enabled",
+            "revenue_per_hour": null,
+            "sample": true,
+            "status": null,
+            "tags": [],
+            "version": "1.0.0",
+            "associations": {
+              "releases": [
+                {
+                  "id": "49f3b5c4-44bc-4cef-be09-8688d56b1769",
+                  "version": "1.0.0"
+                }
+              ]
+            }
+          },
+          {
+            "auth_user_role": "viewer",
+            "business_id": null,
+            "business_name": "IBM",
+            "business_units": [
+              "Software"
+            ],
+            "created_on": null,
+            "criticality": 0,
+            "data_impact_risk": 0,
+            "name": "allegroapp",
+            "latest": true,
+            "last_updated_on": 1730815664,
+            "last_updated_by": "jorgego@us.ibm.com",
+            "last_modified_by": null,
+            "id": "7319035d-1c15-493f-b3a6-2963cfe3939e",
+            "description": null,
+            "properties": {
+              "revenue": null
+            },
+            "resilience_status": "enabled",
+            "revenue_per_hour": null,
+            "sample": true,
+            "status": null,
+            "tags": [],
+            "version": "1.0.0",
+            "associations": {
+              "releases": [
+                {
+                  "id": "72707d36-c6b4-45b0-a391-448493c19c9b",
+                  "version": "1.0.0"
+                }
+              ]
+            }
+          },
+          {
+            "auth_user_role": "viewer",
+            "business_id": null,
+            "business_name": "IBM",
+            "business_units": [
+              "Software"
+            ],
+            "created_on": null,
+            "criticality": 5,
+            "data_impact_risk": 0,
+            "name": "encoreapp",
+            "latest": true,
+            "last_updated_on": 1730815673,
+            "last_updated_by": "jorgego@us.ibm.com",
+            "last_modified_by": null,
+            "id": "aee42430-6b48-4f02-a927-0796ce109452",
+            "description": null,
+            "properties": {
+              "revenue": null
+            },
+            "resilience_status": "enabled",
+            "revenue_per_hour": null,
+            "sample": true,
+            "status": null,
+            "tags": [],
+            "version": "1.0.0",
+            "associations": {
+              "releases": [
+                {
+                  "id": "786ff935-a2ad-4a70-8846-6ae5f5c52920",
+                  "version": "1.0.0"
+                }
+              ]
+            }
+          },
+          {
+            "auth_user_role": "viewer",
+            "business_id": null,
+            "business_name": "IBM",
+            "business_units": [
+              "Software"
+            ],
+            "created_on": null,
+            "criticality": 5,
+            "data_impact_risk": 5,
+            "name": "virtuosoapp",
+            "latest": true,
+            "last_updated_on": 1730815676,
+            "last_updated_by": "jorgego@us.ibm.com",
+            "last_modified_by": null,
+            "id": "cdbaf18e-1519-49fb-959e-05288c9efe05",
+            "description": null,
+            "properties": {
+              "revenue": null
+            },
+            "resilience_status": "enabled",
+            "revenue_per_hour": null,
+            "sample": true,
+            "status": null,
+            "tags": [],
+            "version": "1.0.0",
+            "associations": {
+              "releases": [
+                {
+                  "id": "2ce1c66e-efac-4fd2-b282-e61c2dbc9fc8",
+                  "version": "1.0.0"
+                }
+              ]
+            }
+          }
+        ]
+      }
+]

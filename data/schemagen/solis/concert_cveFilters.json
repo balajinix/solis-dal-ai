@@ -1,0 +1,43 @@
+{
+    "ConcertCVEFilters": {
+        "description": "",
+        "fields": {
+            "token": {
+                "description": "Secret"
+            },
+            "application": {
+                "description": "[concert_ApplicationDetails]"
+            },
+            "hasExceptionsRequested": {
+                "description": "[Boolean]"
+            },
+            "hasOpenTickets": {
+                "description": "[Boolean]"
+            },
+            "hasUnassessedFindings": {
+                "description": "[Boolean]"
+            },
+            "highestFindingPriority": {
+                "description": "[String]"
+            },
+            "scanType": {
+                "description": "[String]"
+            }
+        }
+    },
+    "Secret": {
+        "description": "",
+        "fields": {}
+    },
+    "concert_ApplicationDetails": {
+        "description": "",
+        "fields": {
+            "application_id": {
+                "description": "String"
+            },
+            "release_version": {
+                "description": "[String]"
+            }
+        }
+    }
+}

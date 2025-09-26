@@ -1,0 +1,85 @@
+{
+    "ConcertApplicationSbomsCollection": {
+        "description": "",
+        "fields": {
+            "application_id": {
+                "description": "String!"
+            },
+            "page_number": {
+                "description": "Int"
+            },
+            "page_size": {
+                "description": "Int"
+            },
+            "release_version": {
+                "description": "String"
+            },
+            "search": {
+                "description": "String"
+            },
+            "sort_by": {
+                "description": "String"
+            },
+            "sort_direction": {
+                "description": "concert_SortDirection"
+            },
+            "token": {
+                "description": "Secret"
+            },
+            "sboms": {
+                "description": "[concert_ConcertDefSbom!]!"
+            }
+        }
+    },
+    "concert_ConcertDefSbom": {
+        "description": "",
+        "fields": {
+            "el_link": {
+                "description": "String"
+            },
+            "el_path": {
+                "description": "String"
+            },
+            "file_name": {
+                "description": "String"
+            },
+            "id": {
+                "description": "String"
+            },
+            "last_updated_by": {
+                "description": "String"
+            },
+            "last_updated_on": {
+                "description": "Int"
+            },
+            "tags": {
+                "description": "[String!]!"
+            },
+            "timestamp": {
+                "description": "Int"
+            },
+            "type": {
+                "description": "String"
+            }
+        }
+    },
+    "concert_SortDirection": {
+        "description": "",
+        "fields": {
+            "asc": {
+                "description": "Boolean"
+            },
+            "desc": {
+                "description": "Boolean"
+            }
+        }
+    },
+    "Secret": {
+        "description": "",
+        "fields": {
+            "value": {
+                "description": "String"
+            }
+        }
+    }
+}
